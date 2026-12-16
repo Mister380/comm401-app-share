@@ -1,0 +1,914 @@
+{
+ "capsimCases": [
+  {
+   "id": "A1",
+   "title": "Andrews Sensor Company: where does the next dollar go?",
+   "kind": "capsim",
+   "text": "Andrews Sensor Company is one of seven identical firms created when a monopoly was split. Each firm makes sensors for five market segments, one product per segment. The Round 0 Courier has just arrived. It reports 2026, the year just finished, and the board must set decisions for 2027, which are entered on 1 January. All seven firms produced identical results in Round 0, so the exhibits show Andrews's figures only. The rival announcement in Exhibit 3 is invented for this exam; the Courier does not contain it.\n\nCustomers in each segment judge a product on four buying criteria: Price, Age, MTBF (reliability in hours) and Positioning (distance from the segment's ideal spot on the Size and Performance map). The segment weights each criterion by its importance (Exhibit 1). A product's customer survey score combines these criteria, and its share of segment demand is its score divided by the sum of the scores in the segment. Price ranges fall $0.50 a year; about 20% of the score is lost for each $1.00 outside the range. Repositioning a product halves its age. A line's first-shift capacity is the units it can make on one shift; a second shift can make up to twice that, with labor 50% dearer. New capacity costs $6.00 plus $4.00 times the automation rating per unit and cannot be used until next year. Contribution per unit in this case is price times reported contribution margin.\n\nThe chief operating officer reports that the Acre line (Low End) ran at 130% of first-shift capacity and the Adam line (High End) ran at 46%. The finance director has $8 million that can go to new capacity, or to marketing and R&D, this year, and no more. The sales director wants 300 thousand units of extra Acre capacity at automation 5, which would cost $7.8 million. The product manager would rather back Adam, with a one-year R&D move and a larger sales budget. A third view is to sell part of the idle Adam and Able capacity and use the cash elsewhere. Marketing forecasts Acre sales next year at about 1,963 thousand units, last year's sales grown at each segment's growth rate, with 39 thousand units already in inventory. Baldwin, a rival, has announced it will reposition its High End product onto the segment's ideal spot in January (Exhibit 3).\n\nAdvise the board. Use the exhibits; no other knowledge of the industry is needed.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Segment analysis, Round 0 Courier (units in thousands; criteria listed by importance)",
+     "columns": [
+      "Segment",
+      "Demand 2026",
+      "Growth 2027",
+      "Price range 2026",
+      "Criteria and weights",
+      "Ideal age",
+      "MTBF range"
+     ],
+     "rows": [
+      [
+       "Traditional",
+       "8,618",
+       "9.2%",
+       "$20-$30",
+       "Age 47%, Price 23%, Positioning 21%, MTBF 9%",
+       "2.0",
+       "14,000-19,000"
+      ],
+      [
+       "Low End",
+       "10,454",
+       "11.7%",
+       "$15-$25",
+       "Price 53%, Age 24%, Positioning 16%, MTBF 7%",
+       "7.0",
+       "12,000-17,000"
+      ],
+      [
+       "High End",
+       "2,979",
+       "16.2%",
+       "$30-$40",
+       "Positioning 43%, Age 29%, MTBF 19%, Price 9%",
+       "0",
+       "20,000-25,000"
+      ],
+      [
+       "Performance",
+       "2,234",
+       "19.8%",
+       "$25-$35",
+       "MTBF 43%, Positioning 29%, Price 19%, Age 9%",
+       "1.0",
+       "22,000-27,000"
+      ],
+      [
+       "Size",
+       "2,314",
+       "18.3%",
+       "$25-$35",
+       "Positioning 43%, Age 29%, MTBF 19%, Price 9%",
+       "1.5",
+       "16,000-21,000"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Andrews products, Round 0 Courier (units in thousands)",
+     "columns": [
+      "Product",
+      "Segment",
+      "Price",
+      "Material",
+      "Labor",
+      "Reported CM",
+      "Units sold",
+      "Capacity next round",
+      "Utilisation",
+      "Age",
+      "MTBF",
+      "Position (Perf / Size)"
+     ],
+     "rows": [
+      [
+       "Able",
+       "Traditional",
+       "$28.00",
+       "$11.59",
+       "$7.49",
+       "28.9%",
+       "999",
+       "1,800",
+       "67%",
+       "3.1",
+       "17,500",
+       "5.5 / 14.5"
+      ],
+      [
+       "Acre",
+       "Low End",
+       "$21.00",
+       "$7.81",
+       "$7.12",
+       "27.1%",
+       "1,763",
+       "1,400",
+       "130%",
+       "4.6",
+       "14,000",
+       "3.0 / 17.0"
+      ],
+      [
+       "Adam",
+       "High End",
+       "$38.00",
+       "$15.98",
+       "$8.57",
+       "33.4%",
+       "366",
+       "900",
+       "46%",
+       "1.7",
+       "23,000",
+       "8.0 / 12.0"
+      ],
+      [
+       "Aft",
+       "Performance",
+       "$33.00",
+       "$15.87",
+       "$8.57",
+       "22.8%",
+       "358",
+       "600",
+       "73%",
+       "2.5",
+       "25,000",
+       "9.4 / 15.5"
+      ],
+      [
+       "Agape",
+       "Size",
+       "$33.00",
+       "$13.62",
+       "$8.57",
+       "29.9%",
+       "314",
+       "600",
+       "63%",
+       "2.6",
+       "19,000",
+       "4.0 / 11.0"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 3: High End criteria, Adam, and Baldwin's announced revision (Baldwin figures invented for this exam)",
+     "columns": [
+      "Item",
+      "High End ideal",
+      "Adam (Round 0)",
+      "Baldwin's Bid after January revision"
+     ],
+     "rows": [
+      [
+       "Position (Perf / Size)",
+       "8.9 / 11.1",
+       "8.0 / 12.0",
+       "8.9 / 11.1"
+      ],
+      [
+       "Age (years)",
+       "0",
+       "1.7",
+       "0.9"
+      ],
+      [
+       "MTBF (hours)",
+       "20,000-25,000",
+       "23,000",
+       "25,000"
+      ],
+      [
+       "Price",
+       "$30-$40 (bottom preferred)",
+       "$38.00",
+       "$36.00"
+      ],
+      [
+       "Customer Accessibility",
+       "",
+       "48%",
+       "48%"
+      ]
+     ]
+    }
+   ],
+   "source": "CP136220_1_Round_0_2026.pdf p.4-9; Capstone_User_Guide_v4.pdf p.8-12; Capstone_User_Guide_v4.pdf p.21-26",
+   "inferred": true,
+   "questions": [
+    {
+     "id": "A1q1",
+     "points": 12,
+     "area": "P",
+     "prompt": "Definition: a segment is worth being in when its demand, its growth and the margin a product can earn there are large enough, given the capital and competition needed to serve it. Using Exhibits 1 and 2, rank the Low End, Traditional and High End segments from most to least worth being in for Andrews in 2027. Support your ranking with at least two calculations. (12 points)",
+     "concepts": [
+      {
+       "label": "Units added next year per segment",
+       "any": [
+        "1,223",
+        "793",
+        "483",
+        "growth",
+        "units added"
+       ]
+      },
+      {
+       "label": "Contribution per unit (price x CM): Acre 5.69, Able 8.09, Adam 12.69",
+       "any": [
+        "5.69",
+        "8.09",
+        "12.69",
+        "per unit",
+        "contribution"
+       ]
+      },
+      {
+       "label": "One-seventh share or contribution pool by segment",
+       "any": [
+        "one seventh",
+        "1/7",
+        "share",
+        "pool",
+        "equal"
+       ]
+      },
+      {
+       "label": "Price weight and competition (53% Low End vs 9% High End)",
+       "any": [
+        "price weight",
+        "53%",
+        "9%",
+        "price war",
+        "identical"
+       ]
+      },
+      {
+       "label": "Capacity needed or used (130%, 67%, 46%)",
+       "any": [
+        "130%",
+        "67%",
+        "46%",
+        "capacity",
+        "utilis"
+       ]
+      },
+      {
+       "label": "Commits to a ranking",
+       "any": [
+        "rank",
+        "most",
+        "least",
+        "first",
+        "second"
+       ]
+      }
+     ],
+     "model": "Ranking: Traditional first, High End second, Low End third, though the differences in profit pool are small. Next year's extra demand is Low End 10,454 x 11.7% = 1,223 thousand units, Traditional 793 and High End 483. Contribution per unit (price x CM) is $5.69 for Acre, $8.09 for Able and $12.69 for Adam. At a one-seventh share, the extra contribution is about $0.99M in Low End, $0.92M in Traditional and $0.88M in High End: nearly equal. So the ranking turns on what it takes to win it. Low End weighs price at 53%, so Andrews competes on price against six identical rivals, and Acre's line is already at 130%. Traditional needs no new capital (Able at 67%) and a reposition would move age from 3.1 toward the ideal 2.0, a 47% criterion. High End has little price sensitivity (9%) and Adam has idle capacity (46%), but it is the smallest segment.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Units added next year computed for the segments"
+      },
+      {
+       "pts": 3,
+       "text": "Contribution per unit computed from price x CM"
+      },
+      {
+       "pts": 2,
+       "text": "Combines units, share and margin into a comparison"
+      },
+      {
+       "pts": 2,
+       "text": "Uses price weight and competition"
+      },
+      {
+       "pts": 2,
+       "text": "Uses utilisation or capacity needed, and commits to a ranking"
+      },
+      {
+       "pts": 1,
+       "text": "States an assumption (equal share, or constant growth)"
+      }
+     ],
+     "fullMark": "Sees that the contribution pools are almost equal and that the ranking turns on capital needed and price sensitivity, not on size or growth alone. Any ranking is accepted if the calculations are right and the reasons come from the exhibits."
+    },
+    {
+     "id": "A1q2",
+     "points": 11,
+     "area": "P",
+     "prompt": "Definition: a product stands well against its segment when it is near the ideal spot, at the ideal age, at the top of the MTBF range and priced near the bottom of the range, each weighed by the segment's importance. Using Exhibits 1 and 3, how does Adam stand today against what High End buyers want, and how will it stand against Baldwin's Bid after January? Should Andrews reposition Adam? (11 points)",
+     "concepts": [
+      {
+       "label": "Positioning: Adam about 1.3 from the ideal spot, weight 43%",
+       "any": [
+        "positioning",
+        "1.3",
+        "43%",
+        "ideal spot"
+       ]
+      },
+      {
+       "label": "Age: 1.7 vs 0, weight 29%",
+       "any": [
+        "age",
+        "1.7",
+        "29%"
+       ]
+      },
+      {
+       "label": "MTBF 23,000 inside range; Baldwin at the top (25,000)",
+       "any": [
+        "mtbf",
+        "23,000",
+        "25,000",
+        "inside"
+       ]
+      },
+      {
+       "label": "Price: $38 vs $36, weight only 9%",
+       "any": [
+        "price",
+        "$38",
+        "$36",
+        "9%"
+       ]
+      },
+      {
+       "label": "Baldwin beats Adam on position, age, MTBF and price",
+       "any": [
+        "baldwin",
+        "beats",
+        "better on",
+        "wins"
+       ]
+      },
+      {
+       "label": "Reposition halves age whatever the distance; recommends",
+       "any": [
+        "halv",
+        "reposition",
+        "0.85",
+        "short move"
+       ]
+      }
+     ],
+     "model": "Today Adam fits High End buyers reasonably. Positioning (43%) is about 1.3 units from the ideal spot, behind it in Performance and above it in Size. Age (29%) is its biggest gap: 1.7 years against 0. MTBF (19%) is 23,000, inside the 20,000-25,000 range and 2,000 below the top. Price (9%) is $38 and counts least. After January, Baldwin's Bid sits on the ideal spot, is 0.9 years old, has MTBF 25,000 and is $2 cheaper. It beats Adam on all four criteria, so Adam's score, and its share of the one-seventh each firm held, will fall. Andrews should reposition Adam. A move toward 8.9 / 11.1 is short, so it can finish within the year. It halves age to about 0.85 whatever the distance, and costs $1,000,000 per year of project length. Raising MTBF to 25,000 adds $0.60 per unit.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Positioning gap with numbers and weight"
+      },
+      {
+       "pts": 2,
+       "text": "Age gap with numbers and weight"
+      },
+      {
+       "pts": 1,
+       "text": "MTBF and price assessed with their weights"
+      },
+      {
+       "pts": 2,
+       "text": "Compares Adam with Baldwin on each criterion"
+      },
+      {
+       "pts": 2,
+       "text": "Concludes on share and on the reposition decision"
+      },
+      {
+       "pts": 2,
+       "text": "Uses the age-halving rule, timing or cost of the move"
+      }
+     ],
+     "fullMark": "Notes that Baldwin wins on all four criteria and so the reposition is defensive, and uses the halving rule and project cost ($1M per year of project) to size the response."
+    },
+    {
+     "id": "A1q3",
+     "points": 11,
+     "area": "R",
+     "prompt": "Definition: the binding constraint is the resource that limits what the firm can sell. The board can spend up to $8 million. Where should the next dollar go: new Acre capacity ($7.8M), Adam (reposition and sales budget), or selling idle capacity? Give a recommendation, the strongest objection to it, the key assumption it depends on, and what evidence would change your mind. Show at least one calculation. (11 points)",
+     "concepts": [
+      {
+       "label": "Recommends against new Acre capacity this year",
+       "any": [
+        "not buy",
+        "do not buy",
+        "no new capacity",
+        "hold"
+       ]
+      },
+      {
+       "label": "Second shift can reach 2 x 1,400 = 2,800 > 1,963",
+       "any": [
+        "2,800",
+        "2800",
+        "second shift",
+        "twice"
+       ]
+      },
+      {
+       "label": "Capacity bought now is usable next year",
+       "any": [
+        "next year",
+        "full year"
+       ]
+      },
+      {
+       "label": "Second-shift premium about $1.9M vs $7.8M",
+       "any": [
+        "1.9",
+        "3.56",
+        "7.8",
+        "payback",
+        "premium"
+       ]
+      },
+      {
+       "label": "Redirects money to Adam or to selling idle capacity",
+       "any": [
+        "adam",
+        "reposition",
+        "sell",
+        "idle"
+       ]
+      },
+      {
+       "label": "Names the strongest objection",
+       "any": [
+        "objection",
+        "growth",
+        "stock-out",
+        "stock out",
+        "risk"
+       ]
+      },
+      {
+       "label": "Names the key assumption and the evidence that would change the view",
+       "any": [
+        "assumption",
+        "evidence",
+        "would change",
+        "forecast"
+       ]
+      }
+     ],
+     "model": "Recommendation: do not buy Acre capacity this year; put the money behind Adam and sell idle capacity. Acre runs at 130%, but a second shift can make up to 2,800 thousand units, and the forecast is 1,963 thousand with 39 thousand in inventory. About 524 thousand units come from the second shift, at a premium of 524 x $7.12 x 0.5, about $1.9M a year. New capacity costs 300 x (6 + 4 x 5) = $7.8M and is usable only next year. Moving 300 thousand units off the second shift saves 300 x $3.56, about $1.07M a year, a payback above seven years. Adam and Able are idle (46% and 67%), so selling part returns 65% of original cost. Adam's reposition protects its share against Baldwin. The strongest objection is that Low End is the biggest and fastest-adding segment, so a stock-out would lose sales. The key assumption is the forecast of 1,963. If Acre's second-shift output in 2027 approaches 2,800 thousand, or the Courier shows potential above actual, buy capacity for 2028.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Clear recommendation on where the next dollar goes"
+      },
+      {
+       "pts": 3,
+       "text": "Calculation: second-shift ceiling and premium against the $7.8M cost"
+      },
+      {
+       "pts": 1,
+       "text": "Capacity bought now is usable next year"
+      },
+      {
+       "pts": 1,
+       "text": "Alternative use of money (Adam, selling idle lines)"
+      },
+      {
+       "pts": 2,
+       "text": "Strongest objection, answered"
+      },
+      {
+       "pts": 2,
+       "text": "Key assumption and the evidence that would change the view"
+      }
+     ],
+     "fullMark": "Gives a specific trigger for reversing (for example second-shift use near 2,800 thousand units or a stock-out flag), not a general statement."
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "title": "Chester Sensors: three high-technology segments and one extra million",
+   "kind": "capsim",
+   "text": "Chester is one of seven identical sensor companies created when a monopoly was split. The Round 0 Courier, which reports 2026, has arrived and the board decides for 2027. All seven companies had the same Round 0 results, so Exhibit 2 shows Chester's three high-technology products only: Cid (High End), Coat (Performance) and Cure (Size). The analytics group's estimates in Exhibit 3 are invented for this exam; the Courier does not contain them.\n\nBuyers in each segment score a product on Price, Age, MTBF (mean time between failures, the hours a sensor runs before it fails) and Positioning, weighted as in Exhibit 1. A product's share of segment demand is its survey score divided by the sum of all scores in the segment. A higher MTBF costs more to build. Promotion budgets build Awareness, which belongs to the product. Sales budgets build Accessibility, which belongs to the segment, so a product that leaves a segment leaves its Accessibility behind. Both fade by one third each year if they are not funded. Returns on spending diminish, and one product in a segment gains nothing from more than $3.0 million of sales budget. A sales budget is a fixed cost, so it lowers profit in the year unless the extra units pay for it. Contribution per unit in this case is price times reported contribution margin.\n\nChester's Accessibility is 48% in High End, 37% in Performance and 42% in Size. Its sales budgets in 2026 were $800,000 on Cid, $700,000 on Coat and $700,000 on Cure. All three lines have spare capacity (Cid used at 46%, Coat at 73% and Cure at 63%), so capacity is not the constraint this year. Chester's December survey scores were 21 for Cid, 20 for Coat and 27 for Cure, the same as every rival's equivalent product.\n\nAn extra $1.0 million is available for marketing. The marketing director argues for Coat: Performance is the fastest-growing segment (19.8%) and Coat has the lowest Accessibility. The finance director replies that the money should go where each dollar earns the most contribution. The analytics group estimated how many extra units each option would sell in 2027 (Exhibit 3). The board also asks which of the three segments is most worth the attention of a company that has just been split from a monopoly, and how Coat stands against what Performance buyers want.\n\nPrepare advice for the board. Cite the exhibits; no other knowledge of the industry is needed.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Segment analysis, Round 0 Courier (units in thousands)",
+     "columns": [
+      "Segment",
+      "Demand 2026",
+      "Growth 2027",
+      "Price range 2026",
+      "Criteria and weights",
+      "Ideal position (Perf / Size)",
+      "Ideal age",
+      "MTBF range"
+     ],
+     "rows": [
+      [
+       "High End",
+       "2,979",
+       "16.2%",
+       "$30-$40",
+       "Positioning 43%, Age 29%, MTBF 19%, Price 9%",
+       "8.9 / 11.1",
+       "0",
+       "20,000-25,000"
+      ],
+      [
+       "Performance",
+       "2,234",
+       "19.8%",
+       "$25-$35",
+       "MTBF 43%, Positioning 29%, Price 19%, Age 9%",
+       "9.4 / 16.0",
+       "1.0",
+       "22,000-27,000"
+      ],
+      [
+       "Size",
+       "2,314",
+       "18.3%",
+       "$25-$35",
+       "Positioning 43%, Age 29%, MTBF 19%, Price 9%",
+       "4.0 / 10.6",
+       "1.5",
+       "16,000-21,000"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Chester's three high-technology products, Round 0 Courier (units in thousands)",
+     "columns": [
+      "Product",
+      "Segment",
+      "Price",
+      "Reported CM",
+      "Total units sold",
+      "Units sold in own segment",
+      "Utilisation",
+      "Age",
+      "MTBF",
+      "Position (Perf / Size)",
+      "Sales budget 2026 ($000)",
+      "Accessibility",
+      "Customer survey score"
+     ],
+     "rows": [
+      [
+       "Cid",
+       "High End",
+       "$38.00",
+       "33.4%",
+       "366",
+       "366",
+       "46%",
+       "1.7",
+       "23,000",
+       "8.0 / 12.0",
+       "800",
+       "48%",
+       "21"
+      ],
+      [
+       "Coat",
+       "Performance",
+       "$33.00",
+       "22.8%",
+       "358",
+       "317",
+       "73%",
+       "2.5",
+       "25,000",
+       "9.4 / 15.5",
+       "700",
+       "37%",
+       "20"
+      ],
+      [
+       "Cure",
+       "Size",
+       "$33.00",
+       "29.9%",
+       "314",
+       "307",
+       "63%",
+       "2.6",
+       "19,000",
+       "4.0 / 11.0",
+       "700",
+       "42%",
+       "27"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 3: Options for the extra $1.0 million (analytics group estimates, invented for this exam; first-year effect only)",
+     "columns": [
+      "Option",
+      "Extra cost ($000)",
+      "Extra units 2027 (thousand)"
+     ],
+     "rows": [
+      [
+       "A: Cid sales budget +$1.0M",
+       "1,000",
+       "25"
+      ],
+      [
+       "B: Coat sales budget +$1.0M",
+       "1,000",
+       "30"
+      ],
+      [
+       "C: Cure sales budget +$1.0M",
+       "1,000",
+       "20"
+      ],
+      [
+       "D: Keep $1.0M as cash",
+       "0",
+       "0"
+      ]
+     ]
+    }
+   ],
+   "source": "CP136220_1_Round_0_2026.pdf p.4-9; Capstone_User_Guide_v4.pdf p.8-12; Capstone_User_Guide_v4.pdf p.21-26",
+   "inferred": true,
+   "questions": [
+    {
+     "id": "B1q1",
+     "points": 11,
+     "area": "P",
+     "prompt": "Definition: a product stands well against its segment when it is near the ideal position, at the ideal age, at the top of the MTBF range and priced near the bottom of the price range, each criterion weighted by the segment's importance weights. Using Exhibits 1 and 2, how does Coat stand against what Performance buyers want? Name its strongest fit and its biggest weighted gap, and say how you compared gaps in different units. (11 points)",
+     "concepts": [
+      {
+       "label": "MTBF: 25,000 in 22,000-27,000, 2,000 below the top, weight 43%",
+       "any": [
+        "mtbf",
+        "25,000",
+        "43%",
+        "2,000"
+       ]
+      },
+      {
+       "label": "Positioning: about 0.5 from the ideal spot, weight 29%",
+       "any": [
+        "positioning",
+        "0.5",
+        "29%",
+        "ideal"
+       ]
+      },
+      {
+       "label": "Price: $33 vs a $25-$35 range, $8 above the bottom, weight 19%",
+       "any": [
+        "price",
+        "$33",
+        "19%",
+        "$8",
+        "80%"
+       ]
+      },
+      {
+       "label": "Age: 2.5 vs 1.0 on the lightest weight (9%)",
+       "any": [
+        "age",
+        "2.5",
+        "9%"
+       ]
+      },
+      {
+       "label": "Weights each gap (share of range x weight) and names the biggest: MTBF 17.2 vs price 15.2",
+       "any": [
+        "17.2",
+        "15.2",
+        "weighted",
+        "share of the range",
+        "biggest"
+       ]
+      }
+     ],
+     "model": "Coat's strongest fit is positioning: 9.4 / 15.5 against an ideal of 9.4 / 16.0, 0.5 away, on a 29% weight. Its biggest weighted gap is MTBF: 25,000 is 2,000 hours below the 27,000 top, 40% of the 5,000 range, and 0.40 x 43 = 17.2. Price is close behind: $33 is $8 above the $25 bottom, 80% of the $10 range, and 0.80 x 19 = 15.2. On this method MTBF is the biggest gap (17.2 against 15.2); another stated method can rank price first, and the named gap must follow the student's own figures. Age 2.5 against 1.0 sits on the lightest weight, 9%. I put gaps on one scale as distance over the range times the weight; the exhibits print no range for positioning or age, so for those I judge the gap directly.",
+     "rubric": [
+      {
+       "pts": 4,
+       "text": "Each criterion's gap stated with its weight, 1 each (positioning 0.5 from ideal at 29%; MTBF 2,000 below the top at 43%; price $8 above the bottom at 19%; age 2.5 vs 1.0 at 9%)"
+      },
+      {
+       "pts": 3,
+       "text": "One stated method for common units (e.g. gap as a share of the range x weight), applied to MTBF and price (e.g. 17.2 and 15.2). A bound or a stated judgement is enough for positioning and age, because the exhibits print no range for them"
+      },
+      {
+       "pts": 2,
+       "text": "Names the biggest weighted gap, and it is the largest under the student's own figures"
+      },
+      {
+       "pts": 2,
+       "text": "Names positioning as the strongest fit, with a reason"
+      }
+     ],
+     "fullMark": "Top marks need each gap stated with its weight, one stated method for putting MTBF and price on one scale (positioning and age judged directly, since no range is printed), a biggest gap that follows from the student's own figures, and positioning named as the strongest fit with a reason."
+    },
+    {
+     "id": "B1q2",
+     "points": 11,
+     "area": "P",
+     "prompt": "Definition: a segment is worth being in when its demand, its growth and the margin a product can earn there are large enough, given the competition it faces. Compare High End, Performance and Size using Exhibits 1 and 2 (Chester's units in each segment are in Exhibit 2) and say which is most worth being in and which least. Use at least two calculations. (11 points)",
+     "concepts": [
+      {
+       "label": "Units added next year (about 483, 442, 423) or 2027 demand",
+       "any": [
+        "483",
+        "442",
+        "423",
+        "growth",
+        "units added"
+       ]
+      },
+      {
+       "label": "Contribution per unit (Cid 12.69, Cure 9.87, Coat 7.52)",
+       "any": [
+        "12.69",
+        "9.87",
+        "7.52",
+        "per unit"
+       ]
+      },
+      {
+       "label": "Chester's share and extra contribution (about 753, 554, 472 $000)",
+       "any": [
+        "753",
+        "554",
+        "472",
+        "share",
+        "12.3%",
+        "14.2%",
+        "13.3%"
+       ]
+      },
+      {
+       "label": "Competition: seven identical products so no separation; price weight 9% vs 19%",
+       "any": [
+        "identical",
+        "competition",
+        "price weight",
+        "9%",
+        "19%"
+       ]
+      },
+      {
+       "label": "Highest growth rate is not the biggest gain",
+       "any": [
+        "19.8%",
+        "rate",
+        "base"
+       ]
+      },
+      {
+       "label": "Commits to a ranking",
+       "any": [
+        "rank",
+        "most",
+        "least",
+        "best"
+       ]
+      }
+     ],
+     "model": "Most worth being in: High End; least: Performance. Units added in 2027: High End 2,979 x 16.2% = 483k; Performance 2,234 x 19.8% = 442k; Size 2,314 x 18.3% = 423k. Contribution per unit (price x CM): Cid $12.69, Cure $9.87, Coat $7.52. Chester's shares from Exhibit 2: 366/2,979 = 12.3%, 307/2,314 = 13.3%, 317/2,234 = 14.2%. Extra contribution at today's share: High End 483 x 12.3% x 12.69 = $753K; Size $554K; Performance $472K. Performance grows fastest but has the thinnest margin. All seven firms run identical products, but Chester's High End share (12.3%) is below an equal one-in-seven split (14.3%), so products from other segments also sell there: High End is the most contested by share, and it still earns the most; Performance buyers weigh price at 19% against 9%, so price pressure is hardest there. Limit: High End's ideal age is 0, so staying on top needs frequent revision.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Demand for all three segments: units added (demand x growth) or 2027 demand (demand x (1 + growth))"
+      },
+      {
+       "pts": 2,
+       "text": "Contribution per unit computed (price x CM) for the three products"
+      },
+      {
+       "pts": 2,
+       "text": "Combines units, Chester's share (units / demand from Exhibit 2, or a stated assumption) and margin into a comparison"
+      },
+      {
+       "pts": 2,
+       "text": "Addresses competition as the definition asks (e.g. Chester's High End share 12.3% is below an equal one-in-seven split of 14.3%, so High End is the most contested by share) or price sensitivity (9% vs 19% price weight)"
+      },
+      {
+       "pts": 2,
+       "text": "Commits to a ranking with reasons from the exhibits"
+      },
+      {
+       "pts": 1,
+       "text": "Names a limit of the comparison not given in the question (e.g. High End's ideal age of 0 needs frequent revision; growth rates may not hold)"
+      }
+     ],
+     "fullMark": "Top marks need the three calculations combined into one comparable figure, a ranking that follows from it, and a reason beyond size (growth rate against units, margin, or price sensitivity)."
+    },
+    {
+     "id": "B1q3",
+     "points": 11,
+     "area": "R",
+     "prompt": "Definition: Accessibility belongs to the segment and fades by one third each year if it is not funded; Awareness belongs to the product. Assume the extra units from a sales budget fade by one third a year after 2027 in the same way. Using Exhibits 2 and 3, where should the next $1.0 million go? Give a recommendation, the strongest objection, the key assumption it depends on, and what evidence would change your mind. Show at least one calculation. (11 points)",
+     "concepts": [
+      {
+       "label": "Recommends one option or holds the cash (D)",
+       "any": [
+        "keep",
+        "cash",
+        "option d",
+        "hold",
+        "option a",
+        "recommend"
+       ]
+      },
+      {
+       "label": "First-year contribution: 25 x 12.69 = 317; 30 x 7.52 = 226; 20 x 9.87 = 197, each below the 1,000 cost",
+       "any": [
+        "317",
+        "226",
+        "197",
+        "below",
+        "per dollar",
+        "0.32"
+       ]
+      },
+      {
+       "label": "Carry-over with a one-third fade: 317 + 211 + 141 = 669 over 3 years; 951 at most",
+       "any": [
+        "669",
+        "951",
+        "third",
+        "fade",
+        "carry",
+        "3 x"
+       ]
+      },
+      {
+       "label": "Payback conclusion: even A does not repay its cost",
+       "any": [
+        "pay back",
+        "payback",
+        "repay",
+        "below",
+        "less than"
+       ]
+      },
+      {
+       "label": "Strongest objection answered (marketing director: Coat; or growth)",
+       "any": [
+        "objection",
+        "coat",
+        "marketing director",
+        "19.8%"
+       ]
+      },
+      {
+       "label": "Assumption and evidence with a number (e.g. A repays within three years if extra units reach about 37,000)",
+       "any": [
+        "assum",
+        "estimate",
+        "27",
+        "would change",
+        "courier",
+        "evidence",
+        "37,000",
+        "37k"
+       ]
+      }
+     ],
+     "model": "Keep the $1.0M as cash (D) for 2027. Extra contribution is units x price x CM: A 25k x $12.69 = $317K; B 30k x $7.52 = $226K; C 20k x $9.87 = $197K. Each is below the $1,000K cost. Carry-over: if the effect fades by a third a year, A earns 317 + 211 + 141 = $669K over 3 years and at most 3 x 317 = $951K ever, still below its cost; B and C are lower. None repays itself on these estimates. Objection: the marketing director says Performance grows fastest (19.8%) and Coat's Accessibility is lowest. Answer: B returns $0.23 per dollar against A's $0.32. Assumption: the analytics estimates and the one-third fade hold. Change my mind: a test showing A sells about 37,000 extra units or more (1,000 / 2.11 / 12.69) repays its cost within three years; at 26.3k it breaks even only if the effect lasts forever.",
+     "rubric": [
+      {
+       "pts": 1,
+       "text": "Gives a clear recommendation (A, D or a justified alternative)"
+      },
+      {
+       "pts": 2,
+       "text": "First-year effect for all three options computed correctly from units x price x CM (317, 226, 197), or return per dollar"
+      },
+      {
+       "pts": 2,
+       "text": "Carry-over summed over a stated horizon, e.g. 317 + 211 + 141 = $669K over 3 years, or the $951K limit (3 x 317)"
+      },
+      {
+       "pts": 1,
+       "text": "A correct payback conclusion from it (with a one-third fade none repays $1,000K)"
+      },
+      {
+       "pts": 2,
+       "text": "Strongest objection to their own choice, answered with a figure or case fact"
+      },
+      {
+       "pts": 1,
+       "text": "Names the key assumption (e.g. the estimates hold, the fade rate)"
+      },
+      {
+       "pts": 2,
+       "text": "Specific evidence that would change the view, with a level or a named test, and which way the money moves"
+      }
+     ],
+     "fullMark": "Top marks need the carry-over summed correctly (a 3-year sum or the 3 x limit, not a mixed figure), a payback conclusion that follows, and a change-of-mind level derived from the break-even."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# Your own progress: never commit it
+progress/
+comm401-progress*.json
+progress*.json
+received-*.json
+*.log
+*.tmp
+
+# Generated or local
+build/
+backups/
+__pycache__/
+.DS_Store
+.env

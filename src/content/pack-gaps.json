@@ -1,0 +1,2324 @@
+{
+ "lessons": [
+  {
+   "id": "nonmarket",
+   "title": "Nonmarket environment: governments, society, stakeholders and ethics",
+   "lecture": "Week 10 Nonmarket Strategy (slides not posted; assigned text Ch 10)",
+   "areas": [
+    "E",
+    "R",
+    "F"
+   ],
+   "source": "Comm 401 syllabus F26.pdf p.7; Mastering Strategic Management (Saylor, the syllabus's free text) Ch 3.2, Ch 10.1-10.2; Comprehensive_Business_Review.pdf p.106-114",
+   "summary": "Use it when a law, a regulator, a public campaign or a stakeholder conflict shapes the decision, not a rival's move.",
+   "explain": [
+    "The general environment holds what a firm largely cannot control. PESTEL sorts it into six parts: political (tax, trade, tariffs, government stability), economic, social (demographics, cultural trends, consumer activism), technological, environmental and legal (employment, safety and antitrust laws, intellectual property). The nonmarket side is mostly the political, social and legal parts.",
+    "One trend can help one firm and hurt another. In the text, tighter immigration rules raise farm labour costs, so Subway pays more for lettuce and must absorb the cost or raise prices. On the exam, trace the trend to the specific firms in the case, the same way you treat competitors.",
+    "Stakeholders are the people and groups with a stake in the firm. Primary stakeholders are directly affected by a decision (employees, customers, managers); secondary stakeholders are affected indirectly. The agency problem: managers may prefer short-term pay and job safety, while owners want long-term value. The board exists to check this.",
+    "The social responsibility pyramid has four levels: be profitable (required), obey the law (required), be ethical (expected), be a good corporate citizen (desired). Compliance with the law is often not the same as acting responsibly. The triple bottom line judges success on people, planet and profits.",
+    "Four steps for an ethical decision: investigate the ethical issues; identify the primary stakeholders; increase the alternatives to three or more; inspect the consequences of each (probability, fairness, feasibility, risk, costs and benefits, rights). Five lenses test an option: utilitarian, individual rights, fairness, common good, virtue."
+   ],
+   "example": "The text's bottled-water case: the environmental segment (treated tap water tastes bad) created demand for bottled water. The social segment (consumers hostile to plastic waste) and the economic segment (people cutting costs switch to Brita filters) then turned into threats. One industry, three PESTEL parts, pulling in different directions.",
+   "useWhen": "The case mentions a new law, tariff, regulator, licence, public campaign, community or employee pressure, or an ethical shortcut that would raise profit.",
+   "trap": "Stopping at 'it is legal', or listing all six PESTEL letters instead of tracing the one trend that changes this firm's decision against its named rivals.",
+   "emphasis": [
+    {
+     "text": "Nonmarket Strategy: Managing the political environment. Nonmarket Strategy: Managing the social environment. [Text: Ch 10]",
+     "source": "Comm 401 syllabus F26.pdf p.7"
+    },
+    {
+     "text": "The week 10 lecture slides were not posted on D2L. This lesson uses the assigned chapter and the D2L business review, not the lecture.",
+     "source": "D2L content tree, read 2026-12-12"
+    },
+    {
+     "text": "Compliance with the law is often not the same thing as acting in a responsible or ethical manner.",
+     "source": "Comprehensive_Business_Review.pdf p.107"
+    },
+    {
+     "text": "Choosing between ethical and unethical business practices is not only a moral issue; it can also determine whether an organization prospers or dies.",
+     "source": "Mastering Strategic Management (Saylor, the syllabus's free text) Ch 10.2"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "present-defend",
+   "title": "Defending a recommendation: point first, three reasons, answer the challenge",
+   "lecture": "Case competition guidelines and rubric; Comprehensive Business Review Ch 10",
+   "areas": [
+    "R"
+   ],
+   "source": "Guidelines for Case Competition Presentations (1).pdf p.1; COMM 401 Case Competition Rubric (1).pdf p.1-2; Comprehensive_Business_Review.pdf p.118-121; Announcements.md, Final Exam Guidance (2026-12-04); Comm 401 syllabus F26.pdf p.2",
+   "summary": "Trains learning outcome 6 and the exam advice 'defend each conclusion in two sentences': lead with the answer, back it with case facts, answer a challenge without retreating.",
+   "explain": [
+    "The case competition guidelines ask you to be 'point first': lead with the recommendation and its expected impact, then show how you got there. Judges ask questions at any time, and any team member may be asked.",
+    "The rubric rewards recommendations that are feasible with the firm's resources and within its control, supported by data with an estimate of financial impact, and that name key risks with implementation steps and timing.",
+    "The rubric separates analysis levels. Outstanding: 'insightful, evidence-based, and clearly sets up the recommendations'. Proficient: 'accurate and complete but largely descriptive'. Description alone caps you below the top band.",
+    "The review guide's FIT model: Frame the message (the rule of three, be concise), Illustrate it (simple visuals, one story), Train for delivery (practise aloud, get honest feedback).",
+    "The exam advice: 'Be able to write conclusions and defend each in two sentences.' To answer a challenge, restate the conclusion, give the case fact that supports it, concede what the challenge gets right, and say what evidence would change your mind."
+   ],
+   "example": "The rubric's recommendation band. Proficient pivots are 'plausible but generic or thinly supported; implementation is only sketched'. Outstanding pivots are 'specific, supported by data, and directly address the core competitive problem; risks and implementation are credibly addressed'.",
+   "useWhen": "Any recommendation question, and the last two sentences of every exam answer.",
+   "trap": "Opening with background instead of the answer, or meeting a challenge by repeating the recommendation more loudly instead of citing a fact and naming the assumption.",
+   "emphasis": [
+    {
+     "text": "Present and defend a strategic recommendation to a senior audience by responding to challenges to the analysis (learning outcome 6).",
+     "source": "Comm 401 syllabus F26.pdf p.2"
+    },
+    {
+     "text": "You might consider being point first, i.e. leading with your recommendations and expected impact.",
+     "source": "Guidelines for Case Competition Presentations (1).pdf p.1"
+    },
+    {
+     "text": "Be able to write conclusions and defend each in two sentences.",
+     "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "design-thinking",
+   "title": "Design thinking: start from the customer's problem (week 9; no slides posted)",
+   "lecture": "Week 9 Design Thinking (slides not posted)",
+   "areas": [
+    "V",
+    "R"
+   ],
+   "source": "Comm 401 syllabus F26.pdf p.4, p.7",
+   "summary": "The course files only name this week. Use it to find what customers value before choosing among alternatives. The method below is inferred.",
+   "explain": [
+    "What the course files say: week 9 covered 'Intro to Design Thinking', 'Design Thinking principles' and 'Linking design thinking to strategy', with a shopping-trip exercise. A Design Thinking assignment counted towards the in-class exercises. The slides were not posted on D2L, so everything after this point is inferred.",
+    "Inferred, common teaching: design thinking starts with the user. Observe and understand the user's real problem, define it, generate many ideas, build a cheap prototype and test it with users before committing money.",
+    "Inferred link to the exam: it feeds 'value created' (what the customer would pay for and why), and it helps generate alternatives that differ in substance. A test with users is also a clean answer to 'what evidence would change your mind'."
+   ],
+   "example": "Inferred example: before a grocer redesigns its stores, a team follows ten shoppers on a real trip and notes where they stall (finding items, the checkout queue). The fix with the most value is the one that removes the biggest stall, not the one the managers liked first.",
+   "useWhen": "A case gives customer observations, complaints or behaviour and asks what the firm should offer or test.",
+   "trap": "Treating it as brainstorming without users, or skipping the cheap test and committing the full budget to the first idea.",
+   "emphasis": [
+    {
+     "text": "Week 9: Intro to Design Thinking; Design Thinking principles; Linking design thinking to strategy; Prepare to take shopping trip; Design Thinking Assignment due Wed, Nov 18.",
+     "source": "Comm 401 syllabus F26.pdf p.7"
+    },
+    {
+     "text": "The Design Thinking assignment due in Week 9 counts toward this component (in-class exercises).",
+     "source": "Comm 401 syllabus F26.pdf p.4"
+    }
+   ],
+   "inferred": true
+  },
+  {
+   "id": "walmart-assignment",
+   "title": "The Walmart assignment: diagnose, redesign in three decisions, name the tempting wrong move",
+   "lecture": "Class 12 Global Strategy",
+   "areas": [
+    "R",
+    "P",
+    "E"
+   ],
+   "source": "Class 12 Global Strategy.pdf p.34-39, p.45; D2L Assignments.md (Redo Walmart's Entry Strategy)",
+   "summary": "Use it when a firm takes its home advantage into a new country, and the question asks what went wrong and how to redo the entry.",
+   "explain": [
+    "Part 1, diagnose: state the single biggest strategic mistake at entry in one sentence. Name the specific Walmart routine or capability and the local condition it collided with. Then answer: could Walmart have known this at entry, and what could it have done to find out?",
+    "Part 2, redesign: make three concrete decisions, one from each category. Entry mode (acquisition vs JV vs organic; minority vs control). Value proposition (price leadership vs convenience vs assortment vs local adaptation). Operating model (labour practices, supplier relationships, store format, decision rights).",
+    "For each Part 2 decision: state it clearly, explain how it fits the local context, and explain what Walmart would need to give up or change internally to make it work. The give-up line is what makes it a strategic choice and not a wish.",
+    "Part 3, tempting but wrong: name one move that sounds strategically attractive but would likely fail in this country. Explain why it tempts Walmart and why it would backfire in this specific country.",
+    "Failure facts on the slides. China: tried to appeal to both low- and high-end customers; customers made smaller, more frequent trips and did not shop in bulk; small stores that cut corners and avoided taxes beat it on price; giving local managers complete authority produced unexpected outcomes. Argentina: merchandise at first ill-suited to Argentines; no bulk shopping; organic (greenfield) growth limited its ability to scale quickly."
+   ],
+   "example": "China (slide 39). Routine: big-box stores built for bulk buying at everyday low prices. Local condition: shoppers make small, frequent trips, and small rivals with lower costs undercut on price. A Part 3 move (inferred, not on the slide): open more and bigger supercenters to win on scale. It tempts because scale is Walmart's home advantage. It backfires because the format does not match how people shop, so the volume never comes.",
+   "useWhen": "A question asks why an international entry failed, or asks you to redesign an entry for a named country.",
+   "trap": "Listing every problem (a laundry list) instead of one mistake, or proposing a redesign that gives up nothing.",
+   "emphasis": [
+    {
+     "text": "Identify the single biggest strategic mistake Walmart made at entry... Name the specific Walmart routine or capability and the local condition it collided with.",
+     "source": "Class 12 Global Strategy.pdf p.34"
+    },
+    {
+     "text": "Explain what Walmart would need to give up or change internally to make this work.",
+     "source": "Class 12 Global Strategy.pdf p.35"
+    },
+    {
+     "text": "Identify one move that sounds strategically attractive but would likely fail in this country.",
+     "source": "Class 12 Global Strategy.pdf p.36"
+    },
+    {
+     "text": "Did Walmart dominate in Canada because it had a clever strategy or because its main rival, Zeller's, had a strategy that failed?",
+     "source": "Class 12 Global Strategy.pdf p.45"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "disney-assignment",
+   "title": "The Disney assignment: how the businesses feed each other, and Eisner's real insight",
+   "lecture": "Class 9 Diversification & Vertical Integration",
+   "areas": [
+    "P",
+    "V",
+    "R"
+   ],
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.16, p.29-37, p.47; D2L Assignments.md (Disney in-class assignment)",
+   "summary": "Use it when a firm owns several businesses and the question asks which one drives profit, whether a business is worth more inside the firm, and what to stop doing.",
+   "explain": [
+    "Disney's businesses on the slides: films, hotels, stores and parks. Slide 33 draws an empty centre shaped like Mickey's head, and slide 34 asks 'Why? VRIO'. The centre was filled in class; reading it as the characters is inferred.",
+    "Eisner, short term: raised theme-park prices; admission 7 days a week; re-released films every 12-18 months instead of every 4-5 years; more licensing of the Disney name and characters; film hits rose from a 4% to a 14% share.",
+    "Eisner, long term: national advertising of the Disney brand; reinvested in Disney University to keep the culture; hired outsiders to replace 'Walt-era hangovers' and bring new ideas; opened the first international parks and expanded the original ones; raised film output from 4 to 18 a year.",
+    "Slide 37: profit improved by $363 million, and Eisner was paid $203 million in stock options. 'All he did was Marketing 101: raise prices?' No: his greatest strategic insight was to invest whatever it took to make a hit animated cartoon every year. Why it matters (inferred): a price rise captures existing value once, while each new hit renews the characters that the parks, stores, hotels and licensing all sell.",
+    "The assignment (slide 47): one sentence on how Disney created value across its businesses, and which business drives Disney's profit in 2026. Pick one business: is it worth more inside Disney than alone or with another owner? Name the specific link, or say there is none. Recommend in one sentence: the move, the business it centres on, and what Disney stops doing. Support it with last week's decision matrix (no need for 3 alternatives), then state the strongest argument against it.",
+    "Slide 16, the Eight Ss of value from diversification: employing Slack, creating Synergy, Shared knowledge, Similar business models, Spreading capital, Stepping stone to a new industry, Stopping competitors, Staying ahead of technology."
+   ],
+   "example": "Applied (inferred): the parks are worth more inside Disney, because each new hit film gives them a new attraction and a reason to return. The parks in turn keep the characters in front of families between films. A stand-alone park owner would have to license those characters at a price that takes most of that value.",
+   "useWhen": "A multi-business firm, a question on which unit drives profit, a 'worth more inside or outside' test, or a 'what should it stop doing' recommendation.",
+   "trap": "Calling price rises the strategy, or answering 'synergy' without naming the specific link between two businesses.",
+   "emphasis": [
+    {
+     "text": "Greatest strategic insight was to invest whatever it took to make a hit animated cartoon every year.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.37"
+    },
+    {
+     "text": "Is it worth more inside Disney than it would be on its own or with another owner? Name the specific link to the rest of Disney that makes the difference, or say there isn't one.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.47"
+    },
+    {
+     "text": "Make a recommendation in one sentence: the move, the business it centres on, and what Disney stops doing.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.47"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "root-cause-5whys",
+   "title": "5 Whys and the fishbone: from a sign to the cause",
+   "lecture": "Class 4 Internal Analysis_ Cost and Differentiation Strategies",
+   "areas": [
+    "F",
+    "I"
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-19",
+   "summary": "Use it when a case gives you a visible problem (lost customers, falling sales) and the question asks for the underlying cause.",
+   "explain": [
+    "5 Whys is a series of questions that leads to the cause. State the problem, then ask why. It usually takes about 5 why questions to reach the cause.",
+    "Have several people do the procedure, and allow each different answer to have its own branch. Graph the branches with a fishbone diagram.",
+    "Use general categories for the bones: Environment, Equipment/Materials, Standard Operating Procedures, Strategy, Structure, Culture, Incentives (the slide's list continues). The template also shows People, Management, Materials and Process.",
+    "It is a messy process, and that is OK. The important step: look for common causes and draw conclusions. A root that shows up at the end of several branches is the one worth fixing.",
+    "The slide's reflection asks what the purpose of 5 Whys is. It serves the 'cause vs signs' step of framing: the problem you are told about is usually a sign, and the decision must target the cause."
+   ],
+   "example": "Ice-cream shop (slide 18): 'We are losing customers because lines are too long.' Branch 1: soft-serve machines too slow (cream must freeze, 5 minutes a gallon; only one low-capacity machine; bigger machines too expensive). Branch 2: too many customers 3-9pm (space too small because the shop cannot afford more, because of low winter sales, because of the seasonality of ice cream; a 50%-off promotion raises volume at low profit; no time limits). Branch 3: not enough employees serving (high turnover from low wages and short-term jobs, from the seasonality of the business). Seasonality sits at the end of two branches: a common cause.",
+   "useWhen": "The case states a symptom and asks why, or asks what management should fix first.",
+   "trap": "Stopping at the first 'why' (for example 'buy a bigger machine') when the common root (seasonality) would bring the problem back.",
+   "emphasis": [
+    {
+     "text": "A series of questions that lead to the cause. State problem then ask why. Usually take 5 why questions to get to cause.",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17"
+    },
+    {
+     "text": "Important Steps: look for common causes and draw conclusions.",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.18"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "vrio-stress-test",
+   "title": "Stress-testing a VRIO analysis: the AI handout and the cheaper rival",
+   "lecture": "Class 5 Airborne Express",
+   "areas": [
+    "I"
+   ],
+   "source": "Class 5 Airborne Express.pdf p.39-40; D2L Assignments.md (Dollarama VRIO Analysis)",
+   "summary": "Use it when you must judge someone else's VRIO claims, or test whether an advantage survives a new, cheaper rival.",
+   "explain": [
+    "Activity 1 (slide 39): an AI tool produced a handout analysing Dollarama. With your team, identify at least five problems (errors, unsupported claims, weak reasoning, or missing points), then rewrite the first section, the VRIO analysis of Dollarama.",
+    "Activity 2 (slide 40): Temu offers cheaper prices on many of the same products. Which of your VRIO elements survive and which do not?",
+    "What each problem type looks like (inferred; the handout itself is not in the course files). An error: a wrong fact, or a VRIO term misapplied, such as calling low prices a resource when they are an outcome. An unsupported claim: 'rare' with no evidence that rivals lack it. Weak reasoning: 'valuable, therefore an advantage', skipping rarity, imitability and organisation. A missing point: no organisation check, or no named rival.",
+    "The Temu test is an imitability and substitution test. An element survives if the new rival cannot match it at a similar cost, or if it serves a need the cheaper offer does not meet. It fails if the rival matches or beats it.",
+    "The four questions come from the VRIO lesson: valuable, rare, costly to imitate, organised to capture. All four give a sustained advantage; valuable alone is only parity."
+   ],
+   "example": "Inferred illustration: a dollar store's low prices do not survive an online rival that is 30% cheaper. Stores within a short drive, where shoppers take items home the same day, may survive. The online rival makes buyers wait 7-10 days.",
+   "useWhen": "The question gives you an analysis to critique, or a new entrant with a lower price.",
+   "trap": "Treating an outcome (low prices, market leadership, high share) as the resource, so the VRIO test never reaches the activity behind it.",
+   "emphasis": [
+    {
+     "text": "Identify at least five problems (errors, unsupported claims, weak reasoning, or missing points), then rewrite the first section on VRIO analysis of Dollarama.",
+     "source": "Class 5 Airborne Express.pdf p.39"
+    },
+    {
+     "text": "Temu offers cheaper prices on many of the same products. Which of your VRIO elements survive and which don't?",
+     "source": "Class 5 Airborne Express.pdf p.40"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "strategic-groups",
+   "title": "Strategic group maps: who you really compete with",
+   "lecture": "Class 2 External Analysis",
+   "areas": [
+    "E"
+   ],
+   "source": "Class 2 External Analysis.pdf p.4, p.6-7, p.15; Mastering Strategic Management (Saylor, the syllabus's free text) Ch 3.4 (Mapping Strategic Groups)",
+   "summary": "Use it when an industry holds firms that compete in very different ways, and the question asks which rivals matter or where there is room to move.",
+   "explain": [
+    "Strategic group maps reveal clusters of firms that make similar competitive choices. Rivalry is strongest within a group and between adjacent groups, and the five-forces picture may differ by group.",
+    "Axes: choose enduring strategic dimensions that firms control, such as price, breadth, channel, integration or quality. Avoid outcome axes such as profitability.",
+    "Mobility barriers (capital, brand, channels, regulation, capabilities, technology) make it hard to move between groups. They explain why a profitable group is not crowded.",
+    "Best used to answer: who do we really compete with, where are the open lanes, and what would it take to move? Uses: market entry and repositioning, portfolio and brand ladders, pricing, predicting which rivals will react (the closest and adjacent groups), and M&A screening.",
+    "Less suitable when network effects or ecosystem control dominate, when firms pivot often across business models, or when the real differences cannot be shown in two dimensions."
+   ],
+   "example": "Slide 15 asks you to apply it with Five Forces to higher education: what are the strategic groups, and are the barriers to entry high or low? On the exam, place the case firm and its named rivals on two axes they choose (for example price level and service level) before judging rivalry.",
+   "useWhen": "Many firms in one industry, but only some of them really compete with the case firm.",
+   "trap": "Treating the whole industry as one set of rivals, or using profit or share as an axis.",
+   "emphasis": [
+    {
+     "text": "Strategic group maps reveal clusters of firms that make similar competitive choices, and where mobility barriers shape rivalry.",
+     "source": "Class 2 External Analysis.pdf p.6"
+    },
+    {
+     "text": "Who do we really compete with, where are the open lanes, and what would it take to move?",
+     "source": "Class 2 External Analysis.pdf p.7"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "value-stick",
+   "title": "The value stick and value maps: where the value goes, and what to improve",
+   "lecture": "Class 11 Blue Ocean Strategy Trader Joe's",
+   "areas": [
+    "V"
+   ],
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.27-32",
+   "summary": "Use it when a question asks how much value a firm creates, who gets it, or which customer or employee driver to invest in.",
+   "explain": [
+    "Willingness to pay (WTP): the most a buyer will pay. Willingness to sell (WTS): the least a supplier or employee will accept. Customer delight = WTP minus the price. Firm margin = the customer's price minus the supplier's price. Supplier surplus = the supplier's price minus WTS. For employees, the same gap is employee satisfaction.",
+    "On the stick, the segments run from WTS up to WTP, so total value created = WTP minus WTS. 'When companies find ways to increase customer delight, employee satisfaction, and supplier surplus, they expand the total amount of value they create.' It follows (inferred) that a price change only moves value between the customer and the firm. Raising WTP or lowering WTS creates more value.",
+    "Value proposition template: For (target customer) who (statement of the need or opportunity), our (product/service name) is (product category) that (statement of benefit).",
+    "How to build a value map: select the customer group; identify the value drivers; rank them; judge how well you satisfy each driver; judge how well your key competitors satisfy them; then improve the proposition by investing in performance on the key drivers.",
+    "Value maps work for employees and suppliers too: they show what drives willingness to sell. In the slide's bank example, Tatra lagged rival employers on the drivers that matter most to tellers."
+   ],
+   "example": "A cooking-class company: customers would pay up to $90 (WTP); the price is $60; it pays instructors $25 a class seat; instructors would accept $15 (WTS). Customer delight $30, firm margin $35, instructor surplus $10, total value created $75. A $5 price rise moves $5 from delight to margin; the total stays $75.",
+   "useWhen": "Pricing, wages or supplier terms, 'value created vs captured', or 'where should the firm invest to win customers or staff'.",
+   "trap": "Calling a price rise 'value creation'. It only changes who captures the value.",
+   "emphasis": [
+    {
+     "text": "Customer Delight (Surplus): WTP - buyer's price. Supplier Surplus: Supplier's price - WTS. Firm Margin: Customer's price - supplier's price.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.27"
+    },
+    {
+     "text": "Improve value proposition by investing in performance against key value drivers.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.30"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "capsim-finance",
+   "title": "Capsim finance: emergency loans, safe ending cash and credit terms",
+   "lecture": "Capsim Capstone Team Member Guide: Finance",
+   "areas": [
+    "P",
+    "R"
+   ],
+   "source": "CapSim Intro.pdf p.22-24; Capstone_User_Guide_v4.pdf p.15-18, p.26-27",
+   "summary": "Use it when a Capsim question shows a negative December 31 cash position or an emergency loan, or asks how to fund a capacity plan.",
+   "explain": [
+    "If you run out of cash, the simulation gives you an emergency loan for the exact shortfall (the guide's 'Big Al'). You pay one year of current-debt interest on it plus a 7.5% penalty. Emergency loans depress the stock price even when you are profitable.",
+    "The Capsim intro slides: how much you can borrow depends on your recent financial performance, especially any emergency loan. The maximum plant investment is set by last round's financial performance. It makes zero sense to borrow and buy back stock or retire bonds in the same round.",
+    "Safe ending cash (guide p.27): enter the worst-case forecast in Marketing and the best-case production schedule in Production. Then adjust current debt, bonds and stock until the December 31 cash position is positive. Actual results should land between the worst and best cases.",
+    "Credit terms (guide p.18). A/R lag is credit you give customers. Shortening it frees cash but cuts the survey score: no cut at 90 days, -0.7% at 60, -7% at 30, -40% at 0. A/P lag is credit you take from suppliers. Lengthening it keeps cash, but suppliers withhold material: 1% at 30 days, 8% at 60, 26% at 90, 63% at 120, all at 140. Shortages leave workers idle and raise labour cost per unit.",
+    "Limits (guide p.15-17): banks lend current debt up to about 75% of A/R plus 50% of projected inventory, then raise the limit 20% for growth. Stock buy-backs are capped at the lesser of 5% of outstanding shares or total equity, with a 1.5% fee."
+   ],
+   "example": "Short $8M on December 31 with current debt at 11%: interest $0.88M plus a 7.5% penalty of $0.6M, so $1.48M, and the stock price falls. Borrowing the $8M as current debt up front would have cost $0.88M with no penalty (guide p.17).",
+   "useWhen": "Negative projected cash, an emergency loan line in the Courier, a capacity plan to fund, or a proposal to change A/R or A/P.",
+   "trap": "Fixing cash by setting A/R to 0 days (survey score -40%) or A/P to 120 days (63% of material withheld).",
+   "emphasis": [
+    {
+     "text": "It Makes Zero Sense to Borrow & Buy Back/ Retire Same Time.",
+     "source": "CapSim Intro.pdf p.24"
+    },
+    {
+     "text": "Max Investments Limit Determined by Your Financial Performance Last Round.",
+     "source": "CapSim Intro.pdf p.22"
+    },
+    {
+     "text": "Emergency loans depress stock prices, even when you are profitable.",
+     "source": "Capstone_User_Guide_v4.pdf p.17"
+    }
+   ],
+   "inferred": false
+  }
+ ],
+ "items": [
+  {
+   "id": "nm-1",
+   "lesson": "nonmarket",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A province will tax single-use plastic cups from next January. FreshCup (200 cafés) uses only plastic cups. Its rival BeanStop switched to paper cups last year. Which reading uses the general environment the way the course wants?",
+   "choices": [
+    "It is an industry-wide cost shock: every café pays more for cups, so the sensible move is to raise menu prices in line with the other cafés",
+    "A political change raises FreshCup's cost against BeanStop, so FreshCup must decide before January whether to absorb it, pass it on or switch cups",
+    "It is a legal compliance matter: FreshCup should check what the law requires, file correctly and hand the issue to its lawyers, since a tax is a duty and not a choice",
+    "It is a social shift toward greener habits: customers now prefer paper cups, so FreshCup should answer that taste before it answers the tax"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Treats the cafés as one block. BeanStop already switched to paper, so the tax raises FreshCup's cost and not BeanStop's.",
+    "Right: name the PESTEL part, trace it to the named firms, and frame the decision with its deadline.",
+    "A tax that changes FreshCup's cost against a named rival is a strategy question: the firm cannot change the law, but it can choose how to respond.",
+    "The trigger in the stem is a government tax (political). Nothing in the stem says customer taste has moved."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ],
+   "source": "Mastering Strategic Management (Saylor, the syllabus's free text) Ch 3.2; Announcements.md, Final Exam Guidance (2026-12-04)",
+   "inferred": true
+  },
+  {
+   "id": "nm-2",
+   "lesson": "nonmarket",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A clothing brand can cut costs 8% by moving to a supplier that meets every local law but whose working conditions are condemned by human-rights groups. The CFO says: 'It's legal, so there's no issue.' On the social responsibility pyramid, which level does the CFO skip?",
+   "choices": [
+    "Economic: the 8% saving is a short-term gain, and the pyramid asks the firm to protect its long-run profit first",
+    "Legal: a supplier condemned by human-rights groups is breaking the standards that the pyramid requires every firm to meet",
+    "Ethical: legality is required, but doing what is right and avoiding harm is expected, and the CFO stops at legal",
+    "None: the required levels, profit and law, are the firm's duty, and ethics above them is a bonus that a firm may leave out"
+   ],
+   "answer": 2,
+   "feedback": [
+    "The move meets the profit level: it cuts costs 8%. The CFO is not skipping it.",
+    "The stem says the supplier meets every local law, so the legal level is met. The criticism comes from outside the law.",
+    "Right: being legal is required, but being ethical is expected. The pyramid separates the two, and the CFO treats them as one.",
+    "The pyramid puts an ethical level above legal and calls it expected, not a bonus. The CFO treats legal as the last step."
+   ],
+   "cause": [
+    "misread",
+    "misread",
+    "",
+    "concept"
+   ],
+   "source": "Mastering Strategic Management (Saylor, the syllabus's free text) Ch 3.2; Comprehensive_Business_Review.pdf p.106-114",
+   "inferred": true
+  },
+  {
+   "id": "nm-3",
+   "lesson": "nonmarket",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A paper mill plans to close its plant in a town of 9,000. Who are the primary stakeholders, in the review guide's sense?",
+   "choices": [
+    "The mill's employees at that plant and its managers, because the closure directly changes their jobs and pay",
+    "The town's restaurants and shops, because they depend on the plant's workers for sales and so feel the closure first",
+    "The provincial government, because it sets the closure notice rules and decides on support for the town",
+    "Local newspapers and community groups, because they will report on the closure and shape how the town sees the company"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: primary stakeholders are directly affected by the decision.",
+    "These groups are affected indirectly, through lost spending: they are secondary stakeholders, even if the effect is large.",
+    "The government may react to the closure, but the closure does not directly change its position, so it is secondary.",
+    "These groups are affected only through the town's reaction, not by the decision itself, so they are secondary."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ],
+   "source": "Mastering Strategic Management (Saylor, the syllabus's free text) Ch 3.2; Comprehensive_Business_Review.pdf p.106-114",
+   "inferred": true
+  },
+  {
+   "id": "nm-4",
+   "lesson": "nonmarket",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A CEO's bonus depends only on this year's earnings. She cuts R&D by 40% and earnings jump. Three years later the product line is outdated. What does the text call this, and who is meant to check it?",
+   "choices": [
+    "A legal-compliance problem: she cut R&D to lift her own pay and bonus, so the regulator is meant to check it",
+    "An agency problem: she gains short-term pay while owners lose long-term value, so the board of directors is meant to check it",
+    "A stakeholder conflict between employees and customers: R&D staff lose their jobs, so the union is meant to check it",
+    "A technology shock from the general environment: rivals' innovations outdated the line, so lenders are meant to check it"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Nothing in the stem says she broke a law; the issue is her pay incentive, so a regulator has nothing to check.",
+    "Right: the manager (agent) gains short-term while owners lose long-term value. Governing that conflict is the board's job.",
+    "Employees do lose, but the conflict in the stem is between the manager and the owners, and a union does not govern managers.",
+    "The line is outdated because she cut R&D, a choice made inside the firm, not because of an outside shock."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Mastering Strategic Management (Saylor, the syllabus's free text) Ch 10.1",
+   "inferred": true
+  },
+  {
+   "id": "nm-5",
+   "lesson": "nonmarket",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A team finds that a product may fail a safety test in cold weather. In five minutes it debates only two options: recall now, or say nothing. Which step of the ethical decision process has it skipped?",
+   "choices": [
+    "Investigate the ethical issues: the team never recognised that a cold-weather failure is a safety problem for users",
+    "Identify the primary stakeholders: the team has not listed the customers and employees whom a recall or silence would affect",
+    "Increase the alternatives to three or more, because the team stopped at two options after only five minutes",
+    "None: the team weighed the two options that matter, and the process can end once a clear choice emerges from them"
+   ],
+   "answer": 2,
+   "feedback": [
+    "The team did spot the issue: it is debating a possible safety failure, so this step was done.",
+    "The stem says nothing about who was or was not identified; the one gap it shows is the number of options.",
+    "Right: the third step widens the set to three or more options (for example, fix and retest, warn and limit use, then recall if needed).",
+    "The guide asks for at least three options, because the first two are often extremes; recall and silence are the two ends."
+   ],
+   "cause": [
+    "misread",
+    "misread",
+    "",
+    "concept"
+   ],
+   "source": "Mastering Strategic Management (Saylor, the syllabus's free text) Ch 3.2; Comprehensive_Business_Review.pdf p.106-114",
+   "inferred": true
+  },
+  {
+   "id": "nm-6",
+   "lesson": "nonmarket",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Managers ask: 'Who gains and who bears the harm if we close the rural branches, and is the difference justified?' Which of the five lenses are they using?",
+   "choices": [
+    "Utilitarian: it adds up gains and harms for everyone to see whether the total benefit of closing is positive",
+    "Individual rights: it asks whether closing a branch would violate anyone's rights",
+    "Fairness: it looks at how the gains and harms are spread and whether the unequal treatment has a just cause",
+    "Virtue: it asks whether closing the branches fits the character the firm wants to have"
+   ],
+   "answer": 2,
+   "feedback": [
+    "Utilitarian adds up the net benefit for everyone; it does not ask whether the spread between groups is just.",
+    "Rights asks whether anyone's rights are violated, not how gains and harms are split between groups.",
+    "Right: the fairness lens looks at how good and harm are distributed, and asks for a just cause for any unequal treatment.",
+    "Virtue asks whether the action fits the character the firm wants to have, not who gains and who is harmed."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ],
+   "source": "Comprehensive_Business_Review.pdf p.113",
+   "inferred": true
+  },
+  {
+   "id": "nm-s1",
+   "lesson": "nonmarket",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "stem": "DashNorth, a food-delivery app, takes a 25% commission from restaurants. The city council will vote in 60 days on a cap of 15%, after a public campaign by local restaurants. DashNorth's rival ParcelEats already charges 18% and earns more from a monthly customer subscription. DashNorth's CEO wants to spend $2M lobbying against the cap. Definition: the nonmarket environment is the political, social and legal setting that shapes a firm's choices outside market competition. Question (8 points): frame the decision, explain how the cap affects DashNorth compared with ParcelEats, and recommend a response, with the strongest objection to it.",
+   "concepts": [
+    {
+     "label": "Frames the decision: who decides, what, and the 60-day deadline",
+     "any": [
+      "60 days",
+      "before the vote",
+      "council vote",
+      "by the vote"
+     ]
+    },
+    {
+     "label": "Compares the effect on DashNorth with ParcelEats (commission share vs subscription)",
+     "any": [
+      "parceleats",
+      "subscription",
+      "18%"
+     ]
+    },
+    {
+     "label": "Names stakeholders: restaurants, customers, couriers, the council",
+     "any": [
+      "restaurant",
+      "stakeholder",
+      "council"
+     ]
+    },
+    {
+     "label": "Commits to one response",
+     "any": [
+      "recommend",
+      "should",
+      "i would"
+     ]
+    },
+    {
+     "label": "States the strongest objection and an assumption or evidence that would change the view",
+     "any": [
+      "objection",
+      "assum",
+      "evidence",
+      "if the vote",
+      "risk"
+     ]
+    }
+   ],
+   "model": "DashNorth's CEO must decide within 60 days how to respond to a proposed 15% commission cap. The cap cuts DashNorth's main revenue source by 40% per order, while ParcelEats, at 18% and with subscription income, loses far less. So the cap shifts relative position towards ParcelEats. I recommend DashNorth not spend $2M fighting restaurants in public. Instead, it should offer restaurants a voluntary tier at 15-18% with fewer services, and start a customer subscription like ParcelEats'. Strongest objection: if the cap passes anyway, lost revenue is large and lobbying might have stopped it. My answer: a fight against restaurants that are customers and voters risks both the vote and the relationship. Assumption: the council responds to the restaurants' campaign. If polling showed the cap would fail, lobbying would deserve a second look.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Frames who decides, what, and the 60-day deadline"
+    },
+    {
+     "pts": 2,
+     "text": "Compares the cap's effect on DashNorth vs ParcelEats with the case numbers"
+    },
+    {
+     "pts": 2,
+     "text": "Commits to a response that accounts for the stakeholders (restaurants, customers, council)"
+    },
+    {
+     "pts": 2,
+     "text": "Strongest objection answered, with an assumption and the evidence that would change the view"
+    }
+   ],
+   "fullMark": "A full-mark answer sees that the restaurants are both the source of the political pressure and DashNorth's own customers, so the response has to work in the market and the council at once.",
+   "source": "Mastering Strategic Management (Saylor, the syllabus's free text) Ch 3.2; Comprehensive_Business_Review.pdf p.110-114; Announcements.md, Final Exam Guidance (2026-12-04)",
+   "inferred": true
+  },
+  {
+   "id": "nm-x1",
+   "lesson": "nonmarket",
+   "area": "R",
+   "type": "explain",
+   "level": 2,
+   "stem": "Explain in your own words, as to a classmate who missed the class: why does 'it is legal' not settle a business decision? Use the social responsibility pyramid and one stakeholder.",
+   "concepts": [
+    {
+     "label": "Names the pyramid levels (profitable, legal, ethical, good citizen)",
+     "any": [
+      "pyramid",
+      "ethical",
+      "citizen",
+      "philanthrop"
+     ]
+    },
+    {
+     "label": "Says legal is required but ethical is expected, so they differ",
+     "any": [
+      "expected",
+      "not the same",
+      "beyond the law",
+      "more than legal"
+     ]
+    },
+    {
+     "label": "Uses a stakeholder to show the cost",
+     "any": [
+      "stakeholder",
+      "employee",
+      "customer",
+      "community"
+     ]
+    }
+   ],
+   "model": "The pyramid has four levels: be profitable and obey the law (both required), be ethical (expected), be a good corporate citizen (desired). A legal choice can still harm people the firm depends on. For example, a legal but unsafe supplier can cost the firm its customers' trust once the practice becomes public. So legality is the floor, and the decision still has to pass the ethical test.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Pyramid levels"
+    },
+    {
+     "pts": 1,
+     "text": "Legal vs ethical distinction"
+    },
+    {
+     "pts": 1,
+     "text": "Stakeholder consequence"
+    }
+   ],
+   "fullMark": "Adds that reputation is a resource: an ethical breach can destroy value the strategy relies on.",
+   "source": "Comprehensive_Business_Review.pdf p.107-108",
+   "inferred": false
+  },
+  {
+   "id": "pd-1",
+   "lesson": "present-defend",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Your exam answer must recommend whether a regional airline should add a second hub. Which opening sentence follows the course's 'point first' advice?",
+   "choices": [
+    "Since 2020 the airline industry has faced higher fuel costs, labour shortages and uneven demand, and a second hub must be judged against that background.",
+    "Add the second hub in Calgary next spring: it lifts connecting traffic by about 15% at a cost the airline can fund from cash.",
+    "Several factors bear on a second hub, including its cost, the expected demand and the likely response of competitors, and each is weighed below.",
+    "To begin, the airline's history, its present route network and its current financial position are reviewed, since they frame the hub decision."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Background first buries the answer; the guidelines ask for the recommendation and its impact first.",
+    "Right: decision, impact and feasibility in one sentence, then the reasons.",
+    "A list of factors to be weighed is not a position; the reader still has no answer.",
+    "History and current position are support, not the opening; they delay the answer."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Guidelines for Case Competition Presentations (1).pdf p.1; Announcements.md, Final Exam Guidance (2026-12-04)",
+   "inferred": true
+  },
+  {
+   "id": "pd-2",
+   "lesson": "present-defend",
+   "area": "R",
+   "type": "mcq",
+   "level": 3,
+   "stem": "A judge challenges you: 'Your plan assumes the rival won't match your price cut. Why should we believe that?' Which answer is strongest?",
+   "choices": [
+    "Our recommendation rests on the whole analysis, not on this one assumption, and the case facts we showed support the plan as a package.",
+    "That is a fair challenge, and the answer is a fallback: if the rival matches, we drop the cut and compete on service, so the plan survives either way.",
+    "The rival runs at 95% capacity (Exhibit 2), so matching would cost it margin on every unit. If it adds capacity next year, we would switch to the service option.",
+    "Price wars hurt every firm in an industry, so rivals in this sector usually hold their prices, and we expect this rival to do the same."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Defends the plan as a whole but never answers the judge's question about the rival matching the cut; no case fact supports the assumption.",
+    "A fallback concedes that the assumption may fail and abandons the price cut without testing it; it gives the judge no case fact.",
+    "Right: a case fact, the logic, and the evidence that would change the plan. That is the exam's 'objection, assumption, evidence'.",
+    "A general claim about industries ignores the specific rival in front of you and cites no case fact."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ],
+   "source": "COMM 401 Case Competition Rubric (1).pdf p.1; Announcements.md, Final Exam Guidance (2026-12-04)",
+   "inferred": true
+  },
+  {
+   "id": "pd-3",
+   "lesson": "present-defend",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A team's analysis slide lists the firm's market share, history, product line and prices, all accurate, but draws no conclusion. Which rubric band does that analysis most likely earn?",
+   "choices": [
+    "Outstanding: every figure is accurate and the picture is complete, which is the evidence the top band asks for",
+    "Proficient: accurate and complete but largely descriptive, because it never says what the facts mean for the decision",
+    "Challenged: key facts are missing or wrong, so the analysis sits in the bottom band for this component",
+    "The recommendation band, not the analysis band: a missing conclusion is a recommendation problem, not an analysis problem"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Outstanding needs insight that sets up the recommendation, not accuracy and completeness alone.",
+    "Right: the rubric's own wording for accurate description without a conclusion.",
+    "Nothing is missing or wrong in the stem; the gap is the 'so what'.",
+    "The stem asks about the analysis, and the rubric's analysis bands already judge whether it sets up a recommendation or only describes."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "misread"
+   ],
+   "source": "COMM 401 Case Competition Rubric (1).pdf p.1",
+   "inferred": true
+  },
+  {
+   "id": "pd-4",
+   "lesson": "present-defend",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "The review guide's FIT model asks you to frame a message with the rule of three. On a 12-point exam answer, what does that look like?",
+   "choices": [
+    "One conclusion first, then every supporting fact in the case, so the marker sees full coverage before the answer ends",
+    "One conclusion first, then three reasons, each tied to a case fact or number, so the marker sees the point at once",
+    "Three recommendations of equal weight, so the marker sees the range of options the team considered",
+    "Three paragraphs, the case background, the analysis and a closing summary, so the answer reads in a clear order"
+   ],
+   "answer": 1,
+   "feedback": [
+    "A long list is not the rule of three, and facts without a ranking hide the reasons that matter.",
+    "Right: conclusion first, three supported reasons. That is the rule of three applied to a written answer.",
+    "The exam asks you to commit; three options with no choice is not a recommendation.",
+    "Background and summary are not reasons, and the conclusion arrives last instead of first."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Comprehensive_Business_Review.pdf p.119-120; Announcements.md, Final Exam Guidance (2026-12-04)",
+   "inferred": true
+  },
+  {
+   "id": "pd-s1",
+   "lesson": "present-defend",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 6,
+   "stem": "You recommended that Northwind Outfitters, a mid-priced outdoor retailer, close its 12 smallest stores and move the $4M saved into online delivery. A board member says: 'Our small-town customers are loyal. Closing their stores will send them to the big-box rival. You are underestimating that risk.' Write your defence in at most four sentences: hold or adjust your position, using one fact, the assumption, and the evidence that would change your mind. Case facts: the 12 stores make 9% of sales and lose $1.1M a year; 40% of their customers already order online; the big-box rival is 30 km away from 9 of the 12 towns.",
+   "concepts": [
+    {
+     "label": "Holds or adjusts the position explicitly",
+     "any": [
+      "still recommend",
+      "hold",
+      "adjust",
+      "keep the recommendation",
+      "i would still"
+     ]
+    },
+    {
+     "label": "Uses a case fact (9%, $1.1M loss, 40% online, 30 km)",
+     "any": [
+      "9%",
+      "1.1",
+      "40%",
+      "30 km"
+     ]
+    },
+    {
+     "label": "Concedes what the challenge gets right",
+     "any": [
+      "fair",
+      "right that",
+      "agree",
+      "risk is real"
+     ]
+    },
+    {
+     "label": "Names the assumption and the evidence that would change the view",
+     "any": [
+      "assum",
+      "if ",
+      "evidence",
+      "would change"
+     ]
+    }
+   ],
+   "model": "I still recommend closing the 12 stores. They lose $1.1M a year on 9% of sales, and 40% of their customers already order online, so most of the demand can move with them. You are right that some loyal customers may defect, since the big-box rival is 30 km from 9 of the towns. My assumption is that online delivery keeps most of the rest. If a pilot closure showed more than half of a store's customers stopped buying from us, I would keep those stores and close only the worst ones.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Clear position first"
+    },
+    {
+     "pts": 2,
+     "text": "At least one case number used as support"
+    },
+    {
+     "pts": 1,
+     "text": "Concedes the valid part of the challenge"
+    },
+    {
+     "pts": 2,
+     "text": "Assumption plus a concrete test or evidence that would change the decision"
+    }
+   ],
+   "fullMark": "A full-mark answer turns the objection into a test (a pilot closure with a threshold), so the board can see exactly when the plan would change.",
+   "source": "Guidelines for Case Competition Presentations (1).pdf p.1; COMM 401 Case Competition Rubric (1).pdf p.1; Announcements.md, Final Exam Guidance (2026-12-04)",
+   "inferred": true
+  },
+  {
+   "id": "dt-1",
+   "lesson": "design-thinking",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A gym chain's members cancel after three months. Managers want to add more machines. In a design-thinking approach (inferred), what comes first?",
+   "choices": [
+    "Survey the current members on which new machines they want, and then buy the most requested ones",
+    "Watch and interview the members who cancelled, to find the real problem they had before choosing any fix",
+    "Cut membership prices for the first three months, because cost is a common reason that members leave",
+    "Copy the layout of the market leader, because its members stay longer and its design may be what they value"
+   ],
+   "answer": 1,
+   "feedback": [
+    "A survey of current members asks about the managers' fix, not why members who cancelled left.",
+    "Right (inferred method): understand the user's actual problem before choosing a fix.",
+    "A price cut is an untested solution built on a guess about why members leave.",
+    "Copying a rival skips your own customers' problem; the leader's members may stay for different reasons."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Comm 401 syllabus F26.pdf p.7",
+   "inferred": true
+  },
+  {
+   "id": "dt-2",
+   "lesson": "design-thinking",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A firm has two ideas for a new service and a $3M budget. Which design-thinking move (inferred) also answers the exam's 'what evidence would change your mind'?",
+   "choices": [
+    "Fund both ideas at $1.5M each, compare their sales after the launch of each, and keep the stronger one for next year",
+    "Build a cheap prototype of each, test it with 20 target customers, and fund the one that clears a set threshold",
+    "Ask a panel of senior managers to score both ideas against the firm's strategy and fund the higher score",
+    "Wait for a market-research report on both segments, then back the idea whose segment is growing faster"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Splitting the budget commits $3M before learning anything from customers, so the evidence arrives too late to change the decision.",
+    "Right: a cheap test with a threshold is evidence that can change the decision before the big spend.",
+    "Managers' scores are opinions, not evidence from the target customers, and they carry no threshold that could change the decision.",
+    "A growth report describes the segment, not these customers' reaction to either service, and waiting delays the test."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Comm 401 syllabus F26.pdf p.7; Announcements.md, Final Exam Guidance (2026-12-04)",
+   "inferred": true
+  },
+  {
+   "id": "dt-3",
+   "lesson": "design-thinking",
+   "area": "V",
+   "type": "mcq",
+   "level": 1,
+   "stem": "Which statement is actually in the COMM 401 course files about design thinking?",
+   "choices": [
+    "The syllabus names the five-stage design thinking model, and it can be tested on the final exam",
+    "Week 9 linked design thinking to strategy, and the syllabus lists a shopping-trip exercise for it",
+    "The course files place design thinking in week 2 with Five Forces, as a tool for judging an industry",
+    "The syllabus says the design thinking assignment is worth 20% of the final course grade by itself"
+   ],
+   "answer": 1,
+   "feedback": [
+    "No course file lists stages or says the model is on the exam.",
+    "Right: the syllabus lists 'Linking design thinking to strategy' and 'Prepare to take shopping trip'.",
+    "The syllabus puts design thinking in week 9, and nothing links it to Five Forces or to judging an industry.",
+    "The assignment counts within in-class exercises (15% in total), not 20% on its own."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ],
+   "source": "Comm 401 syllabus F26.pdf p.3-4, p.7",
+   "inferred": false
+  },
+  {
+   "id": "im-n1",
+   "lesson": "eharmony-decision",
+   "area": "R",
+   "type": "num",
+   "level": 2,
+   "stem": "Part C decision matrix (scores 1-5). Weights: competitive advantage 35%, profitability 30%, customer value 20%, feasibility 15%. Alternative X scores 5, 4, 5, 3. What is X's weighted total, out of 5?",
+   "answer": 4.4,
+   "tol": 0.01,
+   "unit": "out of 5",
+   "solution": [
+    "0.35 x 5 = 1.75",
+    "0.30 x 4 = 1.20",
+    "0.20 x 5 = 1.00",
+    "0.15 x 3 = 0.45",
+    "Total = 1.75 + 1.20 + 1.00 + 0.45 = 4.40"
+   ],
+   "formula": "sum of weight x score",
+   "cause_hint": "Adding the raw scores, or using weights that do not sum to 100%.",
+   "calc": "0.35*5+0.30*4+0.20*5+0.15*3",
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32; D2L Assignments.md (eHarmony and Disney in-class assignments)",
+   "inferred": true
+  },
+  {
+   "id": "im-n2",
+   "lesson": "eharmony-decision",
+   "area": "R",
+   "type": "num",
+   "level": 3,
+   "stem": "Same weights (35/30/20/15). X scores 5, 4, 5, 3 (total 4.40). Y scores 4, 3, 4, 4 (total 3.70). Part D: if customer tests show X's main benefit is weaker than assumed, you cut X's competitive advantage from 5 to 2 and customer value from 5 to 3. What is X's new total? (Then compare it with Y's.)",
+   "answer": 2.95,
+   "tol": 0.01,
+   "unit": "out of 5",
+   "solution": [
+    "0.35 x 2 = 0.70",
+    "0.30 x 4 = 1.20",
+    "0.20 x 3 = 0.60",
+    "0.15 x 3 = 0.45",
+    "Total = 2.95, below Y's 3.70, so the evidence would switch the recommendation to Y"
+   ],
+   "formula": "recompute the weighted sum with the changed scores",
+   "cause_hint": "Changing only one score, or forgetting to compare with the runner-up.",
+   "calc": "0.35*2+0.30*4+0.20*3+0.15*3",
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32; D2L Assignments.md (eHarmony and Disney in-class assignments)",
+   "inferred": true
+  },
+  {
+   "id": "im-m1",
+   "lesson": "eharmony-decision",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Team swap (Part D): another team recommends that a dating app verify every member's identity to become 'the most trusted serious site'. You must give their strongest objection in 1-2 sentences. Which is strongest?",
+   "choices": [
+    "The team has not shown the cost of verifying every member or the time it takes to build, so the plan may not be feasible within a normal budget.",
+    "Verification adds friction at sign-up, so fewer members join, and fewer members means fewer matches, the value the network depends on.",
+    "Our own recommendation, to add compatibility scoring, builds on what the app already does, so it is the better use of the team's time.",
+    "Competitors can copy a verification feature, so the plan's advantage may not last, as with any new feature in the market."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Raises a missing detail, not a flaw in the plan; it does not attack the assumption that trust gains outweigh lost members.",
+    "Right: it attacks the assumption (trust gains outweigh lost members) through a mechanism (the network effect: fewer members, fewer matches).",
+    "Preference is not an objection; it says nothing about why the other team's plan fails.",
+    "Too general to hurt this recommendation; it would apply to any plan in the market and uses no fact from the case."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32; D2L Assignments.md (eHarmony and Disney in-class assignments)",
+   "inferred": true
+  },
+  {
+   "id": "wm-1",
+   "lesson": "walmart-assignment",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Walmart entered Country Z, where most households have no car and buy food daily at small neighbourhood shops. Which Part 1 answer meets the format on the slide?",
+   "choices": [
+    "Walmart failed because of culture, prices, suppliers, local rules and weak management together, so it should fix all five before trying again.",
+    "The biggest mistake was bringing a bulk-buying big-box format, built for drivers who stock up, into daily walk-in shopping; a pilot store could have shown it.",
+    "The biggest mistake was entering by building new stores instead of buying a local chain; an acquisition would have given Walmart sites and suppliers at once.",
+    "The biggest mistake was running its home labour and supplier practices in a country with different norms; an audit of local practice would have shown it."
+   ],
+   "answer": 1,
+   "feedback": [
+    "A laundry list: the slide asks for the single biggest mistake, not five problems.",
+    "Right: one mistake, the routine (big-box bulk format), the local condition (daily trips without cars), and how Walmart could have found out.",
+    "Entry mode belongs to Part 2. The stem's local condition is no cars and daily shopping, which points to the format, not to how Walmart entered.",
+    "Labour and supplier practice may matter elsewhere, but the stem's local condition is household shopping habits, so the collision is with the format."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 12 Global Strategy.pdf p.34-36",
+   "inferred": true
+  },
+  {
+   "id": "wm-2",
+   "lesson": "walmart-assignment",
+   "area": "E",
+   "type": "mcq",
+   "level": 1,
+   "stem": "According to the Class 12 slides, which set of facts explains Walmart's trouble in China?",
+   "choices": [
+    "It served both low- and high-end customers, shoppers made small, frequent trips, and small stores that cut corners beat it on price",
+    "Its staff disliked the morning cheer, and below-cost pricing was illegal, which blocked its low-price routine",
+    "Its merchandise was ill-suited to local shoppers at first, they did not shop in bulk, and organic growth limited how fast it could scale",
+    "Its main local rival ran a strategy that failed, which left room for Walmart to dominate without a clever strategy"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: these are the China points on slide 39.",
+    "These are the Germany points (staff resisting the cheer, the ban on below-cost pricing), not China.",
+    "These are the Argentina points (slide 38), not China.",
+    "This is the Canada point (slide 45), where Zellers' strategy failed; it is not China."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "misread",
+    "misread"
+   ],
+   "source": "Class 12 Global Strategy.pdf p.38-39, p.45",
+   "inferred": false
+  },
+  {
+   "id": "wm-3",
+   "lesson": "walmart-assignment",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "stem": "For Part 2, a team chooses a joint venture with Country Z's largest local grocer as the entry mode. Which 'give up or change internally' line is strongest?",
+   "choices": [
+    "It gives up speed: Walmart must build and staff every store itself and wait years to reach scale across the country's cities",
+    "Walmart gives up full control: format, pricing and decision rights are shared, it must use some partner suppliers, and it splits profit",
+    "It gives up its freedom to leave: Walmart buys all of the grocer's stores and takes on all of its debts, staff and leases",
+    "It gives up its brand: the stores trade only under the grocer's name and Walmart earns a licence fee from the partner each year"
+   ],
+   "answer": 1,
+   "feedback": [
+    "That is the cost of organic entry, which is not the mode in the stem; a joint venture borrows the partner's sites.",
+    "Right: it names what Walmart gives up (control, its own supplier system, part of the profit) to gain local fit.",
+    "That is the cost of an acquisition. The stem has a joint venture, where the two firms share one venture.",
+    "That is the cost of licensing. In a joint venture Walmart still runs the venture jointly and shares the profit."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 12 Global Strategy.pdf p.34-36",
+   "inferred": true
+  },
+  {
+   "id": "wm-4",
+   "lesson": "walmart-assignment",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "In Country Z, shoppers make small, frequent trips, and small local stores undercut on price. Which is the best Part 3 'tempting but wrong' move, with the right reasons?",
+   "choices": [
+    "Open large supercenters with bulk packs. Tempting because scale won at home. Backfires because shoppers here do not buy in bulk, so the volume never arrives.",
+    "Run more TV ads to raise awareness. Tempting because ads built the brand at home. Backfires because shoppers here already know the Walmart name, so extra awareness adds no store visits.",
+    "Cut prices on everything. Tempting because low prices won at home. Backfires because price cuts lower margin in every market, whatever the shoppers do.",
+    "Leave the country at once. Tempting because the early losses are plain. Backfires because exits bring write-offs in every market, whatever the shoppers do."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: why it tempts (the home routine) and why it backfires (the local condition), both specific to the country.",
+    "The backfire reason rests on a fact the stem does not give (that shoppers already know the brand). The stem's conditions are small, frequent trips and local stores that already undercut, and ads change neither.",
+    "The backfire reason is generic. It does not use the country's conditions (small, frequent trips and local stores that already undercut).",
+    "The backfire reason is generic, and exit is not a move that fails because of how shoppers here buy."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "misread"
+   ],
+   "source": "Class 12 Global Strategy.pdf p.34-36",
+   "inferred": true
+  },
+  {
+   "id": "wm-s1",
+   "lesson": "walmart-assignment",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "stem": "Shopwell, a US warehouse club (paid membership, bulk packs, huge stores at the city edge), entered Country Q two years ago with its own new stores. It is losing money. In Country Q, most households have small fridges, few own cars, and people shop daily at neighbourhood markets. A local chain, FreshDaily, owns 900 small stores and has long ties with local farmers. City-centre rules limit store size. Question (8 points): (1) diagnose the single biggest mistake: the routine, the local condition, and how Shopwell could have found out; (2) redesign the entry with three decisions (entry mode, value proposition, operating model), each with its fit and what Shopwell gives up; (3) name one tempting but wrong move and say why it would fail.",
+   "concepts": [
+    {
+     "label": "Names one mistake: the bulk, car-based format against daily small trips",
+     "any": [
+      "bulk",
+      "car",
+      "daily",
+      "small trips",
+      "fridge"
+     ]
+    },
+    {
+     "label": "Says how Shopwell could have found out (pilot, data, local research)",
+     "any": [
+      "pilot",
+      "test",
+      "research",
+      "survey",
+      "could have known",
+      "find out"
+     ]
+    },
+    {
+     "label": "Entry-mode decision (JV, acquisition or organic) with control trade-off",
+     "any": [
+      "joint venture",
+      "jv",
+      "acqui",
+      "partner",
+      "freshdaily"
+     ]
+    },
+    {
+     "label": "Value proposition and operating model fitted to the local market",
+     "any": [
+      "small store",
+      "convenience",
+      "local",
+      "format",
+      "supplier",
+      "farmer"
+     ]
+    },
+    {
+     "label": "States what Shopwell gives up for each decision",
+     "any": [
+      "give up",
+      "gives up",
+      "lose",
+      "sacrific",
+      "stop",
+      "control"
+     ]
+    },
+    {
+     "label": "Tempting but wrong move with why it tempts and why it fails",
+     "any": [
+      "tempt",
+      "backfire",
+      "fail",
+      "bigger store",
+      "more stores",
+      "supercenter"
+     ]
+    }
+   ],
+   "model": "(1) Shopwell's biggest mistake was bringing a membership bulk-pack warehouse format, built for car owners who stock up, into a market where people walk to shop daily and have small fridges. A pilot store or a shopping-trip survey before the rollout would have shown this. (2) Entry mode: a joint venture with FreshDaily, giving up full control and half the profit for its locations and farmer ties. Value proposition: convenience at low prices in small packs, giving up the membership fee and bulk volumes. Operating model: small city-centre stores that meet the size rules, with buying shared with FreshDaily, giving up the single global store format and some supplier control. (3) Tempting but wrong: open more and larger warehouses to reach scale. It tempts because scale is Shopwell's home advantage. It fails because the size rules block city-centre sites and shoppers without cars cannot reach the city edge.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Diagnosis: one mistake, routine vs local condition, how they could have found out"
+    },
+    {
+     "pts": 3,
+     "text": "Three decisions, one per category, each with fit and a give-up (1 each)"
+    },
+    {
+     "pts": 2,
+     "text": "Tempting but wrong move: why it tempts and why it fails here"
+    },
+    {
+     "pts": 1,
+     "text": "The redesign fixes the diagnosed mistake (the parts are consistent)"
+    }
+   ],
+   "fullMark": "A full-mark answer uses the case facts (fridges, cars, size rules, FreshDaily's farmers) in every part, and each give-up is a real cost to Shopwell's home routine.",
+   "source": "Class 12 Global Strategy.pdf p.34-36; D2L Assignments.md (Redo Walmart's Entry Strategy)",
+   "inferred": true,
+   "points": 8
+  },
+  {
+   "id": "dy-1",
+   "lesson": "disney-assignment",
+   "area": "P",
+   "type": "mcq",
+   "level": 1,
+   "stem": "Eisner raised park prices, opened the parks 7 days a week and re-released films more often, and profit rose $363 million. The slide asks: 'All he did was Marketing 101: raise prices?' What does the slide call his greatest strategic insight?",
+   "choices": [
+    "Raising theme-park prices and opening the parks seven days a week to lift profit",
+    "Investing whatever it took to make a hit animated cartoon every year",
+    "Hiring outsiders to replace the Walt-era managers and bring in new ideas",
+    "Opening the first international parks and expanding the original ones"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The slide questions this: price rises are the 'Marketing 101' part, not the greatest insight.",
+    "Right: slide 37.",
+    "A long-term move on slide 36, not the 'greatest insight'.",
+    "A long-term move on slide 36, not the 'greatest insight'."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "misread",
+    "misread"
+   ],
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.35-37",
+   "inferred": false
+  },
+  {
+   "id": "dy-2",
+   "lesson": "disney-assignment",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "stem": "In corporate-strategy terms, why is a hit cartoon every year a stronger move for Disney than another park price rise?",
+   "choices": [
+    "Films have higher margins than parks, so each extra dollar spent on animation earns more profit than a dollar gained from a price rise at the parks",
+    "It renews the characters that parks, stores, hotels and licensing all sell, raising willingness to pay; a price rise captures value once",
+    "It reduces risk by spreading Disney across more industries, so a weak year in the parks no longer hurts total profit as much as before",
+    "Animation is a more attractive industry than theme parks, so moving resources toward films improves Disney's overall position and its profit"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Margins alone say nothing about the link between the businesses; the question is why a hit helps the others.",
+    "Right: it feeds the shared resource that makes each business worth more inside Disney.",
+    "Risk reduction is one of the weak reasons for diversifying; it does not explain why the cartoon is the stronger move.",
+    "An attractive market is one of the weak reasons for diversifying; it does not explain the link between the businesses."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.35-37; Class 9 Diversification & Vertical Integration.pdf p.47",
+   "inferred": true
+  },
+  {
+   "id": "dy-3",
+   "lesson": "disney-assignment",
+   "area": "P",
+   "type": "mcq",
+   "level": 1,
+   "stem": "Which of these did the slides list as a long-term Eisner move?",
+   "choices": [
+    "Raised theme-park prices and opened the parks seven days a week",
+    "Re-released films every 12-18 months instead of every 4-5 years",
+    "Reinvested in Disney University to keep the culture",
+    "Increased licensing of the Disney name and characters"
+   ],
+   "answer": 2,
+   "feedback": [
+    "Short term (slide 35).",
+    "Short term (slide 35).",
+    "Right: long term (slide 36).",
+    "Short term (slide 35)."
+   ],
+   "cause": [
+    "misread",
+    "misread",
+    "",
+    "misread"
+   ],
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.35-37",
+   "inferred": false
+  },
+  {
+   "id": "dy-4",
+   "lesson": "disney-assignment",
+   "area": "P",
+   "type": "mcq",
+   "level": 1,
+   "stem": "A toy maker buys a children's streaming service, mainly so that a rival toy maker cannot buy it and use it to promote rival toys. Which of the Eight Ss is this?",
+   "choices": [
+    "Employing slack: the toy maker is putting spare resources it already holds to use",
+    "Stopping competitors: the purchase blocks a rival from getting the streaming service",
+    "Spreading capital: the toy maker is moving cash from one of its businesses into another",
+    "Staying ahead of technology: the streaming service gives the toy maker new technology first"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Slack is using spare resources the firm already has; buying a rival-blocking asset is not that.",
+    "Right: the purchase blocks a rival.",
+    "Spreading capital is about moving cash between businesses, not about keeping an asset from a rival.",
+    "The stem says the purpose is to block a rival, not to gain technology."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ],
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.16",
+   "inferred": true
+  },
+  {
+   "id": "dy-s1",
+   "lesson": "disney-assignment",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "stem": "Maple Media owns four businesses. An animation studio creates its characters and earns $60M. A theme park with 12 family hotels earns $410M; most visitors come to meet the characters. A toy line based on the characters earns $120M. A sports-news TV channel earns $90M, but its profit falls 8% a year, and it shares no content or customers with the rest. Question (6 points), in the Disney assignment format: (1) in one sentence, how does Maple create value across its businesses, and which business drives its profit? (2) Is the sports channel worth more inside Maple? Name the link, or say there is none. (3) Recommend in one sentence: the move, the business it centres on, and what Maple stops doing. (4) State the strongest argument against your recommendation.",
+   "concepts": [
+    {
+     "label": "Characters as the link; the park drives profit",
+     "any": [
+      "character",
+      "park"
+     ]
+    },
+    {
+     "label": "Sports channel has no link, so it is worth more with another owner",
+     "any": [
+      "no link",
+      "no specific link",
+      "another owner",
+      "sell",
+      "divest",
+      "spin"
+     ]
+    },
+    {
+     "label": "One-sentence recommendation with a move, a centre and a stop",
+     "any": [
+      "stop",
+      "sell",
+      "exit",
+      "divest"
+     ]
+    },
+    {
+     "label": "Strongest objection",
+     "any": [
+      "objection",
+      "against",
+      "risk",
+      "lose",
+      "cash"
+     ]
+    }
+   ],
+   "model": "(1) Maple creates value by using the studio's characters to fill its park, hotels and toys, and the park and hotels drive its profit ($410M). (2) The sports channel shares no content or customers with the rest, so there is no link. It is worth more to a sports or news owner. (3) Sell the sports channel and put the money into the studio, so it releases a new hit character every year for the park; Maple stops running news. (4) Strongest objection: the channel still earns $90M, and selling it in decline may get a low price. My answer: the price reflects the decline either way, and the money does more inside the studio-park link.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Value-creation sentence: characters link the units; the park drives profit"
+    },
+    {
+     "pts": 2,
+     "text": "Sports channel: no link, worth more with another owner, using the case numbers"
+    },
+    {
+     "pts": 2,
+     "text": "Recommendation: the move, the business it centres on, and what Maple stops doing"
+    },
+    {
+     "pts": 1,
+     "text": "Strongest argument against, answered"
+    }
+   ],
+   "fullMark": "A full-mark answer ties the recommendation to the studio's role as the source of the link, as Eisner did with a hit cartoon every year.",
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.37, p.47; D2L Assignments.md (Disney in-class assignment)",
+   "inferred": true,
+   "points": 6
+  },
+  {
+   "id": "rc-1",
+   "lesson": "root-cause-5whys",
+   "area": "F",
+   "type": "mcq",
+   "level": 1,
+   "stem": "Which description matches how the Class 4 slide says to run 5 Whys?",
+   "choices": [
+    "Draw a fishbone first with categories such as people, process and materials, then fix the category with the most complaints",
+    "State the problem, then ask why about five times until you reach the cause; each different answer gets its own branch",
+    "List possible solutions first, then ask 'why' of each solution to see which problem it solves, and keep the cheapest",
+    "Ask 'why' about five times down one line of answers and fix the last answer, since the other branches only repeat the point"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The slide starts from the problem and asks why; a fishbone of categories alone gives complaints, not a chain of causes.",
+    "Right: the slide's procedure.",
+    "Reverses the order: the method starts from the problem, not from solutions.",
+    "The slide says different answers each get their own branch, and a common cause is found across branches."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18",
+   "inferred": false
+  },
+  {
+   "id": "rc-2",
+   "lesson": "root-cause-5whys",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "In the ice-cream fishbone, the branch 'too many customers 3-9pm' (space too small, low winter sales) and the branch 'not enough employees' (short-term jobs) end in the same root. What is it?",
+   "choices": [
+    "Seasonality of the business: demand and staffing both swing with the time of year",
+    "Soft-serve machines too slow: the cream needs time to freeze",
+    "The 50%-off promotion: it adds volume at a low profit",
+    "No time limits: customers can stay as long as they like"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: seasonality ends both branches, so it is a common cause.",
+    "The end of a different branch (the machine branch), and not shared.",
+    "Feeds only the crowding branch.",
+    "Feeds only the crowding branch."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "misread",
+    "misread"
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18",
+   "inferred": false
+  },
+  {
+   "id": "rc-3",
+   "lesson": "root-cause-5whys",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "In the fishbone, 'Promotions 50% off' feeds 'too many customers 3-9pm', with the note 'increases volume w/ low profit'. What should the manager take from this?",
+   "choices": [
+    "The promotion is a marketing choice, not a cause, so look at the machines and the staff before touching the discount",
+    "The promotion is one cause of the long lines and adds volume at low profit, so test changing it before buying a bigger machine",
+    "Keep it: the promotion raises volume, which is the shop's goal, and long lines are a small price for more customers",
+    "Hire more staff for the 3-9pm hours first, because staff are the bigger bottleneck and the promotion only fills the shop"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The fishbone puts the promotion on a branch: it is a cause the firm controls.",
+    "Right: a cause the firm controls, with low profit attached.",
+    "The note says the volume comes with low profit, so more customers at 3-9pm do not make the shop better off.",
+    "Treats another branch as the cause and dismisses the promotion, which the fishbone lists as a cause of the crowding."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18",
+   "inferred": true
+  },
+  {
+   "id": "rc-4",
+   "lesson": "root-cause-5whys",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A bike shop's sales fell 20% this year. Which of these is the cause, not a sign?",
+   "choices": [
+    "Revenue per month is down about a fifth compared with last year",
+    "Gross margins are lower than last year because fewer bikes were sold",
+    "Fewer customers are walking into the store than last year",
+    "A new city bike-share scheme removed casual riders' need to own a bike"
+   ],
+   "answer": 3,
+   "feedback": [
+    "The problem as reported, restated: a sign.",
+    "A sign that follows from lower sales.",
+    "A sign: it says what happened, not why.",
+    "Right: it answers 'why are there fewer customers?'"
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18; Class 3 What is Strategy.pdf p.31-36",
+   "inferred": true
+  },
+  {
+   "id": "rc-x1",
+   "lesson": "root-cause-5whys",
+   "area": "F",
+   "type": "explain",
+   "level": 2,
+   "stem": "Explain in your own words, as to a classmate who missed the class: how do 5 Whys and a fishbone take you from a sign to a cause? Use a short example.",
+   "concepts": [
+    {
+     "label": "Ask 'why' repeatedly from the stated problem",
+     "any": [
+      "why",
+      "repeat",
+      "five",
+      "5"
+     ]
+    },
+    {
+     "label": "Branches or categories on a fishbone",
+     "any": [
+      "branch",
+      "fishbone",
+      "categor"
+     ]
+    },
+    {
+     "label": "Look for a common cause across branches",
+     "any": [
+      "common",
+      "shared",
+      "same root",
+      "more than one branch"
+     ]
+    }
+   ],
+   "model": "You start from the problem you are told, such as 'customers leave because lines are long', and ask why, again and again, about five times. Each different answer becomes its own branch on a fishbone. At an ice-cream shop, one branch is slow machines and another is too few staff. Then you look for causes that show up on more than one branch. There, seasonality explains both the small shop and the short-term staff, so that is the cause to fix.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Repeated whys from the stated problem"
+    },
+    {
+     "pts": 1,
+     "text": "Branches on a fishbone"
+    },
+    {
+     "pts": 1,
+     "text": "Common cause across branches"
+    }
+   ],
+   "fullMark": "Adds that the decision should target the common cause, because fixing one branch lets the problem return.",
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18",
+   "inferred": false
+  },
+  {
+   "id": "vr-1",
+   "lesson": "vrio-stress-test",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "stem": "An AI handout says: 'The chain's low prices are valuable, rare and hard to imitate, so they are a sustained competitive advantage.' What is the main problem?",
+   "choices": [
+    "Little is wrong: the three tests are applied in order and the conclusion follows from them, so the handout only needs polish",
+    "Low prices are an outcome, not a resource: the claim names no activity behind them and no evidence they are rare or hard to copy",
+    "The handout used the wrong tool: Five Forces, not VRIO, applies here, because low prices are a question about the whole market",
+    "The handout should score each VRIO test on a 1-5 scale, so the advantage claim can be rated and compared with rivals"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The conclusion does not follow: low prices are an outcome, and the handout gives no evidence for 'rare' or 'hard to imitate'.",
+    "Right: an error (outcome as resource) plus unsupported claims (rare, hard to imitate).",
+    "VRIO is the right tool for an internal question about resources; the error is inside the handout's use of it.",
+    "A score does not fix the error: low prices are still an outcome, and the claim still names no activity or evidence."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ],
+   "source": "Class 5 Airborne Express.pdf p.39-40; Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.6-16",
+   "inferred": true
+  },
+  {
+   "id": "vr-2",
+   "lesson": "vrio-stress-test",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "stem": "BudgetBox, a dollar-store chain, lists three elements: (1) low prices from bulk buying; (2) 1,500 stores within a short drive of most households, where shoppers take items home the same day; (3) a wide range of cheap items. A new online rival sells the same items 30% cheaper with 7-10 day delivery. Which element most likely survives?",
+   "choices": [
+    "(1) Low prices from bulk buying: the chain's scale still undercuts an online rival",
+    "(2) 1,500 nearby stores with same-day take-home: the rival's 7-10 day delivery cannot match it",
+    "(3) Wide range of cheap items: customers want the whole range in one place, which an online rival cannot offer",
+    "None survive: a rival 30% cheaper changes the buyer's choice, so every element of the VRIO analysis fails"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The rival is 30% cheaper, so this element is beaten.",
+    "Right: the rival cannot match same-day take-home with 7-10 day delivery.",
+    "An online seller can match or beat range.",
+    "The rival cannot match same-day take-home with 7-10 day delivery, so one element survives."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 5 Airborne Express.pdf p.39-40; Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.6-16",
+   "inferred": true
+  },
+  {
+   "id": "vr-3",
+   "lesson": "vrio-stress-test",
+   "area": "I",
+   "type": "mcq",
+   "level": 1,
+   "stem": "The Class 5 activity asked teams to find at least five problems in an AI-made VRIO handout. Which list names the problem types on the slide?",
+   "choices": [
+    "Errors, unsupported claims, weak reasoning and missing points",
+    "Spelling, length, format, tone and other points of style in the handout",
+    "Value, rarity, imitability and organisation, the four tests the handout applies",
+    "Strengths, weaknesses, opportunities and threats found in the handout"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: slide 39.",
+    "Not on the slide.",
+    "These are the VRIO tests, not the problem types.",
+    "SWOT, not the slide's list."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "misread",
+    "misread"
+   ],
+   "source": "Class 5 Airborne Express.pdf p.39",
+   "inferred": false
+  },
+  {
+   "id": "vr-s1",
+   "lesson": "vrio-stress-test",
+   "area": "I",
+   "type": "short",
+   "level": 3,
+   "stem": "QuickFix runs 40 phone-repair kiosks in malls. Facts: the city has 300 independent repair shops; Apple and Samsung run their own repair services; QuickFix trains technicians in a 6-week in-house programme and guarantees a 30-minute repair; it holds exclusive leases in the city's 5 largest malls until 2030. An AI tool wrote: 'QuickFix's brand is valuable because customers like it. It is rare because few firms repair phones. It is costly to imitate because QuickFix is the market leader. Therefore it has a sustained competitive advantage.' Definition: VRIO asks if a resource is valuable, rare, costly to imitate, and supported by the organisation. Question (6 points): name four problems in the AI text and rewrite its conclusion.",
+   "concepts": [
+    {
+     "label": "Unsupported claim: 'customers like it' has no evidence",
+     "any": [
+      "unsupported",
+      "no evidence",
+      "customers like"
+     ]
+    },
+    {
+     "label": "Error: 'few firms repair phones' contradicts the 300 shops",
+     "any": [
+      "300",
+      "error",
+      "not rare",
+      "many shops"
+     ]
+    },
+    {
+     "label": "Weak reasoning: market leader is an outcome, not a barrier to imitation",
+     "any": [
+      "outcome",
+      "market leader",
+      "leader"
+     ]
+    },
+    {
+     "label": "Missing point: no organisation check, or ignores the leases and training",
+     "any": [
+      "organis",
+      "organiz",
+      "lease",
+      "training",
+      "missing"
+     ]
+    },
+    {
+     "label": "Rewritten conclusion: the exclusive leases are the candidate advantage; training plus guarantee can be copied",
+     "any": [
+      "lease",
+      "2030",
+      "temporary",
+      "parity"
+     ]
+    }
+   ],
+   "model": "Problems: (1) 'Customers like it' is an unsupported claim with no evidence. (2) 'Few firms repair phones' is an error: the city has 300 shops plus Apple and Samsung. (3) 'Costly to imitate because it is the market leader' is weak reasoning: leadership is an outcome, not a barrier. (4) Missing points: no organisation test, and it ignores the real candidates, the exclusive mall leases and the training with its 30-minute guarantee. Rewrite: the exclusive leases in the 5 largest malls are valuable, rare and hard to copy until 2030, so they give an advantage that lasts as long as the leases. The training and the guarantee are valuable but can be copied by Apple, Samsung or large chains, so they give parity, not a sustained advantage.",
+   "rubric": [
+    {
+     "pts": 4,
+     "text": "Four distinct problems, each with its type (1 each)"
+    },
+    {
+     "pts": 2,
+     "text": "Rewritten conclusion that tests the leases and the training separately and states how long any advantage lasts"
+    }
+   ],
+   "fullMark": "A full-mark answer uses the case numbers (300 shops, 2030 leases) and ends with a time-limited advantage, not a yes or no.",
+   "source": "Class 5 Airborne Express.pdf p.39-40; Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.6-16",
+   "inferred": true,
+   "points": 6
+  },
+  {
+   "id": "sg-1",
+   "lesson": "strategic-groups",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "stem": "You map Canadian airlines into strategic groups. Which pair of axes follows the slide's rule?",
+   "choices": [
+    "Profitability and market share, because they show which airlines are winning",
+    "Price level and service level, because both are enduring choices the airlines control",
+    "Passenger complaints and on-time rate, because both show how well each airline performs",
+    "Revenue and number of employees, because both show how large each airline is"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Both are outcomes; the slide says to avoid outcome axes such as profitability.",
+    "Right: enduring choices that firms control.",
+    "Both are results of how the airline operates, not choices it controls.",
+    "These measure size, not choices."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 2 External Analysis.pdf p.6-7",
+   "inferred": true
+  },
+  {
+   "id": "sg-2",
+   "lesson": "strategic-groups",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Low-cost airline JetLite cuts fares on its main routes. Its map shows three groups: low-cost carriers, full-service national carriers and charter operators. Which rival is most likely to react first?",
+   "choices": [
+    "A charter operator, because it is also an airline and sells seats to the same travellers",
+    "Another low-cost carrier on the same routes, because rivalry is strongest inside the group",
+    "A full-service carrier on long-haul routes, because large airlines are the first to defend their fares",
+    "A rail company, because it is the closest substitute for travellers on the same corridors"
+   ],
+   "answer": 1,
+   "feedback": [
+    "A different, distant group, not the closest rival.",
+    "Right: rivalry is strongest within the group; focus on the closest rivals.",
+    "Adjacent at most, and on different routes.",
+    "A substitute, outside the map of airline groups."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 2 External Analysis.pdf p.6-7",
+   "inferred": true
+  },
+  {
+   "id": "sg-3",
+   "lesson": "strategic-groups",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A discount furniture chain wants to move into the premium design-store group, where margins are higher. What does the strategic group map tell it to check first?",
+   "choices": [
+    "Whether premium stores really earn higher margins, since margins are the reason the chain wants to move",
+    "The mobility barriers: brand, designers, showroom sites and supplier ties that make the move hard",
+    "Whether discount customers like design, since the move succeeds if its present customers follow it",
+    "How many firms are already in the premium group: if few, the group is open and the chain can enter it"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The margins are why it wants to move, not whether it can.",
+    "Right: 'what would it take to move?' Mobility barriers are why the group stays profitable.",
+    "Useful, but the map's question is the barrier to moving, not only customer taste.",
+    "A thin group may be thin because mobility barriers keep firms out, so a low count does not show the group is open."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 2 External Analysis.pdf p.6-7",
+   "inferred": true
+  },
+  {
+   "id": "sg-4",
+   "lesson": "strategic-groups",
+   "area": "E",
+   "type": "mcq",
+   "level": 1,
+   "stem": "In which market is a strategic group map least suited, according to the slide?",
+   "choices": [
+    "Regional grocery chains, where stores differ clearly on price and service level",
+    "A social-media market where network effects decide the winner",
+    "Hotels, where firms sit in clear groups by price and star rating",
+    "Car makers, where firms fall into stable groups by price and segment"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Stable archetypes: the map works well.",
+    "Right: the map is less suitable when network effects or ecosystem control dominate.",
+    "Clear price-service archetypes: the map works well.",
+    "Established groups by price and segment: the map works well."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 2 External Analysis.pdf p.7",
+   "inferred": false
+  },
+  {
+   "id": "sg-5",
+   "lesson": "strategic-groups",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "stem": "The map of a city's gyms shows no firm in the 'high service, low price' corner. A manager says: 'An open lane: let us enter.' What is the best response?",
+   "choices": [
+    "Agree and enter: an empty corner is the clearest sign of unserved demand, so the chain should move before a rival does",
+    "Treat it as a hypothesis: check whether high service costs too much to sell at a low price, which could explain the empty corner",
+    "Reject it: a map shows only where rivals sit today, so it cannot tell the manager whether any corner is worth entering",
+    "Enter, and price below every other gym, so the chain wins the empty corner's customers before a rival can respond"
+   ],
+   "answer": 1,
+   "feedback": [
+    "An empty space may be empty because it cannot make money; a gap does not prove demand.",
+    "Right: an open lane is worth testing, but the cost of the service level may explain the gap.",
+    "The slide uses the map to find open lanes and what it would take to move, so it can inform entry; it does not settle it alone.",
+    "Lowering price further makes the economics of a high-service offer worse, and a high-service corner may be empty for that reason."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 2 External Analysis.pdf p.6-7",
+   "inferred": true
+  },
+  {
+   "id": "vs-n1",
+   "lesson": "value-stick",
+   "area": "V",
+   "type": "num",
+   "level": 2,
+   "stem": "A meal-kit firm: customers would pay up to $50 a box (WTP). The price is $35. It pays its farm suppliers $20 a box; they would accept $12 (WTS). What total value does one box create?",
+   "answer": 38,
+   "tol": 0.01,
+   "unit": "$",
+   "solution": [
+    "Customer delight = 50 - 35 = 15",
+    "Firm margin = 35 - 20 = 15",
+    "Supplier surplus = 20 - 12 = 8",
+    "Total = 15 + 15 + 8 = 38 = WTP - WTS = 50 - 12"
+   ],
+   "formula": "total value created = WTP - WTS",
+   "cause_hint": "Reporting only the firm margin (15), or using price minus WTS.",
+   "calc": "50-12",
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.27-28",
+   "inferred": true
+  },
+  {
+   "id": "vs-1",
+   "lesson": "value-stick",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Same meal-kit firm (WTP $50, price $35, supplier price $20, WTS $12). It raises the price to $40, and demand holds. What happens to the value created?",
+   "choices": [
+    "It rises by $5, because the firm now earns $5 more on each box it sells and that margin counts as new value",
+    "It stays at $38; $5 moves from customer delight to the firm margin, so capture changes but creation does not",
+    "It falls by $5, because customers now pay more and so lose $5 of the value they get from each box",
+    "It rises through supplier surplus, because a higher price lets the firm pay its farm suppliers more per box"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Price is inside the stick; it does not move WTP or WTS, so the total does not rise.",
+    "Right: capture changes, creation does not.",
+    "The customer's loss of $5 is the firm's gain of $5; nothing at the ends of the stick changed, so the total is unchanged.",
+    "The supplier's price did not change in the stem, so supplier surplus is unchanged."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "calculation",
+    "misread"
+   ],
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.27-28",
+   "inferred": true
+  },
+  {
+   "id": "vs-2",
+   "lesson": "value-stick",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A bank's value map shows customer drivers ranked by importance and its performance against rivals. Where does the slide's method say to invest?",
+   "choices": [
+    "Drivers where it already leads rivals by the most, to widen the lead on what it does best",
+    "Drivers that customers rank as important, where the bank lags its key competitors on the map",
+    "Every driver in proportion to its importance, whether the bank already leads rivals on it or lags them",
+    "Drivers where competitors are weakest, since the easiest gap to win gives the quickest gain in share"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Widening a lead where it already wins does not close the gap on the drivers customers rank as important.",
+    "Right: invest in performance against the key drivers.",
+    "Ignores the comparison step: money goes to drivers where the bank is already ahead as well as to those where it lags.",
+    "A rival's weakness matters only if customers rank the driver high."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.30-31",
+   "inferred": false
+  },
+  {
+   "id": "vs-3",
+   "lesson": "value-stick",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "The employee value map shows a bank lagging rival employers on the drivers that matter most to tellers. Using the value stick, what does this imply?",
+   "choices": [
+    "Nothing: pay is what moves willingness to sell, so the other drivers on the map do not change what the bank must pay",
+    "Tellers' willingness to sell is higher at this bank, so it must pay more to hire them, or improve those drivers to lower it",
+    "Tellers' surplus rises, because lagging on their key drivers means the bank gives them more than rival employers do",
+    "The bank's firm margin rises, because lagging on key drivers lets it pay tellers less than rivals have to pay"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The map ranks several drivers, and the slide says value maps show what drives willingness to sell, so non-pay drivers matter.",
+    "Right: weak performance on key drivers raises WTS. Improving the drivers lowers it and creates value.",
+    "Lagging on the drivers that matter most raises WTS and gives tellers less, not more, than rival employers offer.",
+    "A higher WTS squeezes margin or satisfaction; it does not let the bank pay less."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ],
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.27, p.32",
+   "inferred": true
+  },
+  {
+   "id": "vs-4",
+   "lesson": "value-stick",
+   "area": "V",
+   "type": "mcq",
+   "level": 1,
+   "stem": "Which statement fills the course's value proposition template correctly?",
+   "choices": [
+    "Our app is the best and cheapest meal planner on the market, built on quality, price and a brand that people trust and talk about.",
+    "For busy parents who need healthy dinners in 20 minutes, our KitchenKit is a meal-kit service that delivers pre-portioned recipes weekly.",
+    "For busy parents who need healthy dinners fast, we aim to be the leading name in food and to grow revenue by 20% next year.",
+    "Our KitchenKit is a meal-kit service that delivers pre-portioned recipes and fresh ingredients to your door each week."
+   ],
+   "answer": 1,
+   "feedback": [
+    "No target customer and no need; it is only a boast.",
+    "Right: target customer, need, product name, category, benefit.",
+    "It names a customer and a need but gives a goal in place of a product, category and benefit, so the template is incomplete.",
+    "It names the product, category and benefit, but no target customer and no need, so the template is incomplete."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.28",
+   "inferred": true
+  },
+  {
+   "id": "cf-n1",
+   "lesson": "capsim-finance",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "stem": "Andrews ends the year $6,000K short of cash. The current-debt interest rate is 9.9%. The emergency loan costs one year of current-debt interest plus a 7.5% penalty. What is the extra cost, in $000?",
+   "answer": 1044,
+   "tol": 0.5,
+   "unit": "$000",
+   "solution": [
+    "Interest = 6,000 x 9.9% = 594",
+    "Penalty = 6,000 x 7.5% = 450",
+    "Total = 594 + 450 = 1,044"
+   ],
+   "formula": "shortfall x (current-debt rate + 7.5%)",
+   "cause_hint": "Forgetting the interest and counting only the 7.5% penalty.",
+   "calc": "6000*0.099+6000*0.075",
+   "source": "Capstone_User_Guide_v4.pdf p.17",
+   "inferred": true
+  },
+  {
+   "id": "cf-1",
+   "lesson": "capsim-finance",
+   "area": "P",
+   "type": "mcq",
+   "level": 1,
+   "stem": "Andrews plans to issue $10M of new bonds and, in the same round, retire $8M of older bonds and buy back $2M of stock. What do the Capsim intro slides say?",
+   "choices": [
+    "Reasonable: new bonds fund growth while the retired bonds cut interest, so the two moves together improve the balance sheet",
+    "It makes zero sense to borrow and buy back or retire in the same round, since the money goes out as fast as it comes in",
+    "Sensible if the new bonds carry a lower interest rate than the bonds retired, because the swap then saves interest",
+    "Fine as long as the buy-back stays inside its cap of 5% of shares or total equity, since the cap is the one limit"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Moving the same money out and in costs fees and interest, and the slide calls it zero sense.",
+    "Right: slide 24.",
+    "The slide does not make an exception for a lower rate: it says borrowing and retiring in the same round makes zero sense.",
+    "The cap limits the buy-back size, but the slide's point is the same-round borrowing, which the cap does not fix."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ],
+   "source": "CapSim Intro.pdf p.23-24",
+   "inferred": true
+  },
+  {
+   "id": "cf-2",
+   "lesson": "capsim-finance",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "stem": "To free cash, a teammate proposes setting A/R to 0 days and A/P to 120 days. What is the best critique, using the guide?",
+   "choices": [
+    "Both are acceptable: the survey-score loss from 0-day A/R is small next to the cash it frees, and 120-day A/P is a normal credit term",
+    "Both cost something: 0-day A/R cuts the survey score 40%, and 120-day A/P makes suppliers withhold 63% of material",
+    "Only the A/R change is a problem: 0-day credit cuts the survey score 40%, while 120-day A/P just keeps more cash with no downside for production",
+    "Only the A/P change is a problem: 120-day A/P makes suppliers withhold 63% of material, while 0-day A/R trims the survey score only slightly"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Each lag trades cash against demand or production, and the guide's penalties (40% score, 63% material) are large, not small.",
+    "Right: guide p.18.",
+    "The A/P change is the bigger operational risk: suppliers withhold material as the lag grows.",
+    "The 0-day A/R penalty is -40% on the survey score, not a slight trim, so the A/R change is a problem too."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.18",
+   "inferred": true
+  },
+  {
+   "id": "cf-3",
+   "lesson": "capsim-finance",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Andrews is unsure whether its Traditional product will sell 1,200 or 1,500 units (thousands). How does the guide say to protect against an emergency loan?",
+   "choices": [
+    "Enter 1,500 for both forecast and production, since the best case is the one the team is working to reach",
+    "Enter 1,200 as the forecast and 1,500 as production, then adjust debt and stock until December 31 cash is positive",
+    "Enter 1,200 for both forecast and production, accept stock-outs if demand is higher, and keep cash safe at the cost of upside",
+    "Enter 1,350 for both forecast and production, the midpoint, so the plan sits between the two cases"
+   ],
+   "answer": 1,
+   "feedback": [
+    "An optimistic forecast overstates projected cash.",
+    "Right: worst-case sales, best-case production, then fund the gap.",
+    "Avoids inventory but gives up the upside, and the guide asks for best-case production.",
+    "A midpoint forecast is not the worst case, so cash may still turn negative if sales land at 1,200."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.27",
+   "inferred": true
+  },
+  {
+   "id": "cf-4",
+   "lesson": "capsim-finance",
+   "area": "P",
+   "type": "mcq",
+   "level": 1,
+   "stem": "Andrews wants $40M of new capacity, but the Production screen caps plant investment at $32.7M. According to the Capsim intro slides, what sets that cap?",
+   "choices": [
+    "The growth rate of the segment",
+    "Last round's financial performance",
+    "The number of products on sale",
+    "The TA's limit for each team"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Growth drives the need, not the cap.",
+    "Right: slide 22.",
+    "Not on the slide.",
+    "Not on the slide."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "misread"
+   ],
+   "source": "CapSim Intro.pdf p.22",
+   "inferred": true
+  },
+  {
+   "id": "cr-1",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Andrews' Traditional product has a repositioning project with a revision date of September 1 this year. What does it sell until then?",
+   "choices": [
+    "Nothing: the product is pulled from the market during the project and goes back on sale only on September 1",
+    "Its old performance, size and MTBF until September 1; unsold old units are then reworked free to the new specs",
+    "The new specs from January 1, because customers see the revised product as soon as the project is approved",
+    "Its old specs until September 1, then the new specs; unsold old units are written off at half cost when the date passes"
+   ],
+   "answer": 1,
+   "feedback": [
+    "It keeps selling at the old specs, so it is not pulled from the market.",
+    "Right: guide p.9. The Capsim intro's hint, 'customers buy the next available product', is a reminder that timing decides who gets the sale.",
+    "The new specs start on the revision date, not when the project starts.",
+    "The guide has the unsold old units reworked to the new specs; they are not written off."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.9; CapSim Intro.pdf p.17",
+   "inferred": true
+  },
+  {
+   "id": "cr-2",
+   "lesson": "forecasting-capsim",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "stem": "In the Courier's Production Analysis, a rival's Low-end product shows a revision date in the year after the report. What does that suggest?",
+   "choices": [
+    "A new product launch next year: the revision date is the day a second product enters the rival's segment",
+    "A long repositioning project that may move the product to another segment; the Courier shows the old specs until it ends",
+    "The product will be retired next year, since the Courier lists the date on which a product leaves the market",
+    "Its price will fall next year, because a revision date means the rival is cutting its price to clear its old units"
+   ],
+   "answer": 1,
+   "feedback": [
+    "A revision date belongs to an existing product that is being changed, not to a product that is added.",
+    "Right: guide p.32.",
+    "Retiring does not show as a future revision date.",
+    "A revision date says nothing about price."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.32; CapSim Intro.pdf p.21",
+   "inferred": false
+  },
+  {
+   "id": "cr-3",
+   "lesson": "forecasting-capsim",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Your capacity analysis shows that all products in a segment, including second shifts, cannot meet next year's demand. What does the guide warn about pricing?",
+   "choices": [
+    "Price as much as $4.99 above last round's range, because with demand above capacity buyers will pay more for every unit",
+    "Buyers take even low scorers, but ranges fall $0.50 a round: price at most $4.49 above last round's range",
+    "Hold last round's price, since in a seller's market the survey score decides who gets the sale, not price",
+    "Cut prices to win a larger share of the short demand, since buyers pick the cheapest product when supply is scarce"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Demand would become zero: the range dropped $0.50, so $4.99 above last round's range is past the limit.",
+    "Right: guide p.24.",
+    "A price $5.00 or more above the range gets no buyers, so price still matters, and holding it gives up margin in a seller's market.",
+    "Gives away margin in a seller's market, where every product already sells."
+   ],
+   "cause": [
+    "calculation",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.24-25; CapSim Intro.pdf p.21",
+   "inferred": false
+  },
+  {
+   "id": "cr-4",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Andrews wants to drop a product that still has inventory. What happens if it retires the product on the R&D page, and what does the guide suggest instead?",
+   "choices": [
+    "Inventory is sold at full price at year end, so retiring only removes the product from next year's schedule at no cost to the firm",
+    "Inventory is liquidated at half the average production cost, a loss; sell all but one unit of capacity first to get full price",
+    "Inventory moves to the next product in the same segment, which sells the units at that product's normal price on the market",
+    "Inventory is liquidated at full production cost, so the loss is zero; retire the product at once to free the R&D page"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Retiring is a liquidation instruction, not a full-price sale.",
+    "Right: guide p.13.",
+    "Inventory does not transfer between products.",
+    "Liquidation is below production cost (half), so there is a loss, and the guide advises selling the stock down first."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.13; CapSim Intro.pdf p.17",
+   "inferred": true
+  },
+  {
+   "id": "tb-1",
+   "lesson": "nonmarket",
+   "area": "V",
+   "type": "mcq",
+   "level": 1,
+   "stem": "The Class 7 slide says business should measure its performance on three dimensions rather than only on profit. Which three?",
+   "choices": [
+    "Economic, social and environmental: in short, profit, people and planet, not profit alone",
+    "Revenue, cost and margin: three profit measures taken from the income statement",
+    "Customers, employees and suppliers: the three stakeholder groups a firm answers to",
+    "Market share, growth and cash: three measures of how large and healthy the business is"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: the triple bottom line.",
+    "All three are profit measures.",
+    "Stakeholders, not the three dimensions.",
+    "All financial."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "misread",
+    "concept"
+   ],
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.15",
+   "inferred": false
+  },
+  {
+   "id": "tj-1",
+   "lesson": "blue-ocean",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Slide 13 asks: 'Is there any downside to the tradeoffs Trader Joe's made?' Which answer is strongest?",
+   "choices": [
+    "No: customers chose Trader Joe's for what it offers, so what it leaves out is part of the position and not a downside",
+    "Yes: with few brands and a small range it cannot be shoppers' only store, so they also shop elsewhere, which caps spend per customer",
+    "Yes: its prices are too low, because the firm gives up profit on every item to match what shoppers pay at other grocers",
+    "Yes: it carries too many products, because a wide range raises costs and slows its stores and its checkout lines"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Tradeoffs give up something by definition, so there is a downside to find.",
+    "Right (inferred answer; the slide only asks the question): it names what the tradeoff gives up and how that becomes a threat.",
+    "Low prices are part of the chosen position, not the downside asked about.",
+    "It carries few products; that is the tradeoff, so 'too many' misreads the case."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "misread"
+   ],
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.12-14",
+   "inferred": true
+  }
+ ]
+}

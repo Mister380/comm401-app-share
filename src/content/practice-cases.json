@@ -1,0 +1,2558 @@
+{
+ "cases": [
+  {
+   "id": "C1",
+   "title": "Erie Sensors: a second shift on the Low End line, a High End product off its ideal spot, and $10 million",
+   "kind": "capsim",
+   "text": "Erie is one of seven identical sensor companies created when a monopoly was split. The Round 0 Courier, which reports 2026, has arrived. Erie's board must now set 2027 spending on production and product revisions. All seven companies have the same five products, plants and balance sheet. Exhibits 1 to 2b show the segments and the two Erie products that matter here. Units and capacity are in thousands.\n\nBuyers in each segment score a product on Price, Age, MTBF and Positioning, weighted as in Exhibit 1. A lower price and a higher MTBF are better. Price ranges and ideal positions move every year; in this case the 2026 ideal spots in Exhibit 1 are the targets for any 2027 revision. Exhibit 2b shows Erie's survey scores. Exhibit 3 lists the production rules from the Capstone guide.\n\nEbb sells mainly to Low End buyers. It ran at 130% of its first-shift capacity of 1,400 by using a second shift, and it did not run out of stock in 2026. It also sells 270 units in Traditional. Echo sells to High End buyers; its line ran at 46%. Assume each product keeps its 2026 units in each segment and grows with that segment's 2027 demand growth, unless an option says otherwise. Contribution per unit is price times reported contribution margin. Because Ebb is already above first-shift capacity, every extra Ebb unit sold in 2027 also pays the second-shift labour premium of $3.56 (Exhibit 3). Treat the Courier's labour cost per unit as the first-shift cost.\n\nThe board will approve at most $10.0M in 2027 for capacity, automation and R&D together; this limit is invented for this exam. Erie holds $3.4M in cash. Anything above that comes from a new bond, which pays 12.05% a year and carries a one-time 5% fee on the amount borrowed. The fee does not count against the $10.0M.\n\nThree options are on the table (Exhibit 4). The operations director wants A, the finance director wants B, and the product director wants C. Two rivals have announced moves. Digby will raise its Low End line to automation 7 from 2028. Ferris will revise its High End product, Fist, to the High End ideal spot, with a revision date of 1 July 2027. Erie's analytics estimate that a revised Echo would sell 80 thousand more units a year, with no change to price or MTBF. The rival moves and the estimate are invented for this exam; the Courier does not contain them.\n\nThe board asks how Echo and Ebb stand against what their buyers want, how each option bears on Erie's position against its rivals, and what a sound package looks like inside the limit. Cite the exhibits; no other knowledge of the industry is needed.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Segment analysis, Round 0 Courier (demand in thousands of units)",
+     "columns": [
+      "Segment",
+      "Demand 2026",
+      "Growth 2027",
+      "Price range 2026",
+      "Criteria and weights",
+      "Ideal position (Perf / Size)",
+      "Ideal age",
+      "MTBF range"
+     ],
+     "rows": [
+      [
+       "Traditional",
+       "8,618",
+       "9.2%",
+       "$20-$30",
+       "Age 47%, Price 23%, Positioning 21%, MTBF 9%",
+       "5.0 / 15.0",
+       "2.0",
+       "14,000-19,000"
+      ],
+      [
+       "Low End",
+       "10,454",
+       "11.7%",
+       "$15-$25",
+       "Price 53%, Age 24%, Positioning 16%, MTBF 7%",
+       "1.7 / 18.3",
+       "7.0",
+       "12,000-17,000"
+      ],
+      [
+       "High End",
+       "2,979",
+       "16.2%",
+       "$30-$40",
+       "Positioning 43%, Age 29%, MTBF 19%, Price 9%",
+       "8.9 / 11.1",
+       "0",
+       "20,000-25,000"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Erie's Ebb and Echo, Round 0 Courier (units and capacity in thousands)",
+     "columns": [
+      "Product",
+      "Primary segment",
+      "Price",
+      "Material cost",
+      "Labour cost",
+      "Reported CM",
+      "Units sold (all segments)",
+      "Age",
+      "MTBF",
+      "Position (Perf / Size)",
+      "Automation",
+      "Capacity",
+      "2nd shift / overtime",
+      "Utilisation"
+     ],
+     "rows": [
+      [
+       "Ebb",
+       "Low End",
+       "$21.00",
+       "$7.81",
+       "$7.12",
+       "27.1%",
+       "1,763",
+       "4.6",
+       "14,000",
+       "3.0 / 17.0",
+       "5",
+       "1,400",
+       "30%",
+       "130%"
+      ],
+      [
+       "Echo",
+       "High End",
+       "$38.00",
+       "$15.98",
+       "$8.57",
+       "33.4%",
+       "366",
+       "1.7",
+       "23,000",
+       "8.0 / 12.0",
+       "3",
+       "900",
+       "0%",
+       "46%"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2b: Ebb and Echo in their segments, Round 0 Courier (units in thousands)",
+     "columns": [
+      "Product",
+      "Segment",
+      "Units sold in segment",
+      "Share of segment",
+      "Customer survey score"
+     ],
+     "rows": [
+      [
+       "Ebb",
+       "Low End",
+       "1,493",
+       "14.3%",
+       "12"
+      ],
+      [
+       "Ebb",
+       "Traditional",
+       "270",
+       "3.1%",
+       "4"
+      ],
+      [
+       "Echo",
+       "High End",
+       "366",
+       "12.3%",
+       "21"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 3: Production, R&D and financing rules (Capstone guide; Courier for Erie's cash and bond)",
+     "columns": [
+      "Rule",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Cost of new capacity",
+       "$6.00 floor space + $4.00 x the line's automation rating, per unit of capacity. Capacity bought this year can be used next year."
+      ],
+      [
+       "Second shift",
+       "A line can produce up to twice its first-shift capacity. Second-shift labour costs 50% more per unit than first-shift labour ($7.12 x 50% = $3.56 for Ebb)."
+      ],
+      [
+       "Stock-out",
+       "If a product runs out of inventory, the company loses sales to competitors."
+      ],
+      [
+       "Automation",
+       "Each point of automation cuts labour cost per unit by about 10% of the labour cost shown in Exhibit 2. Each point costs $4.00 per unit of capacity. A change takes a year to take effect."
+      ],
+      [
+       "Automation and R&D",
+       "The higher the automation, the longer a short repositioning takes. Putting two products into R&D at the same time lengthens both projects."
+      ],
+      [
+       "R&D cost",
+       "A six-month project costs $500,000; a one-year project costs $1,000,000 (treat cost as proportional to length in between)."
+      ],
+      [
+       "Repositioning and age",
+       "A repositioned product's age is cut in half on its revision date; it does not matter how far it moves. Until the revision date, the product sells at its old specifications."
+      ],
+      [
+       "Financing",
+       "Erie's cash is $3,431 thousand (Courier p.3). A new bond pays 12.05% a year (Courier p.2) and costs a one-time 5% fee on the amount borrowed. The fee is not counted against the $10.0M limit."
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 4: Options for 2027 (the board limit is $10.0M in total)",
+     "columns": [
+      "Option",
+      "What it changes",
+      "Cost inputs",
+      "Timing"
+     ],
+     "rows": [
+      [
+       "A: capacity",
+       "Add 400 thousand units of first-shift capacity to Ebb's line; automation stays at 5",
+       "$6.00 + $4.00 x 5 per unit of capacity",
+       "Usable from 2028"
+      ],
+      [
+       "B: automation",
+       "Raise Ebb's line from automation 5 to 7 (capacity stays 1,400); can be bought one point at a time",
+       "$4.00 per point per unit of capacity",
+       "Effect from 2028"
+      ],
+      [
+       "C: revise Echo",
+       "Move Echo to the High End ideal spot (8.9 / 11.1); no new capacity needed",
+       "R&D cost per Exhibit 3",
+       "Nine-month project starting 1 January 2027; revision date 1 October 2027"
+      ],
+      [
+       "D: hold",
+       "Spend nothing; keep the cash",
+       "0",
+       "-"
+      ]
+     ]
+    }
+   ],
+   "source": "Capsim Round 0 Courier.txt (CP136220_1_Round_0_2026.pdf) p.2 (bond), p.3 (cash), p.4 (product results), p.5-9 (segment analysis, top products, market share); Capstone_User_Guide_v4 (1).pdf p.5 (drift, criteria move yearly), p.8 (R&D cost, project length), p.9 (age halves on repositioning), p.12 (capacity cost, second shift), p.13-14 (automation), p.16 (bond fee), p.20 (survey score), p.24 (stock-outs); Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.6-8 (VRIO, parity); Class 3 What is Strategy.pdf p.3 (trade-offs). Invented for this exam: the new bond paying 12.05% with the fee outside the limit, the 2026 ideal spots used as the 2027 revision target, the $10.0M limit, the rival moves (Digby, Ferris) and the Echo estimate, Echo's +80 thousand units, the 10% labour cut per automation point read as exact, and the treatment of labour cost as first-shift cost.",
+   "inferred": true,
+   "questions": [
+    {
+     "id": "C1q1",
+     "points": 12,
+     "area": "P",
+     "prompt": "Using Exhibits 1 and 2, choose the way of comparing each product with what its buyers want that fits this question, and justify the choice in one sentence. (a) How do Echo (High End) and Ebb (Low End) stand against their buyers, and which gap costs each product most with its buyers? The criteria are in different units (map units, years, hours, dollars): say how you put them on one scale and why that scale fits. (b) If each keeps its 2026 share in its main segment (ignore Ebb's Traditional units), which segment's growth adds more contribution in 2027 than in 2026 (count only the extra units), and which product earns more per unit sold? Use the contribution rule in the case. Show your work. (12 points)",
+     "concepts": [
+      {
+       "label": "Method: compare on the segment weights (buyers score on them); share and survey score are results",
+       "any": [
+        "weight",
+        "criteria",
+        "buyers score",
+        "survey",
+        "result"
+       ]
+      },
+      {
+       "label": "Echo: positioning (43%, about 1.3 from ideal) and age (29%, 1.7 vs 0) are the heavy gaps; MTBF and price light",
+       "any": [
+        "positioning",
+        "43%",
+        "29%",
+        "1.7",
+        "age",
+        "ideal spot",
+        "1.27",
+        "1.3",
+        "72%"
+       ]
+      },
+      {
+       "label": "Ebb: price $21 in a $15-$25 range at 53% is the biggest gap",
+       "any": [
+        "price",
+        "$21",
+        "53%",
+        "$15",
+        "biggest"
+       ]
+      },
+      {
+       "label": "Contribution per unit: Echo $12.69 vs Ebb $5.69",
+       "any": [
+        "12.69",
+        "5.69",
+        "per unit"
+       ]
+      },
+      {
+       "label": "Added 2027 units: Ebb about 175, Echo about 59",
+       "any": [
+        "11.7%",
+        "16.2%",
+        "175",
+        "59",
+        "1,668",
+        "425"
+       ]
+      },
+      {
+       "label": "Ebb extra units pay $3.56 premium: $2.13 each, about $0.37M; Echo about $0.75M",
+       "any": [
+        "3.56",
+        "2.13",
+        "0.37",
+        "0.75",
+        "second shift",
+        "premium"
+       ]
+      }
+     ],
+     "model": "Echo is weak on its two heaviest criteria; Ebb is weak on price. Echo: positioning (43%) is 8.0 / 12.0 against 8.9 / 11.1, 1.27 away; age (29%) is 1.7 against 0. Those two carry 72% of the weight; MTBF 23,000 is inside its range and price (9%) is light. Biggest gap: positioning. Ebb: price (53%) is $21, 60% of the way up a $15-$25 range, so price is its biggest gap; age and positioning weigh less. I compare on the weights because buyers score on them; share and survey score are results. Per unit: Echo $38 x 33.4% = $12.69; Ebb $21 x 27.1% = $5.69. Added units: Ebb 1,493 x 11.7% = 175; Echo 366 x 16.2% = 59. Each extra Ebb unit earns $5.69 - $3.56 = $2.13: 175 x $2.13 = $0.37M. Echo: 59 x $12.69 = $0.75M. High End adds more and earns more per unit; Echo has spare capacity (46%).",
+     "rubric": [
+      {
+       "pts": 1,
+       "text": "Method: compares on the segment's weighted criteria and gives a reason (e.g. buyers score on these weights; share and survey score are results). Naming it without a reason earns 0"
+      },
+      {
+       "pts": 3,
+       "text": "Echo assessed on weighted criteria with a stated measure for the gap: names its biggest gap and weight, and places the other criteria (e.g. positioning 1.27 from ideal at 43%, or age 1.7 vs 0 at 29%; price light). Positioning or age is accepted with a reason"
+      },
+      {
+       "pts": 2,
+       "text": "Ebb assessed the same way: names its biggest gap with weight and measure (e.g. price at 53% and $21 in a $15-$25 range; or positioning or age with a reason)"
+      },
+      {
+       "pts": 1,
+       "text": "Contribution per unit computed from price x reported CM for both products (e.g. about $12.69 and $5.69)"
+      },
+      {
+       "pts": 1,
+       "text": "2027 added units in the main segments computed from the growth rates (e.g. Ebb about +175, Echo about +59)"
+      },
+      {
+       "pts": 2,
+       "text": "Contribution on the added units, with Ebb's extra units costed at the $3.56 second-shift premium (e.g. Ebb about $0.37M, Echo about $0.75M). Award 1 if Ebb is costed without the premium (about $0.99M)"
+      },
+      {
+       "pts": 2,
+       "text": "Judgement: says which segment adds more and which product earns more per unit, and why (e.g. Echo on both once the premium is paid; Echo has spare capacity). Ebb's reported $5.69 or its marginal $2.13 are both accepted. A student who computes total 2027 contribution correctly (Low End about $8.9M, High End about $5.4M) and says so earns 1"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Names a different biggest gap for each product with a stated measure, and shows that Ebb's extra units earn only $2.13 so High End adds more."
+    },
+    {
+     "id": "C1q2",
+     "points": 12,
+     "area": "I",
+     "prompt": "A capability that every rival needs just to stay in business gives only competitive parity. A genuine source of advantage is valuable, rare and costly for rivals to imitate. Using Exhibits 2, 3 and 4 and the rival moves in the case, classify each of options A, B and C as a must-have to stay level with rivals, a possible source of advantage, or neither, and give the evidence. Then state what the $10.0M limit and the R&D and automation rules rule out. Show your work on option A. (12 points)",
+     "concepts": [
+      {
+       "label": "A is neither: second shift reaches 2,800 vs about 1,963 needed; no stock-out",
+       "any": [
+        "2,800",
+        "1,963",
+        "second shift",
+        "stock-out",
+        "stock out",
+        "neither"
+       ]
+      },
+      {
+       "label": "A cost $26 x 400 = $10.4M; saving 400 x $3.56 = $1.42M a year (13.7%) vs 12.05% bond",
+       "any": [
+        "10.4",
+        "1.42",
+        "1,424",
+        "13.7",
+        "26",
+        "12.05",
+        "3.56"
+       ]
+      },
+      {
+       "label": "B must-have or partial parity: Digby to automation 7; price 53% in Low End",
+       "any": [
+        "digby",
+        "parity",
+        "must-have",
+        "53%",
+        "7.12",
+        "5.70",
+        "1.42"
+       ]
+      },
+      {
+       "label": "C must-have: Ferris revises first (1 July); positioning and age are 72% of High End weight",
+       "any": [
+        "ferris",
+        "72%",
+        "43%",
+        "29%",
+        "1 july",
+        "must-have",
+        "parity"
+       ]
+      },
+      {
+       "label": "No durable advantage: same plants, any rival can copy; edge is timing or degree",
+       "any": [
+        "copy",
+        "imitat",
+        "same plants",
+        "identical",
+        "timing",
+        "not rare",
+        "rare"
+       ]
+      },
+      {
+       "label": "Limit rules out A alone ($10.4M) and B to 7 ($11.2M); automation or two R&D projects lengthen later work",
+       "any": [
+        "10.0",
+        "11.2",
+        "exceed",
+        "limit",
+        "two projects",
+        "longer",
+        "slower",
+        "1 october"
+       ]
+      }
+     ],
+     "model": "A is neither; B and C are must-haves. A: Ebb needs 1,668 + 295 = 1,963 units in 2027 and can make 2,800 on a second shift, so it will not stock out; buyers do not score capacity. A costs ($6 + $4 x 5) x 400 = $10.4M and moves 400 units off the second shift, saving 400 x $3.56 = $1.42M a year, 13.7%, barely above the 12.05% bond. B: Digby's automation 7 cuts its labour 20%, $7.12 to $5.70. Without B, Erie pays $1.42 more per unit where price carries 53%: a parity defence. C: Ferris revises Fist on 1 July; Echo's positioning and age carry 72% of the weight. Parity again, and Erie's 1 October date is later. All seven firms have the same plants and options, so none is rare; any edge is timing. The limit rules out A alone ($10.4M) and B to 7 ($11.2M). More automation lengthens Ebb's later repositioning; two R&D projects together lengthen both.",
+     "rubric": [
+      {
+       "pts": 1,
+       "text": "Shows option A is not needed by comparing demand with what the line can make (e.g. about 1,963 needed against 2,800 with a second shift, no stock-out)"
+      },
+      {
+       "pts": 1,
+       "text": "Computes A's cost (e.g. ($6 + $4 x 5) x 400 = $10.4M)"
+      },
+      {
+       "pts": 1,
+       "text": "Computes A's saving using the second-shift premium (e.g. 400 x $3.56 = about $1.42M a year)"
+      },
+      {
+       "pts": 1,
+       "text": "Judges A on return or on what buyers value (e.g. 13.7% against the 12.05% bond; buyers do not score capacity)"
+      },
+      {
+       "pts": 3,
+       "text": "Classifies B with the evidence: calls it a must-have or partial parity from Digby's move (1), quantifies the labour gap (e.g. $7.12 vs $5.70) (1), and ties it to why it matters (e.g. price weight 53% in Low End) (1)"
+      },
+      {
+       "pts": 2,
+       "text": "Classifies C with Ferris's move and the weights (e.g. positioning and age 72% of High End weight) and notes Erie's revision date relative to Ferris's"
+      },
+      {
+       "pts": 1,
+       "text": "Recognises that no option is rare because all seven companies have the same plants; any edge is timing or degree"
+      },
+      {
+       "pts": 2,
+       "text": "States what the constraints rule out, with figures for one (e.g. $10.0M rules out A alone at $10.4M or B to 7 at $11.2M) and one R&D or automation rule (e.g. automation lengthens later repositioning; two projects lengthen both)"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Concludes that the obvious response to a second shift (capacity) is neither a must-have nor an advantage, with the demand-versus-capacity and saving-versus-cost arithmetic, and ties B and C to the specific rivals."
+    },
+    {
+     "id": "C1q3",
+     "points": 11,
+     "area": "R",
+     "prompt": "Recommend how Erie should use its $10.0M limit across options A, B and C (B can be bought one automation point at a time). Commit to one package. Then answer the strongest objection to it, name the assumption it depends on, and say what evidence would change your mind. Include one calculation that supports your choice. (11 points)",
+     "concepts": [
+      {
+       "label": "Commits to a package inside $10.0M (e.g. C plus B to 6, about $6.35M)",
+       "any": [
+        "c plus b",
+        "c and b",
+        "6.35",
+        "5.6",
+        "0.75",
+        "750",
+        "recommend",
+        "package",
+        "option c"
+       ]
+      },
+      {
+       "label": "Funding: $6.35M less $3.43M cash needs a bond of about $3.07M after the 5% fee",
+       "any": [
+        "bond",
+        "3.07",
+        "2.92",
+        "fee",
+        "cash",
+        "3.43"
+       ]
+      },
+      {
+       "label": "Calculation: C earns $1.02M a year on $0.75M; each B point about $1.40M on $5.6M (25%)",
+       "any": [
+        "1,015",
+        "1.02",
+        "80",
+        "12.69",
+        "25%",
+        "1.40",
+        "1,398",
+        "1.4"
+       ]
+      },
+      {
+       "label": "Objection: one point leaves Erie $0.71 per unit behind Digby (about $1.40M a year)",
+       "any": [
+        "objection",
+        "half",
+        "digby",
+        "0.71",
+        "1.40",
+        "ferris"
+       ]
+      },
+      {
+       "label": "Assumption: Ebb volume about 1,963 and about 10% labour cut per point",
+       "any": [
+        "assum",
+        "1,963",
+        "10%",
+        "80",
+        "depends"
+       ]
+      },
+      {
+       "label": "Evidence that would change the view, observable before the money it governs (e.g. 2027 Courier: Digby at automation 7, price below $21)",
+       "any": [
+        "4.8",
+        "break-even",
+        "evidence",
+        "price",
+        "survey",
+        "labour",
+        "change my mind",
+        "would change",
+        "950",
+        "2027 courier",
+        "automation 7"
+       ]
+      }
+     ],
+     "model": "Fund C and B to automation 6; reject A. C costs 9/12 x $1.0M = $0.75M. One automation point costs 1,400 x $4 = $5.6M. Total $6.35M, inside $10.0M. Cash covers $3.43M; the other $2.92M needs a bond of about $3.07M after the 5% fee. C returns 80 x $12.69 = $1.02M a year. B returns 1,963 x $0.71 = $1.40M a year on $5.6M, 25%, double the 12.05% bond. Objection: one point leaves labour $0.71 above Digby, $1.40M a year, in a price-led segment. Reply: a second point costs $5.6M, over the $3.65M left; judge it in 2028 against Digby's real price. Assumption: Ebb sells well above the 950 thousand units at which the $0.71 saving stops covering 12.05% on $5.6M (it sold 1,763 thousand). Change my mind: buy a second point in 2028 only if the 2027 Courier shows Digby at automation 7 and a Low End price below $21.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Commits to one package that fits inside $10.0M with the cost summed (e.g. $0.75M + $5.6M = $6.35M). Award 1 if the package is not summed"
+      },
+      {
+       "pts": 1,
+       "text": "Says how the amount above cash is funded, including the fee (e.g. about $2.92M above cash; bond about $3.07M)"
+      },
+      {
+       "pts": 2,
+       "text": "One correct return calculation for a chosen item, compared with the 12.05% bond or with option A (e.g. one B point $1.40M on $5.6M = 25%; or C $1.02M on $0.75M)"
+      },
+      {
+       "pts": 2,
+       "text": "Names the strongest objection to the chosen package and answers it with evidence from the exhibits, not only names it (e.g. half-measure leaves Digby ahead; Ferris moves first)"
+      },
+      {
+       "pts": 1,
+       "text": "Names a testable assumption the choice depends on (e.g. Ebb volume about 1,963; labour saving per automation point; +80 thousand Echo units)"
+      },
+      {
+       "pts": 2,
+       "text": "Names observable evidence that would change the view, with a threshold or date (e.g. the 2027 Courier, read before the 2028 round, shows Digby at automation 7 and pricing below $21: buy the second point; otherwise hold)"
+      },
+      {
+       "pts": 1,
+       "text": "The recommendation, its numbers and its triggers agree with each other, and each trigger can be observed before the money it governs is committed. A trigger read in a later Courier may govern only later money"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Commits to a package with a number, funds it explicitly, answers the objection with a concrete next step, and gives a threshold observable before the money is spent."
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "title": "Corvane Linen Services",
+   "kind": "fictional",
+   "text": "Corvane Linen Services rents and launders table linen, towels and uniforms for customers in southern Ontario. It runs one plant in Hamilton with a capacity of 21.0 million kilograms (kg) a year, and sells on 12-month contracts to hotels, restaurants and hospitals. Hospital work needs infection-control certification, which Corvane holds.\n\nIn 2025 revenue fell 3.8%, from $84.0 million to $80.8 million, but operating profit fell from $9.2 million to $2.4 million. CEO Ingrid Salo told the board: 'Energy prices crushed us. Once they settle, we are back to normal.' Energy cost per kg did rise, from $0.42 to $0.45.\n\nIn January 2025 Corvane cut restaurant prices by 12.5% to fill the plant after Pelican Uniform & Linen, a national chain, won several restaurant groups. Restaurant volume rose 37%. By the third quarter the plant was at 96% utilization and the hotel finishing line, which presses flatwork to a higher standard, ran late. Hotel on-time delivery fell from 97% to 88%. Thirteen of Corvane's 62 hotel accounts left during the year, and Corvane discounted the rest to keep them. Most went to Northshore Textile Care, a hotel specialist that opened an automated plant in 2025 and signed them to 24-month contracts between March and September 2025.\n\nThe board meets on 12 March to approve the 2026 plan. Three proposals are on the table (rival figures in Exhibit 3):\n\nOption A (Salo): add a third shift in the Hamilton plant, at $1.5 million a year in extra fixed cost, to raise capacity by 3.0 million kg and sell it to restaurants. Staff must be hired by April.\n\nOption B (Dev Rao, COO): spend $1.0 million a year on a hotel service program: a dedicated hotel finishing line, delivery windows and linen inspection, to win back the 1.6 million kg of hotel volume lost.\n\nOption C (Wen Zhao, CFO): raise restaurant prices from $3.50 to $3.80 per kg and accept some lost volume. No investment is needed. Zhao expects to keep 75% of restaurant volume.\n\nFixed costs were $10.7 million in both years. The options are not exclusive. Apart from the third shift, capacity is 21.0 million kg and no new plant is possible before 2028.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Corvane by customer segment",
+     "columns": [
+      "",
+      "Hotels 2024",
+      "Hotels 2025",
+      "Restaurants 2024",
+      "Restaurants 2025",
+      "Hospitals 2024",
+      "Hospitals 2025"
+     ],
+     "rows": [
+      [
+       "Revenue ($M)",
+       "40.0",
+       "30.4",
+       "28.0",
+       "33.6",
+       "16.0",
+       "16.8"
+      ],
+      [
+       "Volume (M kg)",
+       "8.0",
+       "6.4",
+       "7.0",
+       "9.6",
+       "4.0",
+       "4.2"
+      ],
+      [
+       "Price per kg",
+       "$5.00",
+       "$4.75",
+       "$4.00",
+       "$3.50",
+       "$4.00",
+       "$4.00"
+      ],
+      [
+       "Variable cost per kg (incl. energy)",
+       "$3.60",
+       "$3.63",
+       "$3.10",
+       "$3.13",
+       "$3.40",
+       "$3.43"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Corvane operations and hotel exits, 2024 and 2025",
+     "columns": [
+      "",
+      "2024",
+      "2025"
+     ],
+     "rows": [
+      [
+       "Total revenue ($M)",
+       "84.0",
+       "80.8"
+      ],
+      [
+       "Hotel accounts at year end",
+       "62",
+       "49"
+      ],
+      [
+       "Total volume (M kg)",
+       "19.0",
+       "20.2"
+      ],
+      [
+       "Plant capacity (M kg)",
+       "21.0",
+       "21.0"
+      ],
+      [
+       "Energy cost per kg",
+       "$0.42",
+       "$0.45"
+      ],
+      [
+       "Fixed costs ($M)",
+       "10.7",
+       "10.7"
+      ],
+      [
+       "Operating profit ($M)",
+       "9.2",
+       "2.4"
+      ],
+      [
+       "Hotel on-time delivery",
+       "97%",
+       "88%"
+      ],
+      [
+       "Main reason given by the 13 hotels that left",
+       "",
+       ""
+      ],
+      [
+       "  Late or missed deliveries",
+       "",
+       "6 accounts"
+      ],
+      [
+       "  Linen quality (greying, tears)",
+       "",
+       "3 accounts"
+      ],
+      [
+       "  Price",
+       "",
+       "2 accounts"
+      ],
+      [
+       "  Other",
+       "",
+       "2 accounts"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 3: Corvane and its two main rivals in Ontario, 2025",
+     "columns": [
+      "",
+      "Corvane",
+      "Northshore Textile Care",
+      "Pelican Uniform & Linen"
+     ],
+     "rows": [
+      [
+       "Revenue mix (hotels / restaurants / hospitals)",
+       "37.6% / 41.6% / 20.8%",
+       "100% hotels and resorts",
+       "10% / 55% / 35%"
+      ],
+      [
+       "Price per kg: hotels",
+       "$4.75",
+       "$4.70",
+       "$4.60"
+      ],
+      [
+       "Price per kg: restaurants",
+       "$3.50",
+       "not served",
+       "$3.40"
+      ],
+      [
+       "Revenue change 2025",
+       "-3.8%",
+       "+34%",
+       "+1%"
+      ],
+      [
+       "Operating margin",
+       "3%",
+       "14%",
+       "6%"
+      ],
+      [
+       "Ontario capacity (M kg)",
+       "21.0",
+       "14.0 (new plant, 2025)",
+       "30.0"
+      ],
+      [
+       "Plant utilization",
+       "96%",
+       "88%",
+       "71%"
+      ],
+      [
+       "Hotel on-time delivery",
+       "88%",
+       "98%",
+       "93%"
+      ],
+      [
+       "Contract length",
+       "12 months",
+       "24 months",
+       "12 to 36 months"
+      ],
+      [
+       "Hospital infection-control certification",
+       "Yes",
+       "No",
+       "Yes"
+      ],
+      [
+       "Stated objective",
+       "Fill the plant",
+       "'Stay in hotels; we will not chase restaurant volume'",
+       "Parent in the US requires 85% utilization by end of 2027"
+      ]
+     ]
+    }
+   ],
+   "source": "Fictional company, all figures invented. Concepts: Class 2 External Analysis.pdf p.18-19 (competitor analysis: current strategy, resources and capabilities, objectives, assumptions) and p.8, p.11 (five forces, rivalry: overcapacity, corporate stakes, switching costs); Class 6 Competitive Dynamics.pdf p.18-19 (first-mover criteria) and p.30-31 (profit-eroding competition, race to the bottom); Class 10 You can't be good at everything.pdf p.43-44 (tradeoffs, diseconomies of scope); Class 1 Introduction to Strategy.pdf p.25-26 (tradeoffs).",
+   "inferred": true,
+   "questions": [
+    {
+     "id": "C2q1",
+     "points": 11,
+     "area": "F",
+     "prompt": "Frame the decision Corvane faces: what must be decided, by whom and by when? Then separate the underlying cause of the profit fall from the signs of it, and test the CEO's explanation against the exhibits. Show your work. (11 points)",
+     "concepts": [
+      {
+       "label": "Decision: choose among A (third shift), B (hotel service program), C (restaurant repricing) for the 2026 plan",
+       "any": [
+        "third shift",
+        "hotel service",
+        "reprice",
+        "price increase",
+        "option a",
+        "option b",
+        "option c",
+        "choose",
+        "2026 plan"
+       ]
+      },
+      {
+       "label": "Who and when: the board, 12 March (hiring by April)",
+       "any": [
+        "board",
+        "12 march",
+        "march 12",
+        "april"
+       ]
+      },
+      {
+       "label": "Signs, not cause: on-time 97% to 88%, 13 of 62 hotels lost, hotel price $5.00 to $4.75",
+       "any": [
+        "97%",
+        "88%",
+        "on-time",
+        "on time",
+        "13",
+        "62",
+        "4.75",
+        "sign",
+        "symptom"
+       ]
+      },
+      {
+       "label": "Energy test: $0.03 x 20.2M kg = about $0.6M of a $6.8M fall",
+       "any": [
+        "0.03",
+        "0.6",
+        "energy",
+        "9%"
+       ]
+      },
+      {
+       "label": "Profit lost in hotels and restaurants despite +37% volume (any split that adds to about -$6.8M)",
+       "any": [
+        "4.0",
+        "2.7",
+        "hotel",
+        "restaurant",
+        "contribution",
+        "mix",
+        "6.8"
+       ]
+      },
+      {
+       "label": "Cause: price-led volume filled plant, service to hotels slipped, hotels left",
+       "any": [
+        "96%",
+        "utilization",
+        "on-time",
+        "88%",
+        "late",
+        "crowd",
+        "capacity",
+        "northshore"
+       ]
+      }
+     ],
+     "model": "The board must choose on 12 March among Salo's third shift (A), Rao's hotel program (B) and Zhao's restaurant price rise (C) for the 2026 plan; A's hiring starts in April. Signs: hotel on-time delivery fell from 97% to 88%, 13 of 62 hotel accounts left, and profit fell from $9.2M to $2.4M. Energy is not the cause: $0.03 x 20.2M kg = $0.6M, 9% of the $6.8M fall. Contribution (revenue less variable cost) shows where it went: hotels $11.2M to $7.2M (-$4.0M); restaurants $6.3M to $3.6M (-$2.7M) despite 37% more volume, because price fell $0.50 and margin per kg fell from $0.90 to $0.37. Cause: Corvane bought low-margin restaurant volume by cutting price, filled the plant to 96%, hotel deliveries slipped, 6 of the 13 exits cited lateness, and most went to Northshore.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "States the decision as a choice among the three proposals for the 2026 plan (not just 'fix profit')"
+      },
+      {
+       "pts": 1,
+       "text": "Names who decides and when (e.g. the board; 12 March)"
+      },
+      {
+       "pts": 2,
+       "text": "Separates signs from cause, using at least two operational signs that go beyond the headline figures and labelling them as signs (e.g. on-time delivery 97% to 88%; 13 of 62 hotel accounts lost; or the hotel price cut). Restating revenue or profit alone earns 1"
+      },
+      {
+       "pts": 2,
+       "text": "Tests the energy claim with arithmetic and rejects it as the main cause (e.g. $0.03 x 20.2M kg = about $0.6M of the $6.8M fall)"
+      },
+      {
+       "pts": 2,
+       "text": "Locates the loss with any Exhibit 1 decomposition that adds up to about -$6.8M and shows the restaurant price cut and the hotel loss as the main drivers (e.g. contribution by segment, or a price-volume bridge)"
+      },
+      {
+       "pts": 2,
+       "text": "States the cause as a mechanism that links the price cut, the full plant, the hotel service failure and the exits (e.g. the plant at 96% and on-time delivery at 88%, with exit reasons from Exhibit 2)"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Shows that revenue barely moved while contribution per kg collapsed in two segments, picks signs from the operations data, and links the full plant to the hotel exits through the exit reasons."
+    },
+    {
+     "id": "C2q2",
+     "points": 11,
+     "area": "E",
+     "prompt": "Corvane expects Northshore and Pelican to react to whatever the board chooses. Choose the lens from the course that best fits predicting their reactions, and justify the choice in one or two sentences. Possible lenses include competitor analysis (a rival's current strategy, resources and capabilities, objectives and assumptions), five forces (industry structure: entry barriers, buyer and supplier power, substitutes, rivalry), or the first-mover and end-game logic of competitive dynamics (whether moving first creates a lasting lead, and how copying can erode profit). Then predict how each rival would respond to Option A and to Option B, how Pelican would respond to Option C, and say what that implies for the choice. (11 points)",
+     "concepts": [
+      {
+       "label": "Lens chosen and justified for predicting two named rivals' moves",
+       "any": [
+        "competitor analysis",
+        "lens",
+        "named rival",
+        "specific",
+        "moves",
+        "five forces",
+        "industry structure",
+        "end-game"
+       ]
+      },
+      {
+       "label": "Pelican: 71% utilization against an 85% target needs about 4.2M kg; prices restaurants at $3.40",
+       "any": [
+        "pelican",
+        "71%",
+        "85%",
+        "4.2",
+        "$3.40",
+        "3.40",
+        "utilization"
+       ]
+      },
+      {
+       "label": "Pelican predictions under A, B and C tied to its motive",
+       "any": [
+        "match",
+        "undercut",
+        "4.60",
+        "contest",
+        "holds",
+        "takes",
+        "volume",
+        "option a",
+        "option b",
+        "option c"
+       ]
+      },
+      {
+       "label": "Northshore: hotels only, 14% margin, 98% on time, 24-month contracts, will not chase restaurants",
+       "any": [
+        "northshore",
+        "14%",
+        "98%",
+        "24-month",
+        "24 month",
+        "defend",
+        "hotel only",
+        "restaurants"
+       ]
+      },
+      {
+       "label": "Implication: A weakest; C's 75% retention depends on Pelican; B slow because of contracts",
+       "any": [
+        "0.37",
+        "weakest",
+        "retention",
+        "75%",
+        "contract",
+        "2027",
+        "service",
+        "rank"
+       ]
+      }
+     ],
+     "model": "Lens: competitor analysis, because the question is what two named rivals will do from their own aims and means; five forces describes the industry. Pelican: 71% utilization against a parent's 85% target means it needs about 4.2M kg more, so it fights for volume. Under A it matches or undercuts $3.40 in restaurants, eroding Corvane's $0.37 margin. Under B it may contest hotels at $4.60. Under C it holds $3.40 and takes the 2.4M kg Corvane loses at 75% retention, lifting itself to 79%; it could take more. Northshore: hotels only, 14% margin, 98% on time, 'will not chase restaurants', so it ignores A and C. Under B it defends hotels: its 24-month contracts signed in 2025 keep lost hotels until 2027. Implication: A is weakest; C's gain depends on Pelican taking no more than 45% of restaurant volume; B is real but slow, so pair it with a service fix and expect win-back from 2027.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Chooses a lens and justifies why it fits predicting these two rivals (e.g. their own aims and means). Any lens is accepted if the reason holds. Naming a lens without a reason earns 0"
+      },
+      {
+       "pts": 1,
+       "text": "Pelican's motive from its own facts (e.g. 71% utilization against an 85% target means about +4.2M kg needed)"
+      },
+      {
+       "pts": 3,
+       "text": "Pelican's response predicted for each of A, B and C, 1 point each, each tied to its motive (e.g. matches or undercuts $3.40 under A; contests hotels under B; holds its price and takes the volume C loses). Any move tied to Pelican's facts is accepted, including targeting hospitals"
+      },
+      {
+       "pts": 1,
+       "text": "Northshore's motive from its own facts (e.g. hotels only, 14% margin, stated objective)"
+      },
+      {
+       "pts": 1,
+       "text": "Northshore's response predicted for A and B (e.g. ignores A; defends hotels under B, with its 24-month contracts delaying any win-back)"
+      },
+      {
+       "pts": 3,
+       "text": "Draws the implication for the choice from the predictions: ranks the options and shows how a rival's reaction changes an option's result (e.g. A's thin margin is eroded; C's 75% retention is at risk from Pelican; B's win-back waits for 2027), and says who is hurt"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Predicts a different response from each rival to each option from its own objective and capacity, includes Pelican's response to C, and uses it to rank the options."
+    },
+    {
+     "id": "C2q3",
+     "points": 11,
+     "area": "R",
+     "prompt": "Commit to Option A, B, C or a combination, and recommend to the board. State your recommendation, answer the strongest objection to it, name the assumption it depends on, and say what evidence would change your mind. Support it with calculations from the exhibits. Show your work. (11 points)",
+     "concepts": [
+      {
+       "label": "Commit to one course (e.g. C first, then B) and not A",
+       "any": [
+        "recommend",
+        "commit",
+        "option c",
+        "option b",
+        "combination",
+        "reject a",
+        "not a"
+       ]
+      },
+      {
+       "label": "A: 3.0M kg x $0.37 = $1.11M < $1.5M cost, loses $0.39M; needs $0.50 per kg",
+       "any": [
+        "1.11",
+        "0.39",
+        "1.5",
+        "0.50",
+        "loses",
+        "negative"
+       ]
+      },
+      {
+       "label": "C: $0.67 per kg x 7.2M kg = $4.82M vs $3.55M: +$1.27M; break-even about 55% retention",
+       "any": [
+        "0.67",
+        "4.82",
+        "1.27",
+        "55%",
+        "5.3",
+        "break-even",
+        "breakeven",
+        "retention"
+       ]
+      },
+      {
+       "label": "B: 1.6M x $1.12 = $1.79M less $1.0M = +$0.79M, but lost hotels locked in until 2027",
+       "any": [
+        "1.12",
+        "1.79",
+        "0.79",
+        "capacity",
+        "freed",
+        "frees",
+        "21.0",
+        "2027",
+        "locked",
+        "24-month"
+       ]
+      },
+      {
+       "label": "Objection answered with a number (Pelican takes restaurant volume)",
+       "any": [
+        "pelican",
+        "objection",
+        "fixed cost",
+        "sunk",
+        "contribution",
+        "45%"
+       ]
+      },
+      {
+       "label": "Assumption, and evidence with a threshold and the action it triggers",
+       "any": [
+        "assum",
+        "retention",
+        "renewal",
+        "hotel",
+        "would change",
+        "evidence",
+        "if "
+       ]
+      }
+     ],
+     "model": "Do C now, add B in stages, reject A. A: 3.0M kg x $0.37 = $1.11M, less $1.5M, loses $0.39M; it needs $0.50 a kg. C: margin becomes $3.80 - $3.13 = $0.67. At 75% retention, 7.2M kg x $0.67 = $4.82M against $3.55M today, +$1.27M. Break-even is 3.55 / 0.67 = 5.3M kg, 55% retention. C also frees 2.4M kg, room B needs (20.2 + 1.6 exceeds 21.0). B: 1.6M kg x $1.12 = $1.79M, less $1.0M = +$0.79M, but the lost hotels are locked into Northshore until 2027, so in 2026 B mainly defends the 49 remaining accounts. Objection: Pelican at $3.40 takes the volume. Reply: fixed costs stay, so only contribution matters; C beats today unless over 45% leaves. Assumption: at least 55% of restaurant kg stays. If first renewals show over 45% leaving, I hold $3.50 at the next renewal.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Commits to a clear course (e.g. C then B in stages, or a defended alternative such as B alone) and rejects at least one option with a reason"
+      },
+      {
+       "pts": 2,
+       "text": "Two correct option calculations from the exhibits (e.g. A about -$0.39M; C about +$1.27M at 75% retention; or B about +$0.79M after its $1.0M). One correct earns 1"
+      },
+      {
+       "pts": 1,
+       "text": "Values B with timing: win-back mostly from 2027 when the Northshore contracts end, or B as a defence of the 49 remaining hotel accounts (e.g. about 7 accounts pay for $1.0M)"
+      },
+      {
+       "pts": 2,
+       "text": "Answers the strongest objection with a number, not only names it (e.g. Pelican takes restaurant volume: only contribution matters and C beats today up to about 45% loss; or A's 'spread fixed cost' argument rebutted)"
+      },
+      {
+       "pts": 1,
+       "text": "Names a testable assumption with a number (e.g. at least about 55% of restaurant kg stays)"
+      },
+      {
+       "pts": 2,
+       "text": "Names observable evidence that would change the view, with a threshold and the action it triggers (e.g. first renewals showing over 45% leaving, then hold $3.50; Pelican cutting below $3.40)"
+      },
+      {
+       "pts": 1,
+       "text": "The recommendation, its numbers and its triggers agree with each other, and each trigger can be observed before the money it governs is committed"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Sizes each option in dollars, shows C's break-even retention and the timing of B, and ties the assumption and the change-of-mind evidence to those same numbers."
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "title": "Whole Foods: where the next 400,000 goes",
+   "kind": "real",
+   "text": "Whole Foods is a US grocery chain. Exhibit 1 sets its reported results beside those of three conventional grocers: Kroger, Safeway and Supervalu. Whole Foods is the smallest of the four by revenue (10,107,787 against Kroger's 90,374,000). The Exhibit 1 slide does not state units; this case reads them as thousands of dollars and uses the same unit for the 400,000 below. The case gives no other facts about Whole Foods: the board has the figures in Exhibit 1 and nothing else.\n\nThe board meets on 12 February to commit 400,000 of new capital, about 9% of total assets, and to decide how it is financed. The decision and the numbers in Exhibits 2 and 3 were constructed for this exam. They are estimates, not reported results.\n\nManagement has narrowed the use of the money to three options (Exhibit 2). Option A builds 20 more stores of the current kind. Option B opens a smaller, lower-price banner aimed at Kroger and Safeway shoppers. Option C spends no capital but cuts prices in all existing stores. The board may also hold the cash. New debt would cost 6% a year, and the board treats that as its hurdle: money should go into a use only if it earns more than 6% on the capital it uses.\n\nThe finance director adds a second question: how to pay for the money if it is spent. She wants to lift return on equity and says debt is the quickest way. The financing choices are in Exhibit 3. In the exhibits, interest is deducted in full from net income (no tax saving), and any gross profit lost to a new banner is treated as lost net income. Both are simplifications for this exam.\n\nThe board asks three things: what the figures in Exhibit 1 show about the value Whole Foods creates and who ends up with it; which use of the next 400,000 earns its place; and how to finance it.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Whole Foods and three conventional grocers (reported figures as printed in the course slides; units not stated; ratios are yours to compute)",
+     "columns": [
+      "",
+      "Whole Foods",
+      "Kroger",
+      "Safeway",
+      "Supervalu"
+     ],
+     "rows": [
+      [
+       "Revenue",
+       "$10,107,787",
+       "$90,374,000",
+       "$43,630,200",
+       "$36,100,000"
+      ],
+      [
+       "Cost of goods sold",
+       "$6,571,238",
+       "$71,494,000",
+       "$31,836,500",
+       "$28,081,000"
+      ],
+      [
+       "Gross profit",
+       "$3,536,549",
+       "$18,880,000",
+       "$11,793,700",
+       "$8,019,000"
+      ],
+      [
+       "SG&A and other expenses",
+       "$2,988,929",
+       "$17,602,000",
+       "$10,659,100",
+       "$8,538,000"
+      ],
+      [
+       "Operating income",
+       "$547,620",
+       "$1,278,000",
+       "$1,134,600",
+       "$(519,000)"
+      ],
+      [
+       "Net income",
+       "$342,612",
+       "$602,000",
+       "$516,700",
+       "$(1,040,000)"
+      ],
+      [
+       "Total assets",
+       "$4,292,075",
+       "$23,476,000",
+       "$15,073,600",
+       "$12,053,000"
+      ],
+      [
+       "Total liabilities",
+       "$1,300,770",
+       "$19,510,000",
+       "$11,384,500",
+       "$12,032,000"
+      ],
+      [
+       "Total equity",
+       "$2,991,305",
+       "$3,966,000",
+       "$3,689,100",
+       "$21,000"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Options for 400,000 of capital (ESTIMATES constructed for the exam)",
+     "columns": [
+      "",
+      "A: 20 new full-size stores",
+      "B: smaller lower-price banner",
+      "C: price cut in existing stores"
+     ],
+     "rows": [
+      [
+       "Capital used",
+       "400,000",
+       "400,000",
+       "0"
+      ],
+      [
+       "Sales per 1 of new capital (asset turns)",
+       "2.4",
+       "3.2",
+       "not applicable"
+      ],
+      [
+       "Net margin on the new sales",
+       "3.0%",
+       "2.0%",
+       "not applicable"
+      ],
+      [
+       "Other effect",
+       "None",
+       "Takes 0.3% of existing Whole Foods sales, which earned a 35% gross margin; treat the lost gross profit as lost net income",
+       "Gross margin falls from 35% to 32% on all sales; sales rise 5%; SG&A unchanged in dollars"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 3: Financing choices for the 400,000 (ESTIMATES constructed for the exam; start from Exhibit 1)",
+     "columns": [
+      "Option",
+      "What is done",
+      "Effect on profit and equity"
+     ],
+     "rows": [
+      [
+       "1",
+       "Invest the 400,000 as in Exhibit 2, paid by issuing 400,000 of new shares",
+       "Net income rises by the use's profit; equity rises by 400,000; liabilities unchanged"
+      ],
+      [
+       "2",
+       "Invest the 400,000 as in Exhibit 2, paid by new debt at 6% a year (interest 24,000)",
+       "Net income rises by the use's profit minus 24,000; equity unchanged; liabilities rise by 400,000"
+      ],
+      [
+       "3",
+       "Invest nothing; borrow 400,000 at 6% a year and buy back 400,000 of shares",
+       "Net income falls by 24,000; equity falls by 400,000; assets unchanged"
+      ]
+     ]
+    }
+   ],
+   "source": "Real figures: Class 11 Blue Ocean Strategy Trader Joe's.pdf p.7 (revenue to total equity) and p.8 (profit margin, asset turns, leverage, ROA, ROE, gross margin %, SG&A %), reported for Whole Foods, Kroger, Safeway and Supervalu. The course files hold no other facts about Whole Foods, so none is used. Concepts: Class 11 p.27 (value stick: willingness to pay, willingness to sell, customer surplus, firm margin), p.8 (DuPont analysis), p.33 (strategy and financial results), Class 2 External Analysis.pdf p.8 (five forces). Constructed for the exam (estimates, not reported): board date 12 February, the 400,000 of capital, the Exhibit 2 and Exhibit 3 numbers, the 6% cost of debt used as hurdle and interest.",
+   "inferred": false,
+   "questions": [
+    {
+     "id": "C3q1",
+     "points": 11,
+     "area": "V",
+     "prompt": "Using Exhibit 1, what do the figures show about the value Whole Foods's offer creates, who appears to end up with it (its customers, its staff and suppliers, Whole Foods itself, its rivals), and what can the figures not show? Choose the lens that fits this question and justify the choice. Possible lenses include the value stick (willingness to pay minus price is the customer's surplus; price minus cost is the firm's margin; cost minus willingness to sell is the supplier's and employee's surplus), DuPont analysis (return on assets as profit margin times asset turns; return on equity as return on assets times the equity multiplier), or five forces (entry barriers, buyer and supplier power, substitutes, rivalry). (11 points)",
+     "concepts": [
+      {
+       "label": "Gross margin 35% vs Kroger 21%, Safeway 27%: a gap that is price or cost, not separable here",
+       "any": [
+        "35%",
+        "21%",
+        "27%",
+        "premium",
+        "gross margin",
+        "price or cost"
+       ]
+      },
+      {
+       "label": "Most of the gap is spent: SG&A 30% vs 19%, so about 4 of 14 points reach operating margin",
+       "any": [
+        "30%",
+        "19%",
+        "sg&a",
+        "spent",
+        "28%",
+        "5.4%",
+        "1.4%"
+       ]
+      },
+      {
+       "label": "Whole Foods keeps a minority; net margin 3.4% vs 0.7%",
+       "any": [
+        "3.4%",
+        "0.7%",
+        "operating",
+        "keeps",
+        "captures",
+        "547,620",
+        "minority"
+       ]
+      },
+      {
+       "label": "Customers' surplus not measurable; if the gap is price, willingness to pay exceeds it",
+       "any": [
+        "willingness to pay",
+        "wtp",
+        "surplus",
+        "switch",
+        "price or cost"
+       ]
+      },
+      {
+       "label": "What the figures cannot show: staff and supplier pay, retention, matched prices",
+       "any": [
+        "cannot show",
+        "not show",
+        "wages",
+        "retention",
+        "supplier",
+        "basket",
+        "data"
+       ]
+      },
+      {
+       "label": "Rivals capture less: Kroger 0.7%, Supervalu a loss",
+       "any": [
+        "rival",
+        "supervalu",
+        "loss",
+        "squeezed",
+        "kroger"
+       ]
+      }
+     ],
+     "model": "Lens: the value stick, because the question is who ends up with the value; DuPont shows returns, not shares. Whole Foods's gross margin is 35% against Kroger's 21%, a 14-point gap. It is either a higher price or a lower cost; the figures cannot separate them. If it is price, customers pay it, so their willingness to pay exceeds it. SG&A takes 30% against 19%, 10 points more, so only about 4 of the 14 points reach operating margin: 5.4% against 1.4%, about 28%. The rest goes into running stores, which may be staff pay, service or rent; the figures do not split it. Whole Foods keeps a minority: net margin is 3.4% against Kroger's 0.7%, and Supervalu lost money. The figures do not show customer surplus, staff or supplier pay, or what keeps customers; I would need matched-basket prices, retention and wage data.",
+     "rubric": [
+      {
+       "pts": 1,
+       "text": "Chooses a lens and says why it fits this question (e.g. it separates who gets what from how much is earned). Any lens is accepted if the reason holds. Naming a lens without a reason earns 0"
+      },
+      {
+       "pts": 2,
+       "text": "States a conclusion on where the value ends up, drawn from the figures (e.g. much of the gross-margin gap is spent on running costs; Whole Foods keeps a minority)"
+      },
+      {
+       "pts": 3,
+       "text": "Uses Exhibit 1 correctly to trace the gap (e.g. gross margin gap of about 14 points against an SG&A gap of about 10, leaving about 5.4% against 1.4% operating margin; or SG&A as a share of gross profit, about 84% against 93%)"
+      },
+      {
+       "pts": 2,
+       "text": "Reasons about the customer side with care (e.g. a higher gross margin is price or cost and the figures cannot tell which; if price, willingness to pay exceeds it; surplus is not measured)"
+      },
+      {
+       "pts": 2,
+       "text": "Says what the figures cannot show and what would settle it (e.g. staff and supplier pay, retention, prices on a matched basket). Any claim about Whole Foods's own activities not in the case earns 0"
+      },
+      {
+       "pts": 1,
+       "text": "Places the rivals: they capture less or are squeezed (e.g. Kroger 0.7% net margin; Supervalu a loss)"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Traces the 14-point gross margin gap to the 4 points that survive as operating margin, and says plainly that the figures cannot separate price from cost or show customer surplus."
+    },
+    {
+     "id": "C3q2",
+     "points": 10,
+     "area": "P",
+     "prompt": "Return on assets (ROA) is net income divided by total assets, which equals profit margin times asset turns. Whole Foods can put its next 400,000 into Option A or Option B (Exhibit 2), or hold the cash. Option C uses no capital. A use of capital is worth funding only if it earns more than the 6% hurdle. Which gets the next dollar? Show your work: use Exhibits 1 and 2 to work out what each option earns or must achieve, compare with the hurdle (and, if you wish, with the ROA the business earns today, computed from Exhibit 1 now), say whether C is worth doing, and say at what net margin Option A would stop clearing the hurdle. (10 points)",
+     "concepts": [
+      {
+       "label": "A: 400,000 x 2.4 x 3.0% = 28,800, ROA 7.2%, above the 6% hurdle",
+       "any": [
+        "28,800",
+        "7.2%",
+        "960,000",
+        "6%",
+        "hurdle"
+       ]
+      },
+      {
+       "label": "B: 25,600 less lost gross profit about 10,613 = about 14,987, ROA about 3.7%, below the hurdle",
+       "any": [
+        "25,600",
+        "10,613",
+        "14,987",
+        "3.7%",
+        "cannibal"
+       ]
+      },
+      {
+       "label": "C: break-even sales about 11,051,716 (+9.3%) or profit falls about 140,333 at +5%",
+       "any": [
+        "11,051",
+        "9.3%",
+        "407,287",
+        "140,333",
+        "break-even",
+        "breakeven"
+       ]
+      },
+      {
+       "label": "Decision compared with a stated hurdle; hold the cash if nothing clears",
+       "any": [
+        "6%",
+        "hurdle",
+        "hold",
+        "cash",
+        "8.0%"
+       ]
+      },
+      {
+       "label": "Sensitivity: A clears 6% while its margin is at least 2.5% (6% / 2.4); the margin is an estimate",
+       "any": [
+        "2.5%",
+        "estimate",
+        "assumption",
+        "sensitiv",
+        "threshold"
+       ]
+      }
+     ],
+     "model": "A gets the dollar. A: 400,000 x 2.4 = 960,000 of sales x 3.0% = 28,800, a 7.2% return: above the 6% hurdle, though below the 8.0% the business earns now. B: 400,000 x 3.2 x 2.0% = 25,600, less lost gross profit 0.3% x 10,107,787 x 35% = 10,613, leaves 14,987, 3.7%: below the hurdle. C: to keep operating income, sales must reach (2,988,929 + 547,620) / 0.32 = 11,051,716, up 9.3%; at +5% operating income falls 140,333. So C is not worth doing. Hold the cash if A's margin is below 2.5% (6% / 2.4). A's 3.0% is an estimate with half a point of cushion, so I would open a few stores first.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Option A calculated correctly (e.g. 28,800 net income; 7.2% return)"
+      },
+      {
+       "pts": 2,
+       "text": "Option B calculated correctly, including the gross profit lost on existing sales (e.g. about 10,613 lost; about 3.7% return). 25,600 or 6.4% without the loss earns 1"
+      },
+      {
+       "pts": 2,
+       "text": "Option C analysed with a number and a verdict on whether to do it (e.g. break-even sales about 11,051,716, +9.3%; or operating income at +5% falling about 140,333)"
+      },
+      {
+       "pts": 2,
+       "text": "Decision reached by comparing the options with each other and with the stated hurdle, and it agrees with the student's own numbers. Holding the cash is accepted if no option clears the hurdle; choosing an option that fails the student's own hurdle earns 0"
+      },
+      {
+       "pts": 2,
+       "text": "Judgement on how the decision could be wrong, with a number (e.g. the net margin at which A falls to 6%, 2.5%; B's dilution of the position; which margins are estimates)"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Treats the margins as estimates and shows where the decision flips (A's 2.5% break-even margin against the 6% hurdle), and gives a verdict on C rather than only a number."
+    },
+    {
+     "id": "C3q3",
+     "points": 11,
+     "area": "R",
+     "prompt": "Return on equity (ROE) is net income divided by equity, which equals ROA times the equity multiplier. Options 1 and 2 fund the use you chose in question 2; Option 3 invests nothing and buys back shares instead. Take the profit of your choice in question 2 (if you held the cash in question 2, use Option A's profit from Exhibit 2). Choose among financing Options 1, 2 and 3 in Exhibit 3. Recommend one: commit to it, answer the strongest objection to it, name the assumption it depends on and how you could test it, and say what evidence would change your mind. Show your work. (11 points)",
+     "concepts": [
+      {
+       "label": "Option 1: net income 371,412, equity 3,391,305, ROE about 10.95% (down from 11.45%)",
+       "any": [
+        "371,412",
+        "10.95",
+        "10.9%",
+        "11.0%",
+        "3,391,305"
+       ]
+      },
+      {
+       "label": "Option 2: net income 347,412 (28,800 less 24,000 interest), ROE about 11.6%",
+       "any": [
+        "347,412",
+        "11.6%",
+        "24,000",
+        "interest"
+       ]
+      },
+      {
+       "label": "Option 3: ROE about 12.3% while net income falls to 318,612",
+       "any": [
+        "318,612",
+        "12.3%",
+        "buy back",
+        "buyback",
+        "repurchase"
+       ]
+      },
+      {
+       "label": "Strongest objection answered with evidence: debt risk is small (multiplier 1.57 vs Kroger 5.9, cover about 23x), or a higher ROE is not more profit",
+       "any": [
+        "15.2%",
+        "kroger",
+        "leverage",
+        "multiplier",
+        "5.9",
+        "profit",
+        "1.57",
+        "23",
+        "cover",
+        "risk"
+       ]
+      },
+      {
+       "label": "Testable assumption and trigger: new-store margin 3.0%, debt break-even 2.5% (6% / 2.4)",
+       "any": [
+        "2.5%",
+        "3.0%",
+        "margin",
+        "pilot",
+        "first year",
+        "threshold",
+        "three stores"
+       ]
+      }
+     ],
+     "model": "Commit to Option 2: fund A with debt. A earns 28,800 on 400,000 (7.2%), above the 6% debt, so debt adds 4,800 of profit (347,412) and ROE rises to 11.6%. Equity (Option 1) cuts ROE to 10.95% because the new equity earns 7.2%, below today's 11.45%. Option 3 lifts ROE to 12.3% while profit falls 24,000. Objection: debt adds risk. Answer: the equity multiplier goes from 1.43 to 1.57, far from Kroger's 5.9, and operating income covers the new interest about 23 times. Assumption: new stores earn at least 2.5% net margin (6% / 2.4); test on the first three stores. Change my mind: if those stores earn below 2.5% in their first year, stop the build before drawing the rest of the debt.",
+     "rubric": [
+      {
+       "pts": 1,
+       "text": "Commits to one financing option; the reason is marked in the other lines"
+      },
+      {
+       "pts": 2,
+       "text": "Correct net income or ROE arithmetic for at least two options on the student's chosen use (e.g. Option 1 371,412 / 3,391,305 = 10.95%; Option 3 318,612 / 2,591,305 = 12.3%)"
+      },
+      {
+       "pts": 3,
+       "text": "Answers the strongest objection to the chosen option with evidence, not only names it (e.g. for debt: multiplier 1.57 vs Kroger 5.9, interest cover about 23x; for equity: Option 2's gain is only 4,800 and turns negative below 2.5% margin; for Option 3: higher ROE is not more profit)"
+      },
+      {
+       "pts": 2,
+       "text": "Names one testable assumption with a number and a way to test it (e.g. new-store margin of 3.0%, tested on the first stores; debt breaks even at 2.5%)"
+      },
+      {
+       "pts": 2,
+       "text": "Names observable evidence that would change the recommendation, with a threshold and a timing (e.g. first-year margin above 3.0% or below 2.5% across three stores)"
+      },
+      {
+       "pts": 1,
+       "text": "The recommendation, its numbers and its triggers agree with each other, and each trigger can be observed before the money it governs is committed"
+      }
+     ],
+     "fullMark": "Partial credit: half a line when the act is done without case evidence; items after 'e.g.' are examples. Separates return on equity from the profit a firm adds, uses the 2.5% break-even margin, and names a threshold that reverses the recommendation and can be seen before the debt is drawn."
+    }
+   ]
+  },
+  {
+   "id": "D1",
+   "title": "Chester's Cake: price cut, revision or move to Size?",
+   "kind": "capsim",
+   "text": "Chester is one of seven identical sensor companies created when a monopoly was split. The Round 0 Courier, which reports 2026, has arrived. The board meets on 4 January 2027 to enter the decisions for 2027, and they lock at that meeting. This case is about Cake, Chester's Traditional product. Every rival has a Cake equivalent with the same specifications. Chester's Low End product, Cedar, and its Size product, Cure, are also in Exhibit 2.\n\nBuyers score a product on Age, Price, Positioning and MTBF, weighted as in Exhibit 1. A product's share of a segment is approximately its survey score divided by the sum of all the scores in that segment; the Courier's reported shares follow this rule only roughly. Within a segment's price range a lower price raises the price score. A product's Age rises by one year each year. Assume the segments' ideal spots do not move in 2027. When R&D repositions a product, its Age is cut in half on the revision date, however short the move, and the product sells at its old specifications until that date. A six-month project costs $500,000 and a one-year project $1,000,000. Accessibility is built by sales budgets and belongs to the segment, so a product that leaves a segment leaves it behind. Contribution per unit in this case is price minus material cost and labour cost; ignore other costs. Assume material and labour costs stay at Exhibit 2 levels after any repositioning.\n\nIn December 2026 Cake scored 18 and sold 961 thousand units in Traditional, 11.2% of the segment. It did not stock out, and its plant ran at 67%. It was last revised on 25 November 2023. The seven Low End products, priced at $21, also sell 270 thousand units each into Traditional. If nothing changes, the analytics group expects Cake's score to fall during 2027 (Exhibit 3, Option A).\n\nThree views are before the board. The VP Sales says Low End's $21 price is eating Cake's buyers and wants Cake cut from $28 to $24. The R&D lead proposes a small revision to the segment's ideal spot (5.0 / 15.0): a six-month project finishing on 1 July 2027 for $500,000. The CFO notes that Size grows 18.3% a year against 9.2% for Traditional and proposes moving Cake there, a 24-month project costing $2.0 million and finishing about 4 January 2029. The options are mutually exclusive, and the board does not know what the six rival Cakes will do. The analytics group's estimates in Exhibit 3 are invented for this exam; the Courier does not contain them.\n\nPrepare advice for the board. Cite the exhibits.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Segment analysis, Round 0 Courier (demand in thousands of units)",
+     "columns": [
+      "Segment",
+      "Demand 2026",
+      "Growth 2027",
+      "Price range",
+      "Criteria and weights",
+      "Ideal position (Perf / Size)",
+      "Ideal age",
+      "MTBF range"
+     ],
+     "rows": [
+      [
+       "Traditional",
+       "8,618",
+       "9.2%",
+       "$20-$30",
+       "Age 47%, Price 23%, Positioning 21%, MTBF 9%",
+       "5.0 / 15.0",
+       "2.0",
+       "14,000-19,000"
+      ],
+      [
+       "Low End",
+       "10,454",
+       "11.7%",
+       "$15-$25",
+       "Price 53%, Age 24%, Positioning 16%, MTBF 7%",
+       "1.7 / 18.3",
+       "7.0",
+       "12,000-17,000"
+      ],
+      [
+       "Size",
+       "2,314",
+       "18.3%",
+       "$25-$35",
+       "Positioning 43%, Age 29%, MTBF 19%, Price 9%",
+       "4.0 / 10.6",
+       "1.5",
+       "16,000-21,000"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Chester's Traditional, Low End and Size products, Round 0 Courier (units in thousands, in own segment)",
+     "columns": [
+      "Product (segment)",
+      "Price",
+      "Material cost",
+      "Labour cost",
+      "Age",
+      "MTBF",
+      "Position (Perf / Size)",
+      "Last revised",
+      "Sales budget 2026 ($000)",
+      "Accessibility",
+      "Survey score",
+      "Units sold"
+     ],
+     "rows": [
+      [
+       "Cake (Traditional)",
+       "$28.00",
+       "$11.59",
+       "$7.49",
+       "3.1",
+       "17,500",
+       "5.5 / 14.5",
+       "25 Nov 2023",
+       "1,000",
+       "54%",
+       "18",
+       "961"
+      ],
+      [
+       "Cedar (Low End)",
+       "$21.00",
+       "$7.81",
+       "$7.12",
+       "4.6",
+       "14,000",
+       "3.0 / 17.0",
+       "26 May 2022",
+       "900",
+       "40%",
+       "12",
+       "1,493"
+      ],
+      [
+       "Cure (Size)",
+       "$33.00",
+       "$13.62",
+       "$8.57",
+       "2.6",
+       "19,000",
+       "4.0 / 11.0",
+       "26 May 2024",
+       "700",
+       "42%",
+       "27",
+       "307"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 3: Options for Cake (analytics group estimates, INVENTED FOR THIS EXAM; rivals held at Round 0, so their scores do not change and they do not age). Units = demand x score / (score + sum of the other products' scores). Traditional 2027 demand is 9,411 and the other scores sum to 143, backed out from Cake's reported 2026 share (18 / 161 = 11.2%). Size 2029 demand is 3,831 (2,314 x 1.183 cubed) and the other scores, excluding Cure, sum to 176, backed out from Cure's reported share (27 / 203 = 13.3%).",
+     "columns": [
+      "Option",
+      "Price",
+      "One-off cost ($000)",
+      "Est. average survey score",
+      "Est. units (thousand)"
+     ],
+     "rows": [
+      [
+       "A: Hold, no change",
+       "$28",
+       "0",
+       "14",
+       "839"
+      ],
+      [
+       "B: Cut price (VP Sales)",
+       "$24",
+       "0",
+       "16",
+       "947"
+      ],
+      [
+       "C: Revise to 5.0 / 15.0, done 1 July (R&D lead); about six months at old specifications, six at new",
+       "$28",
+       "500",
+       "17",
+       "1,000"
+      ],
+      [
+       "D: Move to Size, 24 months (CFO); in 2027 Cake stays in Traditional",
+       "$28",
+       "2,000",
+       "14",
+       "839"
+      ],
+      [
+       "D in 2029, the first year in Size (illustrative; Cake's score estimated at 25)",
+       "$28",
+       "-",
+       "25",
+       "420 (of which about 56 taken from Cure)"
+      ]
+     ]
+    }
+   ],
+   "source": "Capsim Round 0 Courier.pdf p.4 (product table: Cake, Cedar, Cure prices and costs), p.5 (Traditional segment criteria and top products), p.6 (Low End), p.9 (Size); Capstone_User_Guide_v4.pdf p.8-9 (project length, cost, age halving on repositioning), p.10-11 (accessibility belongs to the segment), p.22 (price range and price scoring), p.23 (MTBF; share = score / sum of scores), p.25 (growth forecasting). Exhibit 3 and the three proposals are invented for this exam; the share rule is an approximation calibrated to the reported 2026 shares.",
+   "inferred": true,
+   "questions": [
+    {
+     "id": "D1q1",
+     "points": 11,
+     "area": "F",
+     "prompt": "Frame the decision Chester's board faces: what must be decided, by whom and by when? Then separate the underlying cause of the decline the analytics group forecasts for Cake from the signs of it, and test the VP Sales's explanation with a calculation from Exhibits 1 to 3. Show your work. (11 points)",
+     "concepts": [
+      {
+       "label": "Decision: choose among hold, price cut, revision, move to Size; the board, 4 January",
+       "any": [
+        "board",
+        "4 january",
+        "price cut",
+        "revision",
+        "revise",
+        "size",
+        "hold",
+        "lock"
+       ]
+      },
+      {
+       "label": "Signs: score falling toward 14, share 11.2% to about 8.9%, or plant at 67% with no stockout",
+       "any": [
+        "14",
+        "8.9%",
+        "11.2%",
+        "share",
+        "sign",
+        "symptom",
+        "score",
+        "67%",
+        "stock"
+       ]
+      },
+      {
+       "label": "Cause: age 3.1 vs ideal 2, weight 47%, not revised since Nov 2023",
+       "any": [
+        "age",
+        "47%",
+        "3.1",
+        "2023",
+        "not revised"
+       ]
+      },
+      {
+       "label": "Price is not the cause: $28 inside $20-30, price weight 23%",
+       "any": [
+        "$28",
+        "inside",
+        "range",
+        "23%",
+        "low end"
+       ]
+      },
+      {
+       "label": "Calculation: $8.92 to $4.92 a unit, needs about 1.8x volume (about 1,521) vs 947 estimated; $4,659k vs $7,484k",
+       "any": [
+        "8.92",
+        "4.92",
+        "1.8",
+        "1,521",
+        "947",
+        "break",
+        "contribution",
+        "4,659",
+        "7,484"
+       ]
+      }
+     ],
+     "model": "The board must decide on 4 January which option to enter for Cake in 2027: hold, cut price to $24 (VP Sales), revise (R&D) or move to Size (CFO). Decisions lock then. Signs: if nothing changes, score 18 falls to about 14 and share from 11.2% to 8.9%; the plant at 67% with no stockout says demand, not supply, limits Cake. Cause: age, 3.1 against an ideal 2 on the heaviest criterion (47%), no revision since November 2023, and a year older every year. Test of the VP's claim: in Option A price and rivals are held, yet Cake's score still falls from 18 to 14, so price is not what drives the slide; age is. A $4 cut buys only 2 points (14 to 16) against 3 for a revision (17), and lowers unit contribution from $8.92 to $4.92: matching holding ($7,484k) needs 1,521k units, against 947k estimated ($4,659k). Price is a lever with a cost, not the cause.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Frames the decision as a choice among Cake's options, with who decides and the deadline that binds, e.g. the board at the 4 January meeting, when decisions lock"
+      },
+      {
+       "pts": 2,
+       "text": "Names at least two signs from the exhibits and keeps them apart from the cause, e.g. score 18 falling to about 14, or the plant at 67% with no stockout"
+      },
+      {
+       "pts": 3,
+       "text": "Names an underlying cause the exhibits support and argues it with evidence; the expected cause is age, e.g. 3.1 against an ideal 2 at a 47% weight, no revision since 2023; price alone is not accepted unless the student shows it with numbers. Also accepted: the student shows Cake is at par in 2026 and the trouble is the forecast age gap, if age is then named as what drives the forecast"
+      },
+      {
+       "pts": 4,
+       "text": "One calculation tests the VP's claim and concludes whether price is the cause, with correct arithmetic. Accepted tests: Option A (price and rivals held, score still falls 18 to 14, so the slide is not price); Cake's 2026 share relative to its six twins (7 x 961 + 1,890 = 8,617); the score a cut buys against a revision (14 to 16 vs 17); or the cost of the cut ($4,659k vs $7,484k, or 1,521k units to break even). A test of the cut's cost alone shows the remedy does not pay, not what the cause is: 3 pts unless it is joined to a reason price is not the cause. Correct test without a conclusion: 2 pts"
+      }
+     ],
+     "fullMark": "A full-mark answer shows by arithmetic that price is not what drives Cake's slide (the score falls with price held, or Cake keeps its share relative to its twins) and that the cut buys less score than a revision while destroying contribution; it names age as a cause that grows each year. A good answer names age but does not test the price claim with numbers."
+    },
+    {
+     "id": "D1q2",
+     "points": 12,
+     "area": "P",
+     "prompt": "Which of the three segments in Exhibit 1 is Cake best placed to be in, and how does Cake stand against what its own segment wants? Choose the lens that fits each part of the question, justify the choice, and show your calculations. (12 points)",
+     "concepts": [
+      {
+       "label": "Lens for the segment choice justified (what Cake itself earns, distance from the ideal spot, or size and growth)",
+       "any": [
+        "lens",
+        "earn",
+        "contribution",
+        "distance",
+        "ideal",
+        "pool",
+        "demand",
+        "growth"
+       ]
+      },
+      {
+       "label": "Traditional: 0.7 from ideal, $8.92 a unit on 9,411",
+       "any": [
+        "0.7",
+        "8.92",
+        "9,411",
+        "83.9",
+        "traditional"
+       ]
+      },
+      {
+       "label": "Low End: 5.4 away, $3 above the range; $1.92 at $21",
+       "any": [
+        "5.4",
+        "1.92",
+        "19.08",
+        "$21",
+        "53%",
+        "low end",
+        "price-led"
+       ]
+      },
+      {
+       "label": "Size: 4.2 away, 24-month move, Cure cannibalised",
+       "any": [
+        "4.2",
+        "size",
+        "18.3%",
+        "24",
+        "cure",
+        "cannibal",
+        "2,737"
+       ]
+      },
+      {
+       "label": "Age is the biggest weighted gap: 3.1 vs 2, weight 47%; price second at 23%",
+       "any": [
+        "age",
+        "47%",
+        "3.1",
+        "1.1",
+        "biggest",
+        "23%",
+        "weight"
+       ]
+      }
+     ],
+     "model": "Traditional. Lens for the segment: what Cake itself earns and how far it sits from each ideal spot, because a segment is worth only what Cake can win there. Traditional: 0.7 from the ideal, $8.92 a unit at $28 on 9,411k of demand (ceiling $83.9M). Low End: 5.4 away and $3 above the $25 ceiling; at the rivals' $21 Cake earns 21 - 19.08 = $1.92 (ceiling $22.4M), and price carries 53%. Size: 4.2 away, a 24-month move, $8.92 on 2,737k (ceiling $24.4M), and sales taken from Cure; faster growth does not offset this. Lens for fit: each gap read against its weight, because buyers score Cake on these four criteria. The gaps are in different units, so they are ranked, not multiplied. Age: 3.1 against 2.0 at 47%, the largest, and a revision resets it. Price: $28 is high in $20-30 at 23%, second, but closing it costs margin. Positioning: 0.7 away at 21%, small. MTBF: 17,500 is inside the range at 9%, least.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Picks a segment that agrees with the student's own figures and justifies the lens from the case (fit to the ideal spot, or what Cake earns there; size and growth alone is accepted only if the student shows why it does not pick Low End), not just a framework name"
+      },
+      {
+       "pts": 5,
+       "text": "Applies that lens to all three segments with Cake's own figures, e.g. distance from each ideal spot, or Cake's unit contribution at a price allowed in each segment; method shown, rounding allowed"
+      },
+      {
+       "pts": 2,
+       "text": "Gives a case reason why each rejected segment is worse for Cake, or a case-supported reason for choosing it, e.g. Low End's $1.92 margin at $21, or Size's cannibalisation of Cure. '$28 is outside the range' alone earns 1; the second point needs a reason that survives repricing, e.g. $1.92 margin at $21 or a 5.4 distance"
+      },
+      {
+       "pts": 3,
+       "text": "Ranks all four criteria in the chosen segment by how much each gap costs Cake, reading each gap against its weight (no arithmetic across different units is needed), and says which gap a lever can close. Expected: age first (3.1 vs 2.0 at 47%, closed by a revision), then price (top of $20-30 at 23%, closed only by giving up margin), positioning (0.7 off at 21%), MTBF last (inside the range at 9%). 1 pt for the ranking with each gap and weight stated, 1 pt for age first with the reason, 1 pt for the lever"
+      }
+     ],
+     "fullMark": "A full-mark answer compares the segments by what Cake can earn there (cost against price, distance from the ideal, cannibalisation), not by growth alone, and ranks Cake's gaps by weight so that age, not price or MTBF, stands out; a good answer lists the criteria without weighting them. A pure size-and-growth lens would favour Low End, so the fit part is what decides the answer."
+    },
+    {
+     "id": "D1q3",
+     "points": 11,
+     "area": "R",
+     "prompt": "Recommend one option in Exhibit 3 for Cake and commit to it. Then give: (1) the strongest objection to your choice and your answer to it, (2) the assumption your choice depends on and how it could be tested, and (3) the evidence that would change your mind. (11 points)",
+     "concepts": [
+      {
+       "label": "Commits with numbers: C $8,420k vs A $7,484k, B $4,659k, D $5,484k in 2027",
+       "any": [
+        "8,420",
+        "7,484",
+        "4,659",
+        "5,484",
+        "revise",
+        "revision",
+        "option c",
+        "commit"
+       ]
+      },
+      {
+       "label": "Objection answered: estimate may be too high, half year on old specs; break-even score about 15 (about 895k units)",
+       "any": [
+        "break-even",
+        "break even",
+        "15",
+        "895",
+        "objection",
+        "estimate",
+        "1 july",
+        "half"
+       ]
+      },
+      {
+       "label": "Assumption: age drives the score and the project ends by 1 July; rivals do not move",
+       "any": [
+        "assumption",
+        "age",
+        "1 july",
+        "rivals",
+        "hold",
+        "depends"
+       ]
+      },
+      {
+       "label": "Test: revision date on the R&D screen before locking; next Courier units",
+       "any": [
+        "test",
+        "r&d",
+        "courier",
+        "revision date",
+        "check",
+        "verify",
+        "units"
+       ]
+      },
+      {
+       "label": "Would change my mind: completion after October, 2027 units below about 895k; D's 2029 payoff of about $3.1M",
+       "any": [
+        "change my mind",
+        "would change",
+        "october",
+        "895",
+        "slip",
+        "delay",
+        "size",
+        "3,141",
+        "2029"
+       ]
+      }
+     ],
+     "model": "Commit to C: revise Cake to 5.0/15.0 for $500k. Net 2027 contribution is 1,000 x $8.92 - 500 = $8,420k, against $7,484k holding, $4,659k cutting price and $5,484k for D. D also arrives only in January 2029 and then nets about $3.1M (420k x $8.92 less 56k lost Cure sales x $10.81). Strongest objection: the score of 17 is an estimate, and half the year runs on old specifications. Answer: C beats holding once units reach 895k, 56k above A's 839k; that is an average score of about 15, against 17 estimated. Assumption: age drives Cake's score (47%) and the project ends 1 July. Test: read the revision date in R&D before the decision locks, then Cake's 2027 units in the Round 1 Courier. I would change my mind if completion slips past October or units fall below 895k: age is not the driver, so reopen Size for 2028.",
+     "rubric": [
+      {
+       "pts": 3,
+       "text": "Commits to one option that is best by the student's own figures (or says which figure it overrides and why) and compares it by number with at least two others, e.g. C $8,420k vs A $7,484k"
+      },
+      {
+       "pts": 2,
+       "text": "Objection is a serious one (estimate too high, half-year on old specs, or rivals also revising) and is answered with evidence, e.g. the break-even score or units at which the choice stops paying"
+      },
+      {
+       "pts": 3,
+       "text": "Assumption is specific and load-bearing, not a general 'the market stays stable' (2), and is testable with a named source and timing (1), e.g. the revision date on the R&D screen before locking"
+      },
+      {
+       "pts": 2,
+       "text": "Evidence that would change the view is observable and has a threshold, e.g. completion after about October, or 2027 units below the student's break-even"
+      },
+      {
+       "pts": 1,
+       "text": "Gives a reason the strongest alternative loses that goes beyond its 2027 figure, e.g. D's later payoff or A's no-risk hold"
+      }
+     ],
+     "fullMark": "A full-mark answer states the break-even (about 895k units, a score of about 15 against 17 estimated) so the objection is answered with arithmetic, and sets a measurable trigger that would reopen the move to Size; a good answer commits to the revision but answers the objection in words only."
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "title": "Prairie Retread Ltd.",
+   "kind": "fictional",
+   "text": "Prairie Retread Ltd. retreads worn truck tires for trucking fleets in Saskatchewan, Manitoba and eastern Alberta. Founded in 1998 in Saskatoon, it retreaded 414,000 tires in 2026 at an average price of $175 and employs 310 people. A fleet sends worn casings (the tire body) to Prairie, which inspects them, rejects the weak ones, bonds new tread onto the rest and returns them. Prairie's 18 pickup trucks run fixed weekly routes within 300 km of Saskatoon, so a fleet gets its tires back in one day. Fleets also log every casing in Prairie's online portal, which holds each tire's scores and history.\n\nPrairie scans each casing with its own scoring method, built on 15 years and 6 million casings of results, and accepts only casings scoring 70 or higher. It rejects 22% of what fleets send. Its roadside failure rate is 0.8%. Prairie buys tread rubber from two suppliers; Tredwell and Goodline buy from the same two. Prairie holds the provincial and federal retread certifications required to sell to fleets. Both rubber suppliers have announced a 6% price rise for 2027.\n\nTwo rivals matter (Exhibit 1). Tredwell Retread, owned since 2024 by a private-equity firm that wants to lift margins, runs 64 plants in North America and opened a Regina plant in 2025. It sells at $140 with a seven-day turnaround, and closed nine weak plants last year. Goodline Tire, a tire maker, offers retreads through 140 dealer plants, mainly to fleets that also buy its new tires, and ties its warranty to that purchase. Goodline has no plant in Saskatchewan but serves eleven dealers in the region.\n\nIn 2026 Prairie lost nine fleets, eight of them in their first two years with Prairie, and all to Tredwell. The plant's single autoclave line (the oven that bonds the tread) ran at 92% of its 450,000-tire capacity. Prairie has 11 certified casing inspectors, each of whom scans about 54,000 casings a year; a new inspector needs 18 months to certify.\n\nThe board meets on 27 January 2027 and must pick one course; Options A and B are judged over the next three years, and Option C commits Prairie for five (Exhibit 3):\n\nOption A, backed by CEO Mara Yeung: add a second line at the Saskatoon plant for $9 million.\n\nOption B, backed by sales head Jon Pak: cut the price 8%, to $161, to stop losses to Tredwell and to fill spare capacity.\n\nOption C, favoured by chair Elise Torrance: become Goodline's authorized retreader in the region. Goodline would send Prairie 150,000 casings a year for five years, in return for Prairie adopting Goodline's casing standard and warranty terms for those casings and sharing casing data with Goodline. Prairie's own fleets' casings would still be scored at 70.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Prairie and its two main rivals, 2026",
+     "columns": [
+      "",
+      "Prairie",
+      "Tredwell",
+      "Goodline"
+     ],
+     "rows": [
+      [
+       "Average price per retread",
+       "$175",
+       "$140",
+       "$170"
+      ],
+      [
+       "Plants / reach",
+       "1 plant, 300 km radius",
+       "64 plants; 2 in Prairie's region (Regina, Winnipeg)",
+       "140 dealer plants; 11 dealers in the region"
+      ],
+      [
+       "Turnaround",
+       "1 day",
+       "7 days",
+       "5 days"
+      ],
+      [
+       "Roadside failure rate",
+       "0.8%",
+       "3.0%",
+       "1.0%"
+      ],
+      [
+       "Casings rejected",
+       "22%",
+       "6%",
+       "12%"
+      ],
+      [
+       "Operating margin",
+       "33%",
+       "4% (est.)",
+       "14% (est.)"
+      ],
+      [
+       "Owner's stated aim",
+       "Grow profitably",
+       "Raise margin to 8% by 2029",
+       "Sell new tires; retread keeps fleets loyal"
+      ],
+      [
+       "Retreads per year (region)",
+       "414,000",
+       "380,000",
+       "220,000"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Value of one retread to an average fleet, 2026 (per retread)",
+     "columns": [
+      "",
+      "Prairie",
+      "Tredwell",
+      "Goodline"
+     ],
+     "rows": [
+      [
+       "Value of the miles the retread delivers",
+       "$210.00",
+       "$210.00",
+       "$210.00"
+      ],
+      [
+       "Cost of one roadside failure (tow, downtime)",
+       "$1,400",
+       "$1,400",
+       "$1,400"
+      ],
+      [
+       "Carrying cost of spare casings, per day of turnaround",
+       "$2.50",
+       "$2.50",
+       "$2.50"
+      ],
+      [
+       "Price",
+       "$175",
+       "$140",
+       "$170"
+      ],
+      [
+       "Cost to serve",
+       "$118 (rubber $40, labour $38, pickup $18, other $22)",
+       "$134.40 (est.)",
+       "$146.20 (est.)"
+      ],
+      [
+       "Cost to a fleet of leaving Prairie (re-tagging casings, losing score history), per retread, on every retread it buys in the comparison",
+       "$9",
+       "n/a",
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 3: Prairie's capacity and the three options",
+     "columns": [
+      "Item",
+      "Detail"
+     ],
+     "rows": [
+      [
+       "Capacity / 2026 volume",
+       "450,000 / 414,000 retreads"
+      ],
+      [
+       "Casing inspectors",
+       "11 certified, about 54,000 casings each a year; 18 months to certify a new one"
+      ],
+      [
+       "Pickup beyond 300 km",
+       "Adds $11 per retread to cost"
+      ],
+      [
+       "Option A",
+       "Second line, Saskatoon plant: $9M, 14 months to build, adds 200,000 retreads of capacity (to 650,000)"
+      ],
+      [
+       "Option B",
+       "Price $161 (8% cut); assumes at most the 36,000 spare tires fill"
+      ],
+      [
+       "Option C",
+       "150,000 Goodline casings a year for 5 years (casings sent, not retreads); on those casings the standard moves from score 70 to 55 (rejects about 12%); Goodline gets Prairie's casing data"
+      ]
+     ]
+    }
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.5-9, 12-13, 16 (VRIO, activity maps, Southwest fast-turn calculation); Class 3 What is Strategy.pdf p.16-22 (optimization, trade-offs); Class 10 You can't be good at everything.pdf p.3-6 (trade-offs); Class 11 Blue Ocean Strategy Trader Joe's.pdf p.27 (value stick); Class 2 External Analysis.pdf p.15-19 (competitor analysis); Class 10 Pre-Class slides.pdf p.11. All company figures invented. Inspector throughput and Exhibit 3 figures are invented.",
+   "inferred": true,
+   "questions": [
+    {
+     "id": "D2q1",
+     "points": 11,
+     "area": "E",
+     "prompt": "Competitor analysis looks at a rival's current strategy, its resources and capabilities, its objectives and its assumptions, to predict its moves. Use it to predict how Tredwell and Goodline would each respond if Prairie adopts Option B (price cut to $161). What does that tell the board about Option B? (11 points)",
+     "concepts": [
+      {
+       "label": "Tredwell predicted from its own facts: cost about $134.40, 4% margin, owner's 8% aim; $21 gap remains",
+       "any": [
+        "134",
+        "4%",
+        "$21",
+        "21 below",
+        "floor",
+        "cost",
+        "8%",
+        "owner",
+        "private"
+       ]
+      },
+      {
+       "label": "Goodline predicted from its own objective: warranty-tied fleets, 14% margin, new-tire goal; ignores or bundles",
+       "any": [
+        "bundle",
+        "new tire",
+        "new-tire",
+        "14%",
+        "goodline",
+        "warranty",
+        "ignore",
+        "13.5"
+       ]
+      },
+      {
+       "label": "Verdict on B tied to the reactions",
+       "any": [
+        "verdict",
+        "weak",
+        "poor",
+        "b ",
+        "option b",
+        "need not",
+        "does not need"
+       ]
+      },
+      {
+       "label": "Option B gives up $14 x 414,000 = about $5.8M a year",
+       "any": [
+        "5.8",
+        "5,796",
+        "14 x",
+        "$14"
+       ]
+      }
+     ],
+     "model": "Option B is weak: Tredwell has no need to respond, and Goodline can ignore it or answer cheaply. Tredwell prices at $140 with est. cost $134.40 (4% margin), and its owner wants 8% by 2029. It will not start a price war, and at $161 Prairie is still $21 above it, so Tredwell keeps taking young fleets. Goodline sells retreads to keep fleets buying new tires; its fleets are tied by warranty and already get less surplus from Goodline ($13.50) than from Prairie ($21.30). It can ignore the cut, or bundle a discount it can afford at 14%. B gives up $14 x 414,000 = $5.8M a year on existing volume. It buys at most the 36,000 spare tires at $161 - $118 = $43, so $1.55M, a net loss of $4.25M a year. It narrows the price gap to Tredwell from $35 to $21 but does not close it, so Tredwell keeps taking price-led fleets. B buys little.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "States a verdict on B and ties it to the predicted reactions, e.g. Tredwell need not respond and a $21 gap remains"
+      },
+      {
+       "pts": 3,
+       "text": "Predicts Tredwell's response from its own facts, in either direction, with the evidence, e.g. est. cost $134.40 and its 8% margin aim"
+      },
+      {
+       "pts": 3,
+       "text": "Predicts Goodline's response from its own objective and at least one resource or cost figure (e.g. 14% margin or no Saskatchewan plant), in either direction, e.g. ignores the cut because its fleets buy on warranty, or answers with a bundled new-tire discount it can afford at a 14% margin"
+      },
+      {
+       "pts": 3,
+       "text": "Quantifies what B gives up and what it buys, with correct arithmetic: the give-up, e.g. $14 x 414,000 = about $5.8M a year (1); the most B can win back, e.g. 36,000 x $43 = about $1.55M (1); and the net or the gap that remains, e.g. a $4.25M net loss, or a $21 price gap to Tredwell still open (1)"
+      }
+     ],
+     "fullMark": "A full-mark answer gives each rival a different, evidence-based response (including the cost floor and the owner's objective), not a generic 'rivals will match', and turns it into the $5.8M cost of B."
+    },
+    {
+     "id": "D2q2",
+     "points": 11,
+     "area": "I",
+     "prompt": "Choose the lens that fits this question and justify the choice. With it, separate what is a genuine source of competitive advantage at Prairie from what Prairie must have just to compete. Then identify which internal limit binds each option, using the numbers in the case, and say whether it rules the option out, delays it or only caps it. Show the numbers. (11 points)",
+     "concepts": [
+      {
+       "label": "Lens chosen and justified from the case",
+       "any": [
+        "vrio",
+        "activity",
+        "trade-off",
+        "tradeoff",
+        "fit",
+        "lens",
+        "copy",
+        "imitate"
+       ]
+      },
+      {
+       "label": "Must-haves: certifications, same rubber suppliers, plant and trucks",
+       "any": [
+        "certification",
+        "same suppliers",
+        "same two suppliers",
+        "rubber",
+        "table stakes",
+        "must have",
+        "parity"
+       ]
+      },
+      {
+       "label": "Genuine advantage: scoring method + data + rejection discipline + 1-day routes; 0.8% vs 3.0%",
+       "any": [
+        "scoring",
+        "6 million",
+        "15 years",
+        "reject",
+        "22%",
+        "0.8%",
+        "trade",
+        "data"
+       ]
+      },
+      {
+       "label": "Constraint: line 450,000 (36,000 spare) binds first; inspectors 594,000 casings (about 463,000 retreads), 18 months",
+       "any": [
+        "36,000",
+        "450,000",
+        "inspector",
+        "18 months",
+        "54,000",
+        "463",
+        "594",
+        "autoclave",
+        "line"
+       ]
+      },
+      {
+       "label": "B fits but is capped ($1.55M vs $5.8M); C 546,000 > 450,000 cannot stand alone; A delayed by inspectors",
+       "any": [
+        "1.5",
+        "1,548",
+        "546",
+        "150,000",
+        "5.8",
+        "rules out",
+        "delay",
+        "cap",
+        "13 inspectors",
+        "16"
+       ]
+      }
+     ],
+     "model": "Lens: VRIO, because the question is which resources rivals cannot copy. Must-haves, which rivals also hold: certifications, the same two rubber suppliers, a plant and trucks. Genuine advantage: the scoring method on 6 million casings, 22% rejects (Tredwell 6%) and 1-day routes give 0.8% failure against 3.0%; copying it costs Tredwell volume. Binding constraint: the line, at 450,000 against 414,000, so 36,000 spare. Inspectors are the next wall: 11 x 54,000 = 594,000 casings, about 463,000 retreads at 78% accepted, and 18 months to add one. B fits the spare, so it is capped, not ruled out: 36,000 x $43 = $1.55M against $5.8M given up. C adds 150,000 x 88% = 132,000 retreads, so 546,000 against 450,000, and 13 inspectors: it cannot stand alone. A adds 200,000 but needs 650,000 / 0.78 / 54,000 = 16 inspectors, 5 more, ready after 18 months against a 14-month build: delayed.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Chooses a lens and justifies it from the case; any lens that separates what rivals can copy from what they cannot is accepted, e.g. VRIO or an activity map"
+      },
+      {
+       "pts": 2,
+       "text": "Sorts the must-haves with a reason, from what every rival also has, e.g. certifications, rubber suppliers"
+      },
+      {
+       "pts": 3,
+       "text": "Argues the genuine advantage with case evidence and why rivals cannot easily copy it, e.g. 0.8% vs 3.0% failure and the reject-rate trade-off; any case-supported advantage is accepted"
+      },
+      {
+       "pts": 2,
+       "text": "States which limit binds first, today and under Option A, with numbers (e.g. the line at 450,000 against 414,000, so 36,000 spare; inspectors at 594,000 casings and 18 months to certify against A's 14-month build)"
+      },
+      {
+       "pts": 2,
+       "text": "Applies the student's own constraint to the options with correct arithmetic, saying whether each is ruled out, delayed or only capped, e.g. C's 546,000 against 450,000, or B's gain capped near $1.55M"
+      }
+     ],
+     "fullMark": "Treats the casing-rejection trade-off as the reason the advantage is hard to copy, not just a feature, states which constraint binds first (the line, then inspectors), and uses the numbers to cap B, delay A and show that C cannot stand alone."
+    },
+    {
+     "id": "D2q3",
+     "points": 12,
+     "area": "V",
+     "prompt": "The value stick: willingness to pay (WTP) is the most a buyer would pay; willingness to sell is the least a supplier would accept; the gap between WTP and price is customer surplus, and the gap between price and cost is the firm's margin. For a fleet, WTP is the value of the miles less the expected cost of roadside failures (failure rate from Exhibit 1) and the carrying cost of spare casings. Use Exhibits 1 and 2. (a) For an average fleet, find WTP, customer surplus and Prairie's margin per retread, and the same for Tredwell. Who ends up with the value Prairie creates? (b) The rubber suppliers raise prices 6%: what happens to Prairie's margin, and who gains? (c) Tredwell cuts its price to $134, about its cost. Does an existing fleet switch? How high could Prairie price and still keep an existing fleet, and a new one? What keeps customers at Prairie, and why might it still lose some? (12 points)",
+     "concepts": [
+      {
+       "label": "Prairie WTP = 210 - 11.20 - 2.50 = $196.30; surplus $21.30; margin $57",
+       "any": [
+        "196.3",
+        "21.3",
+        "$57",
+        "57"
+       ]
+      },
+      {
+       "label": "Tredwell WTP $150.50; surplus $10.50; margin $5.60; Prairie creates $78.30 over cost vs $16.10",
+       "any": [
+        "150.5",
+        "10.5",
+        "5.6",
+        "78.3",
+        "16.1"
+       ]
+      },
+      {
+       "label": "Split of value: Prairie keeps about 73%, fleets about 27%",
+       "any": [
+        "73%",
+        "27%",
+        "keeps most",
+        "firm captures"
+       ]
+      },
+      {
+       "label": "Rubber +6% on $40 = $2.40 moves from Prairie to suppliers; margin $54.60",
+       "any": [
+        "2.40",
+        "2.4",
+        "54.6",
+        "supplier"
+       ]
+      },
+      {
+       "label": "Switching: $16.50 - $9 = $7.50 < $21.30; existing fleet stays; max price $188.80 (existing), $179.80 (new)",
+       "any": [
+        "7.5",
+        "188.8",
+        "179.8",
+        "switching cost",
+        "$9"
+       ]
+      },
+      {
+       "label": "What keeps customers: $9 switching cost and failure-cost gap; new fleets have no history, ceiling only $4.80 above $175, as with the first-two-years losses",
+       "any": [
+        "switching",
+        "portal",
+        "history",
+        "failure",
+        "turnaround",
+        "new fleet",
+        "4.80",
+        "first two years"
+       ]
+      }
+     ],
+     "model": "(a) Prairie: WTP = 210 - 0.008 x 1,400 (11.20) - 2.50 = $196.30; surplus 196.30 - 175 = $21.30; margin 175 - 118 = $57. Tredwell: WTP 210 - 42 - 17.50 = $150.50; surplus $10.50; margin $5.60. Value over cost: Prairie $78.30, Tredwell $16.10. Prairie keeps $57 (73%), fleets $21.30 (27%). (b) Rubber is $40; 6% = $2.40, so margin falls to $54.60 unless Prairie passes it on; suppliers gain $2.40. (c) At $134 Tredwell offers a fleet 150.50 - 134 = $16.50; less the $9 switching cost, $7.50, below $21.30, so existing fleets stay. Prairie could charge up to 196.30 - 7.50 = $188.80 for existing fleets and 196.30 - 16.50 = $179.80 for new ones. Switching cost and fewer failures ($11.20 against $42) keep customers. At $134 a new fleet (no $9 cost) keeps only $4.80 more at Prairie, so some would switch. The 2026 losses, at Tredwell's $140, need another reason: Prairie rejects 22% of casings against 6%, a cost the WTP leaves out, and a new fleet cannot yet see the failure savings.",
+     "rubric": [
+      {
+       "pts": 3,
+       "text": "Computes Prairie's WTP, customer surplus and margin from the exhibits with the working shown, correct, e.g. WTP $196.30 and margin $57"
+      },
+      {
+       "pts": 2,
+       "text": "Computes Tredwell's WTP, surplus and margin (1) and concludes who creates more value over cost, e.g. $78.30 against $16.10 (1)"
+      },
+      {
+       "pts": 2,
+       "text": "Says who ends up with the value and what the rubber rise does to Prairie's margin, e.g. Prairie about 73%, or $2.40 shifted to suppliers"
+      },
+      {
+       "pts": 3,
+       "text": "Tests switching with the $9 cost and gives the highest prices that hold existing and new fleets, correct, e.g. $188.80 and $179.80"
+      },
+      {
+       "pts": 2,
+       "text": "Names what keeps customers with the figure that shows it, not price, e.g. the $9 switching cost or the failure-cost gap of $11.20 vs $42, or states that Prairie has pricing headroom so a price cut (Option B) is not needed (1). Gives a case-supported reason why some fleets still leave, e.g. the thin $4.80 cushion for new fleets at $134, the 22% vs 6% reject rate, or new fleets lacking score history (1). Using the $134 cushion to explain the 2026 losses, which happened at $140, does not earn the point"
+      }
+     ],
+     "fullMark": "Ties the arithmetic to the decision: Prairie has pricing headroom and does not need a price cut, and customers stay for value and switching costs, not price; notes that new fleets lack the switching cost, and that the 2026 losses at $140 need a reason the average-fleet WTP leaves out (e.g. the 22% reject rate)."
+    }
+   ]
+  }
+ ],
+ "flips": [
+  {
+   "id": "flip-B2q1",
+   "of": "B2q1",
+   "change": "Exhibit 1: SwiftSea owns its two catamarans and a purpose-built terminal on the busiest route, financed by loans repaid all year; the boats cannot be moved or resold.",
+   "prompt": "Using the original case text with this one change, choose a lens (end-game or trade-off, as defined in the original question), say why it fits, and judge how SwiftSea would respond to each of the three options and what position each leaves Coastline in. Does your reasoning on option (1) stay the same? (about 10 minutes)",
+   "key": "The lens can stay end-game, but the reasoning on option (1) changes. Option (1) still ends with only losers, no longer because SwiftSea can leave. Both players now carry fixed costs: Coastline's ships (a $14M revenue loss cost $14M of profit) and SwiftSea's owned boats and loans. Neither can exit cheaply, so a cut to $35 against $39 starts a price race that neither can quit, and Coastline gives away margin on 70% of the route's foot passengers. Option (2) is now a race between two locked-in players, with $90M added to the fixed costs. Option (3) still plays a different game: cars, winter sailings and residents, which SwiftSea does not serve, so both can survive.",
+   "checks": [
+    "Chooses a lens and justifies it with a case fact",
+    "Says option (1) still leads to only losers but for a new reason: both sides are locked in by fixed costs, so neither leaves",
+    "Judges option (2) as a race for the same advantage between locked-in players",
+    "Keeps option (3) as the different game, using cars, winter or residents"
+   ]
+  },
+  {
+   "id": "flip-B2q2",
+   "of": "B2q2",
+   "change": "Exhibit 1: SwiftSea's passengers are mostly island residents who commute on foot, not summer tourists (about 80% residents).",
+   "prompt": "Using the original case text with this one change, answer both parts of the original question: (a) what has to be decided, by whom and by when, and (b) the underlying cause of Coastline's profit fall as opposed to its signs, with Exhibit 2 used to show why an 8% revenue fall cut profit by 35%. Does the change alter either answer? (about 10 minutes)",
+   "key": "The cost arithmetic holds; the cause and the decision frame shift. Revenue fell 8% of $175M = $14M and profit fell 35% of $40M = $14M, so costs stayed at $135M and are fixed. That does not depend on who the lost passengers were. What changes is who is leaving: SwiftSea took mostly resident commuters, Coastline's core 55%, with a 40-minute crossing against 75 minutes at $39. The residents' complaints about old ships and rising fares now look like a sign of the same cause: one slow model for everyone, which fails commuters on speed. The decision is then about keeping residents, which is also what the government weighs at the 2028 licence; the owners decide in eight weeks, and a fare cut alone would not close a 35-minute gap.",
+   "checks": [
+    "Frames the decision (owners, eight weeks; government, 2028) around which customers to keep",
+    "Shows costs unchanged: $14M revenue lost and $14M profit lost",
+    "Says the cause is now concentrated on residents: one slow model for everyone loses commuters on speed",
+    "Notes that complaints are a sign of the same cause and that price alone does not fix a time gap"
+   ]
+  },
+  {
+   "id": "flip-B3q1",
+   "of": "B3q1",
+   "change": "Exhibit 1: in the 2025 staff poll the next brand got 41%, not 12% (Hoka still 46%).",
+   "prompt": "Using the original case text with this one change, answer the original question (do you agree with the CEO; which capabilities are a genuine source of advantage and which only a must-have; what the real internal constraint rules out; state your test). (about 10 minutes)",
+   "key": "The conclusion changes: Exhibit 1 no longer shows a clear source of advantage. Cushioning is common (three of four rivals launched similar models). Shelf space (1,400 vs 1,500 stores) and contract manufacturing (the same four factories) are must-haves. Runner trust looked rare at 46% vs 12%, but at 46% vs 41% a rival is nearly level, so it is valuable and no longer rare: a thin lead, not an edge. The studio is still the constraint: six slots booked to running through 2027 and 18 months per line, so (b) as proposed either costs half the running pipeline now or arrives in mid-2029, after year 3.",
+   "checks": [
+    "Rejects the CEO's cushioning claim with the three-of-four-rivals fact",
+    "Says runner trust is no longer rare because 41% is close to 46%",
+    "Treats shelf space and factories as must-haves, with a number or fact",
+    "Names the studio limit and what it rules out"
+   ]
+  },
+  {
+   "id": "flip-B3q2",
+   "of": "B3q2",
+   "change": "Exhibit 2: option (b) sells 5.0 million extra pairs a year (extra annual sales US$315M), not 10.0 million.",
+   "prompt": "Using the original case text with this one change, explain how options (a) and (b) each create value for buyers, how much of it Hoka captures and what keeps those buyers with Hoka, showing contribution per pair and in total, and say which option puts Hoka's source of advantage at greater risk. (about 10 minutes)",
+   "key": "The tension disappears: (a) wins on every measure. Option (a): 140 - 38 - 30 = US$72 per pair, so 2.0M pairs give US$144M. Option (b): 63 - 38 = US$25 per pair (unchanged), so 5.0M pairs give US$125M. (a) has the larger total (144 vs 125) and the larger capture per pair (72 vs 25; about 51% vs 18% of the US$140 shelf price). In (a), staff and event trust keep the buyer; in (b) the retailer controls the shelf and can swap brands. (b) still needs three studio slots, targets buyers outside the runner base and puts up to US$112M of sales at risk, while the retailer keeps US$77 of each US$140.",
+   "checks": [
+    "Computes (a) as 72 per pair and 144M",
+    "Computes (b) as 25 per pair and 125M with 5.0M pairs",
+    "Says (a) now beats (b) on total, per pair and risk",
+    "Says what keeps buyers in each option and who keeps the rest in (b) (the retailer, US$77)"
+   ]
+  },
+  {
+   "id": "flip-B3q3",
+   "of": "B3q3",
+   "change": "Exhibit 2: the division's chance of reaching its figures for option (c) UGG year-round is 40%, not 80%.",
+   "prompt": "Using the original case text with this one change, recommend how to allocate the US$150 million (all to one option or a split that scales with the money), show the comparison, state the strongest objection and answer it, name the assumption you depend on most, and say what evidence would change your mind. (about 10 minutes)",
+   "key": "The recommendation changes from (c) to (a): all US$150M to Hoka flagships and events. Probability-weighted contribution: (a) 0.70 x 144 = 100.8; (b) 0.45 x 250 = 112.5, less expected loss 0.40 x 112 x 0.50 = 22.4, so 90.1; (c) 0.40 x 193.2 (420 x 46%) = 77.3. (a) is first on one basis, and (b) is also held back by the studio (three of six slots). Objection: the 70% for (a) is the division's own guess. Answer: (a) leads (c) by 23.5 and stays ahead until its own chance falls below 54% (77.3 / 144). Assumption: (a)'s 70% holds. Change my mind: UGG's chance above 52% (100.8 / 193.2), or a repeat staff poll where Hoka's 46% falls toward rivals, which weakens (a).",
+   "checks": [
+    "Computes the three weighted figures (100.8, 90.1 or 112.5 with the loss netted, 77.3) on one basis",
+    "Rules out (b) with the studio limit or the expected loss on existing sales, not just by ranking",
+    "Says (a) now beats (c) and which figure to test",
+    "Gives a measurable change-of-mind threshold (e.g. UGG chance above 52%) and which way money moves"
+   ]
+  },
+  {
+   "id": "flip-B1q1",
+   "of": "B1q1",
+   "change": "Exhibit 2: Coat's MTBF is 22,500 hours, not 25,000.",
+   "prompt": "Using the original case text with this one change, how does Coat stand against what Performance buyers want? Name its strongest fit and its biggest weighted gap, and say how you compared gaps in different units. (about 10 minutes)",
+   "key": "The biggest gap is now clearly MTBF. Performance buyers weigh MTBF at 43% and the range is 22,000-27,000. At 22,500 Coat is 4,500 hours below the top, 90% of the 5,000 range, so the weighted gap is 0.90 x 43 = 38.7. Price is $8 above the $25 bottom of a $10 range: 0.80 x 19 = 15.2. Age (2.5 vs 1.0) sits on the lightest weight, 9%. Method: distance over the range times the weight; the exhibits print no range for positioning or age, so those are judged directly. The strongest fit is positioning: 9.4 / 15.5 against 9.4 / 16.0, about 0.5 away at 29%.",
+   "checks": [
+    "Says the biggest weighted gap is now MTBF, using the 43% weight and the share of the range",
+    "Compares MTBF (38.7) with price (15.2) on the same basis",
+    "Names positioning as the strongest fit",
+    "Notes age as a gap on the lightest weight"
+   ]
+  },
+  {
+   "id": "flip-B1q2",
+   "of": "B1q2",
+   "change": "Exhibit 1: High End growth for 2027 is 6.0%, not 16.2%.",
+   "prompt": "Using the original case text with this one change, compare High End, Performance and Size using the exhibits and say which is most worth being in and which least. Use at least two calculations. (about 10 minutes)",
+   "key": "The ranking changes: Size is most worth being in and High End least. Extra demand: High End 2,979 x 6.0% = 179k, Performance 2,234 x 19.8% = 442k, Size 2,314 x 18.3% = 423k. Contribution per unit (price x CM): Cid $12.69, Cure $9.87, Coat $7.52. Chester's shares are 12.3%, 13.3% and 14.2% (units / demand, Exhibit 2). Extra contribution at today's share: High End 179 x 12.3% x 12.69 = about $279K; Size about $554K; Performance about $472K. High End keeps the best unit margin but its growth is too small to use it. Size beats Performance on margin and because its buyers weigh price at 9% against 19%.",
+   "checks": [
+    "Recomputes High End extra demand as about 179 thousand units",
+    "Gives the three extra-contribution figures (about 279, 554, 472)",
+    "Ranks Size first and High End last",
+    "Gives a reason beyond size, such as price weight or unit margin"
+   ]
+  },
+  {
+   "id": "flip-B1q3",
+   "of": "B1q3",
+   "change": "Case text: Accessibility, and the extra units it brings, fade by one tenth each year if not funded, not by one third.",
+   "prompt": "Using the original case text with this one change, and Exhibits 2 and 3, where should the next $1.0 million go? Give a recommendation, the strongest objection, the key assumption it depends on, and what evidence would change your mind. Show at least one calculation. (about 10 minutes)",
+   "key": "The recommendation changes from D (keep the cash) to A: the Cid sales budget. First-year effects are unchanged: A 25 x 12.69 = $317K, B 30 x 7.52 = $226K, C 20 x 9.87 = $197K. With a one-tenth fade the effect keeps nine tenths each year, so the total is 10 x the first year: A $3,170K, B $2,260K, C $1,970K, all above the $1,000K cost. A is best and repays itself in year 4 (317 + 285 + 257 + 231 = $1,090K; after 3 years $860K). Objection: Performance grows fastest and Coat's Accessibility is lowest. Answer: B returns less per dollar in every year. Assumption: the estimates and the slow fade hold. Change my mind: next Courier shows Cid's extra units well below 25k or Accessibility fading faster.",
+   "checks": [
+    "Recomputes the carry-over multiplier as 10 (not 3)",
+    "Shows A, B and C all exceed $1,000K over time and A is best",
+    "Recommends A and says why D no longer wins (payback in about year 4)",
+    "Names an estimate-based assumption and a concrete trigger from the next Courier"
+   ]
+  },
+  {
+   "id": "flip-C1q1",
+   "of": "C1q1",
+   "change": "Exhibit 1: High End demand growth for 2027 is 6.2%, not 16.2%; every other fact is unchanged.",
+   "prompt": "Using the original case text with this one change, answer part (b) only: if each product keeps its 2026 share in its main segment (ignore Ebb's Traditional units), which segment's growth adds more contribution in 2027 than in 2026 (count only the extra units), and which product earns more per unit sold? Use the case's contribution rule and show the arithmetic. Does either answer change? (about 10 minutes)",
+   "key": "One answer flips and one holds. Per unit, Echo still earns more: $38 x 33.4% = $12.69, against Ebb's reported $5.69 and $2.13 on each extra unit after the $3.56 premium. The segment answer flips. Ebb adds 1,493 x 11.7% = 175 thousand units x $2.13 = $0.37M. Echo adds 366 x 6.2% = 23 thousand units x $12.69 = $0.29M. Low End now adds more, because High End's growth is too small to use Echo's higher unit contribution.",
+   "checks": [
+    "Echo's per-unit contribution stays $12.69 and still beats Ebb",
+    "Echo's added units are about 23, not 59",
+    "Ebb's extra units are costed at $2.13 after the $3.56 premium",
+    "Says Low End now adds more ($0.37M against $0.29M)"
+   ]
+  },
+  {
+   "id": "flip-C1q2",
+   "of": "C1q2",
+   "change": "Rival move: Digby will raise its Low End line to automation 6 from 2028, not automation 7.",
+   "prompt": "Using the original case text with this one change, classify options A, B and C again (must-have to stay level, possible source of advantage, or neither) and state what the $10.0M limit now rules out. Show your work on A and B. Which classification or ruling-out changes? (about 10 minutes)",
+   "key": "The classes hold, but B holds for a changed reason and the limit changes. A is still neither: 1,963 needed against 2,800 possible; cost ($6 + $4 x 5) x 400 = $10.4M; saving 400 x $3.56 = $1.42M, 13.7%. C is still parity against Ferris. B is still parity, but Digby at 6 cuts its labour 10%, $7.12 to $6.41, a $0.71 gap. Parity needs one point only: 1,400 x $4 = $5.6M, inside $10.0M. The limit no longer blocks B; it still rules out A ($10.4M) and A with B ($16.0M).",
+   "checks": [
+    "B is still parity, with the labour gap now $0.71, not $1.42",
+    "B's cost is one point, $5.6M, which fits inside $10.0M",
+    "The limit rules out A ($10.4M), no longer B",
+    "A is still neither, with 1,963 needed against 2,800"
+   ]
+  },
+  {
+   "id": "flip-C1q3",
+   "of": "C1q3",
+   "change": "Constraint: the board's 2027 limit for capacity, automation and R&D together is $5.0M, not $10.0M.",
+   "prompt": "Using the original case text with this one change, recommend how Erie should use the limit across A, B and C (B one automation point at a time). Commit to one package, sum its cost, say how it is funded, and answer the strongest objection. Does the package change? (about 10 minutes)",
+   "key": "The package flips from C plus one B point to C alone. C costs 9/12 x $1.0M = $0.75M. One automation point costs 1,400 x $4 = $5.6M, over $5.0M, and a point cannot be bought in part, so B is out; A at $10.4M is out. Cash of $3.43M covers C, so there is no bond and no fee. C returns 80 x $12.69 = $1.02M a year. The objection is Digby's labour lead ($0.71 on about 1,963 units, $1.40M a year); the limit cannot answer it in 2027, so revisit the point under 2028's limit.",
+   "checks": [
+    "Package is C alone, at $0.75M",
+    "B's point costs $5.6M, over $5.0M, so it is ruled out",
+    "C is paid from cash, with no bond",
+    "The Digby objection is answered with the limit and a later date"
+   ]
+  },
+  {
+   "id": "flip-C2q1",
+   "of": "C2q1",
+   "change": "Exhibit 2: the reasons given by the 13 hotels that left are late or missed deliveries 1, linen quality 2, price 8, other 2 (not 6, 3, 2, 2).",
+   "prompt": "Using the original case text with this one change, re-test the cause of the profit fall: does the CEO's energy claim still fail, and does your chain from the full plant through late deliveries to the hotel exits still hold? Show the arithmetic. (about 10 minutes)",
+   "key": "Energy still fails: $0.03 x 20.2M kg = $0.61M, 9% of the $6.8M fall. The loss sits where it did: hotel contribution $11.2M to $7.2M (-$4.0M), restaurants $6.3M to $3.6M (-$2.7M), hospitals flat, about -$6.8M in total. The chain through late deliveries no longer holds: only 1 of 13 exits cited lateness, 8 cited price. On-time delivery at 88% stays a sign, not the reason hotels left. A service fix alone would address 1 reason in 13.",
+   "checks": [
+    "Energy rejected with $0.03 x 20.2M = about $0.6M, 9% of $6.8M",
+    "Segment drops shown: hotels -$4.0M, restaurants -$2.7M",
+    "Says only 1 of 13 exits cited lateness, so the late-delivery link is unsupported",
+    "Keeps on-time 88% as a sign, not as the cause of exits"
+   ]
+  },
+  {
+   "id": "flip-C2q2",
+   "of": "C2q2",
+   "change": "Rival fact: Northshore's hotel contracts are 12 months, not 24 (in the text and in Exhibit 3).",
+   "prompt": "Using the original case text with this one change, say whether your prediction of Northshore's response to A, B and C changes, when Option B's win-back of the lost hotels can begin, and whether B is still the slow option. (about 10 minutes)",
+   "key": "Northshore's response to A and C is unchanged: it ignores them, since it serves hotels only. Option B changes. Contracts signed between March and September 2025 now renew between March and September 2026, not 2027, so Corvane can win hotels back during 2026 (1.6M kg x $1.12 = $1.79M, less $1.0M = $0.79M, with room from C). Northshore, at 98% on time and a 14% margin, will defend at each renewal. B is no longer slow; its win-back is contested in 2026.",
+   "checks": [
+    "Northshore still ignores A and C",
+    "Renewals now fall March to September 2026, not 2027",
+    "B's win-back can start in 2026, and Northshore defends at renewal",
+    "B is no longer called slow or pushed to 2027"
+   ]
+  },
+  {
+   "id": "flip-C2q3",
+   "of": "C2q3",
+   "change": "Option A: the third shift costs $0.9 million a year in extra fixed cost, not $1.5 million.",
+   "prompt": "Using the original case text with this one change, commit to A, B, C or a combination, show the calculations for A and C, and say whether A's verdict changes and why. (about 10 minutes)",
+   "key": "The recommendation holds, but A is rejected for a new reason. A: 3.0M kg x $0.37 = $1.11M less $0.9M = +$0.21M; it no longer loses money. Its break-even margin is $0.9M / 3.0M kg = $0.30, so a $0.07 price fall to Pelican erases it. C at 75%: 7.2M kg x $0.67 = $4.82M against $3.55M, +$1.27M; break-even 55%. C frees 2.4M kg, so B fits without new capacity (20.2 - 2.4 + 1.6 = 19.4 < 21.0). Do C, then B; skip A as thin and redundant.",
+   "checks": [
+    "A is now +$0.21M, not a loss",
+    "A's break-even margin is $0.30, so a $0.07 erosion removes it",
+    "C is still +$1.27M with 55% break-even",
+    "A is rejected as thin and redundant once C frees room, not as loss-making"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1335 @@
+{
+ "mockShells": [
+  {
+   "id": "A",
+   "title": "Mock exam A",
+   "order": [
+    "A2",
+    "A3",
+    "A1"
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Mock exam B",
+   "order": [
+    "B2",
+    "B3",
+    "B1"
+   ]
+  },
+  {
+   "id": "C",
+   "title": "Practice cases C1-C3",
+   "order": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "practice": true
+  },
+  {
+   "id": "D",
+   "title": "Practice cases D1-D2",
+   "order": [
+    "D1",
+    "D2"
+   ],
+   "practice": true
+  }
+ ],
+ "cases": [
+  {
+   "id": "A2",
+   "title": "Northfield E-Bikes",
+   "kind": "fictional",
+   "source": "Announcements.md, Final Exam Guidance (format); Class 2 External Analysis.pdf p.18-19 (competitor analysis); Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf (VRIO)",
+   "inferred": true,
+   "text": "Northfield E-Bikes is a Canadian maker of mid-priced electric bikes (average price $2,400), founded in 2015 in Guelph, Ontario. It sells through 140 independent bike shops in Canada and the northern US. Northfield's shops also do its warranty repairs: a Northfield owner can get a battery or motor fixed in two days at any partner shop, using parts Northfield stocks in three regional depots. Northfield licenses its battery cells and motors from the same two Asian suppliers as most of the industry.\n\nFrom 2021 to 2024 Northfield grew 25% a year. In 2025 unit sales fell 11% and operating margin dropped from 9% to 2%. The CEO, Dana Roy, blames 'a soft economy'. But the industry's unit sales grew 4% in 2025.\n\nTwo competitors matter most (Exhibit 1). VeloMax, a US online-only brand, entered Canada in 2024 with bikes at $1,600 shipped to the door; buyers assemble them and send them back by courier for repairs, which takes three to five weeks. Arbor, a premium Danish brand at $4,200, opened 12 company-owned showrooms in Toronto and Vancouver in 2025 and offers free servicing for three years.\n\nNorthfield's board meets on 15 March to approve next year's budget. Roy proposes a $6 million campaign of price cuts and online ads to 'fight VeloMax on its own ground'. The head of retail, Sam Okafor, argues that Northfield should instead invest in its shop network: faster repairs, test-ride events and trade-in offers.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Northfield and its two main rivals, 2025",
+     "columns": [
+      "",
+      "Northfield",
+      "VeloMax",
+      "Arbor"
+     ],
+     "rows": [
+      [
+       "Average price",
+       "$2,400",
+       "$1,600",
+       "$4,200"
+      ],
+      [
+       "Channel",
+       "140 independent shops",
+       "Online only",
+       "12 own showrooms"
+      ],
+      [
+       "Repair time",
+       "2 days at any shop",
+       "3-5 weeks by courier",
+       "Free service 3 yrs, showroom cities only"
+      ],
+      [
+       "Unit sales change 2025",
+       "−11%",
+       "+60% (from small base)",
+       "+18%"
+      ],
+      [
+       "Operating margin",
+       "2%",
+       "−4% (est.)",
+       "12% (est.)"
+      ],
+      [
+       "Battery/motor supplier",
+       "Licensed, shared",
+       "Licensed, shared",
+       "Own motor design"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Northfield buyer survey, 2025 (n = 900)",
+     "columns": [
+      "Main reason for choosing Northfield",
+      "% of buyers"
+     ],
+     "rows": [
+      [
+       "Fast local repairs",
+       "41%"
+      ],
+      [
+       "Could test-ride at a local shop",
+       "27%"
+      ],
+      [
+       "Price",
+       "14%"
+      ],
+      [
+       "Battery range",
+       "11%"
+      ],
+      [
+       "Other",
+       "7%"
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "A2q1",
+     "points": 11,
+     "area": "F",
+     "prompt": "Frame the decision Northfield faces: what must be decided, by whom and by when? Then separate the underlying cause of Northfield's trouble from the signs of it. Use the exhibits.",
+     "concepts": [
+      {
+       "label": "Decision: approve Roy's $6M price/online campaign or invest in the shop network",
+       "any": [
+        "$6 million",
+        "6 million",
+        "price cut",
+        "shop network",
+        "okafor"
+       ]
+      },
+      {
+       "label": "Who: the board; when: 15 March",
+       "any": [
+        "board",
+        "15 march",
+        "march 15"
+       ]
+      },
+      {
+       "label": "Signs: unit sales −11%, margin 9% → 2%",
+       "any": [
+        "11%",
+        "2%",
+        "margin",
+        "sign",
+        "symptom"
+       ]
+      },
+      {
+       "label": "Rejects 'soft economy': industry grew 4%",
+       "any": [
+        "4%",
+        "industry grew",
+        "economy"
+       ]
+      },
+      {
+       "label": "Cause: squeezed from both sides by a low-cost online rival and a premium rival with service",
+       "any": [
+        "squeez",
+        "both sides",
+        "middle",
+        "velomax",
+        "arbor"
+       ]
+      }
+     ],
+     "model": "Decision: Northfield's board must decide at its 15 March budget meeting whether to fund Roy's $6M price-cut and online-ad campaign or Okafor's investment in the shop network. The signs are unit sales down 11% and operating margin down from 9% to 2%. The cause is not a soft economy: the industry grew 4% while Northfield shrank. Northfield is being squeezed from both sides: VeloMax takes price-sensitive buyers at $1,600, and Arbor takes buyers who want service at $4,200 with three years free. Northfield's own buyers choose it mostly for fast local repairs (41%) and test rides (27%), not price (14%), so the trouble is a weakened position in the middle, not demand.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Decision stated as a choice between the two proposals"
+      },
+      {
+       "pts": 2,
+       "text": "Board and 15 March named"
+      },
+      {
+       "pts": 2,
+       "text": "Signs identified with exhibit numbers"
+      },
+      {
+       "pts": 2,
+       "text": "Rejects the 'soft economy' explanation with the 4% industry growth"
+      },
+      {
+       "pts": 3,
+       "text": "Cause stated as a mechanism (squeeze by two named rivals), backed by Exhibit 2"
+      }
+     ],
+     "fullMark": "Uses Exhibit 2 to show that Northfield's buyers value service, not price, so the cause is positional, and notes the proposal treats a sign."
+    },
+    {
+     "id": "A2q2",
+     "points": 11,
+     "area": "E",
+     "prompt": "Competitor analysis looks at a rival's current strategy, its resources and capabilities, its objectives and its assumptions to predict its moves. Using it, how is each of VeloMax and Arbor likely to respond if Northfield cuts prices by 20%? What does that mean for Roy's plan?",
+     "concepts": [
+      {
+       "label": "VeloMax: online low-cost, growing from a small base, losing money: likely to match or cut further to keep growing",
+       "any": [
+        "velomax",
+        "match",
+        "cut further",
+        "price war"
+       ]
+      },
+      {
+       "label": "Even after a 20% cut Northfield ($1,920) stays above VeloMax ($1,600)",
+       "any": [
+        "1,920",
+        "1920",
+        "still above",
+        "still more expensive"
+       ]
+      },
+      {
+       "label": "Arbor: premium, service-based, 12% margin: unlikely to respond on price",
+       "any": [
+        "arbor",
+        "premium",
+        "not respond",
+        "ignore",
+        "won't respond"
+       ]
+      },
+      {
+       "label": "Reasons from each rival's specific facts, not the industry in general",
+       "any": [
+        "showroom",
+        "online only",
+        "own motor",
+        "60%"
+       ]
+      },
+      {
+       "label": "Implication: price cut erodes margin without winning, gives up the service advantage",
+       "any": [
+        "margin",
+        "lose",
+        "doesn't win",
+        "plan fails",
+        "reject"
+       ]
+      }
+     ],
+     "model": "VeloMax's strategy is low price online; it is growing 60% from a small base and losing money, so its objective is share, and it assumes scale will bring profit. A 20% cut takes Northfield to $1,920, still $320 above VeloMax, and VeloMax would likely match to protect its growth: a price war Northfield fights from a higher cost base (shops, depots). Arbor sells service and design at $4,200 with a 12% margin; a mid-price cut doesn't touch its buyers, so it likely won't respond and keeps taking service-minded buyers. So Roy's plan attacks the rival that can respond and ignores the one taking Northfield's best customers: Northfield's 2% margin would vanish without winning share.",
+     "rubric": [
+      {
+       "pts": 3,
+       "text": "VeloMax's likely response, reasoned from its strategy, objective and situation"
+      },
+      {
+       "pts": 3,
+       "text": "Arbor's likely (non-)response, reasoned from its strategy and economics"
+      },
+      {
+       "pts": 2,
+       "text": "Uses specific numbers ($1,920 vs $1,600, margins)"
+      },
+      {
+       "pts": 3,
+       "text": "Clear implication for Roy's plan"
+      }
+     ],
+     "fullMark": "Shows the arithmetic that a 20% cut still leaves Northfield above VeloMax, and links Arbor's growth to Northfield's lost service-minded buyers."
+    },
+    {
+     "id": "A2q3",
+     "points": 11,
+     "area": "I",
+     "prompt": "A resource or capability is a source of competitive advantage only if it is Valuable, Rare, costly to Imitate, and the firm is Organized to exploit it (VRIO). A capability every competitor needs just to stay in business gives only competitive parity. Classify Northfield's (a) licensed batteries and motors and (b) shop repair network. What does your answer rule out for Northfield?",
+     "concepts": [
+      {
+       "label": "Batteries/motors: valuable but shared with most of the industry → not rare → parity",
+       "any": [
+        "parity",
+        "not rare",
+        "shared",
+        "same suppliers"
+       ]
+      },
+      {
+       "label": "Repair network: valuable (41% choose for repairs), rare (VeloMax 3-5 weeks), hard to imitate (140 shops, depots)",
+       "any": [
+        "repair",
+        "41%",
+        "rare",
+        "imitate",
+        "140"
+       ]
+      },
+      {
+       "label": "Organized: depots and parts stocking exploit it",
+       "any": [
+        "organized",
+        "organised",
+        "depot"
+       ]
+      },
+      {
+       "label": "Rules out competing on product technology or on price",
+       "any": [
+        "rules out",
+        "can't compete on",
+        "cannot compete",
+        "not on price",
+        "technology"
+       ]
+      }
+     ],
+     "model": "(a) Licensed batteries and motors are valuable but not rare: Northfield buys them from the same two suppliers as most of the industry, so they give competitive parity, a must-have, not an advantage. (b) The shop repair network passes VRIO: it is valuable (41% of buyers choose Northfield for fast local repairs), rare (VeloMax takes 3-5 weeks; Arbor serves only two cities), costly to imitate (140 partner shops plus three parts depots built over years), and Northfield is organized to exploit it through the depots. This rules out competing on product technology, where it has only parity, and on price, where VeloMax's online model is cheaper. Its advantage lives in the shops, so money should go there.",
+     "rubric": [
+      {
+       "pts": 3,
+       "text": "Batteries/motors classified as parity with the reason (not rare)"
+      },
+      {
+       "pts": 4,
+       "text": "Repair network tested on all four VRIO elements with case evidence"
+      },
+      {
+       "pts": 2,
+       "text": "Names what this rules out (technology, price)"
+      },
+      {
+       "pts": 2,
+       "text": "Links the conclusion to the budget decision"
+      }
+     ],
+     "fullMark": "Uses each VRIO element with a case fact rather than asserting, and ties 'what it rules out' to Roy's plan."
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "title": "On Holding: the mass-retail offer",
+   "kind": "real",
+   "source": "COMM401 - Hoka & ON In-Class Assignment - 2.pdf p.4, p.8-11 (figures and positioning, from an in-class assignment, which cites the industry briefing); the decision is constructed for practice",
+   "inferred": true,
+   "text": "On is a Swiss running-shoe brand founded in 2010 around one running sensation: a cushioned landing followed by a firmer platform for take-off. Its signature technology is CloudTec, the visible hollow 'clouds' in the sole. The clean look of its original Cloud shoe carried the brand from runners to commuters and everyday wear, helped by a 2025 campaign with Zendaya. On built credibility first with performance runners and sells selectively, with a strong presence in specialty running stores.\n\nOn's results for calendar 2024 (Exhibit 1) show sales of CHF 2.3183 billion, net income of CHF 242.3 million and a gross margin of 60.6%. Nike's gross margin is 42.7%, and Nike's revenue fell 9.8% on discounting; adidas and Puma barely broke even. Hoka, the other challenger, sold US$2.2 billion in its fiscal 2025, up 23.6%. Each challenger is roughly 5% of Nike's size.\n\nThe decision (constructed for this exam): a large North American sporting-goods chain with more than 800 stores offers On a national deal. It would carry On's two best-selling everyday models at full price in every store from next spring. The chain projects that the deal would add about 15% to On's North American unit sales in year one. On's management must answer within 60 days.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Results (as reported in an in-class assignment)",
+     "columns": [
+      "",
+      "On (calendar 2024)",
+      "Nike",
+      "Hoka (FY to 31 Mar 2025)"
+     ],
+     "rows": [
+      [
+       "Sales",
+       "CHF 2.3183 bn",
+       "about 20x On",
+       "US$2.233 bn brand sales (+23.6%)"
+      ],
+      [
+       "Gross margin",
+       "60.6%",
+       "42.7%",
+       "not separately reported"
+      ],
+      [
+       "Net income",
+       "CHF 242.3 m",
+       "—",
+       "not separately reported"
+      ],
+      [
+       "Recent trend",
+       "full-price selling",
+       "revenue −9.8% on discounting",
+       "growing"
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "A3q1",
+     "points": 11,
+     "area": "V",
+     "prompt": "How does On's offer create value for customers, and how much of that value does On capture compared with Nike? Use the figures in Exhibit 1 and say what keeps On's customers.",
+     "concepts": [
+      {
+       "label": "Value created: a running feel customers can notice (CloudTec) plus a recognisable design worn beyond running",
+       "any": [
+        "cloudtec",
+        "running feel",
+        "design",
+        "everyday",
+        "commut"
+       ]
+      },
+      {
+       "label": "Captures more per sale: 60.6% vs 42.7% gross margin, full price vs discounting",
+       "any": [
+        "60.6",
+        "42.7",
+        "full price",
+        "discount"
+       ]
+      },
+      {
+       "label": "Gross margin is not net profit (careful reading)",
+       "any": [
+        "before marketing",
+        "not net",
+        "gross margin is"
+       ]
+      },
+      {
+       "label": "What keeps customers: credibility with runners, recognisable product, selective distribution",
+       "any": [
+        "credib",
+        "authentic",
+        "selective",
+        "specialty"
+       ]
+      }
+     ],
+     "model": "On creates value with a running experience customers can feel (CloudTec's soft landing and firm take-off) and a clean, recognisable design that also works for commuting and everyday wear. It captures much more of that value than Nike: a 60.6% gross margin against Nike's 42.7%, because customers pay full price for On while Nike's revenue fell 9.8% on discounting. (Gross margin is before marketing and admin costs, so this is value captured per unit, not net profit; On's net income was CHF 242.3m on CHF 2.32bn.) What keeps customers is credibility from serious runners, a product they recognise, and selective distribution that protects full price.",
+     "rubric": [
+      {
+       "pts": 3,
+       "text": "Explains value created with case facts (CloudTec, design, everyday use)"
+      },
+      {
+       "pts": 3,
+       "text": "Compares value captured with both margin figures and the discounting fact"
+      },
+      {
+       "pts": 2,
+       "text": "Reads gross margin correctly"
+      },
+      {
+       "pts": 3,
+       "text": "Names what keeps customers, tied to the case"
+      }
+     ],
+     "fullMark": "Distinguishes value created from captured explicitly and uses the full-price vs discounting contrast as the mechanism."
+    },
+    {
+     "id": "A3q2",
+     "points": 10,
+     "area": "I",
+     "prompt": "A capability is a source of advantage if it is Valuable, Rare, costly to Imitate and the firm is Organized to use it; otherwise it gives at most competitive parity. Is On's selective, specialty-store distribution a source of advantage? What internal constraint would the chain deal test?",
+     "concepts": [
+      {
+       "label": "Selective distribution supports full price and credibility (valuable)",
+       "any": [
+        "full price",
+        "credib",
+        "valuable"
+       ]
+      },
+      {
+       "label": "Rare/costly to imitate: incumbents sell everywhere and discount; credibility takes years",
+       "any": [
+        "rare",
+        "imitat",
+        "years",
+        "incumbent",
+        "nike"
+       ]
+      },
+      {
+       "label": "Constraint: the advantage depends on scarcity; mass distribution dilutes it",
+       "any": [
+        "dilut",
+        "scarcity",
+        "everywhere",
+        "mass"
+       ]
+      },
+      {
+       "label": "Concludes clearly (advantage, with reasoning)",
+       "any": [
+        "source of advantage",
+        "is an advantage",
+        "competitive advantage"
+       ]
+      }
+     ],
+     "model": "Yes, with a condition. Selective distribution is valuable because it protects full-price selling and runner credibility (60.6% gross margin vs Nike's discount-driven 42.7%). It is rare among the big brands, which sell everywhere and discount, and costly to imitate, since a brand can't quickly rebuild credibility after it has gone mass-market. On is organised around it (specialty stores, performance-first launches). The internal constraint is that the advantage depends on scarcity: the chain deal would test whether On can add 800 mass stores without turning a source of advantage into parity, because once On is everywhere, specialty stores and full price lose their reason to exist.",
+     "rubric": [
+      {
+       "pts": 4,
+       "text": "VRIO applied element by element with case evidence"
+      },
+      {
+       "pts": 2,
+       "text": "Clear conclusion"
+      },
+      {
+       "pts": 4,
+       "text": "Names the constraint (scarcity/credibility) and how the deal tests it"
+      }
+     ],
+     "fullMark": "Notes that the same capability becomes parity if On abandons the tradeoff, linking VRIO to the tradeoff idea from Class 1."
+    },
+    {
+     "id": "A3q3",
+     "points": 12,
+     "area": "R",
+     "prompt": "Should On accept the national deal? Commit to a recommendation, answer the strongest objection, name the assumption it depends on, and say what evidence would change your mind.",
+     "concepts": [
+      {
+       "label": "Commits (accept, reject, or a specific limited version)",
+       "any": [
+        "accept",
+        "reject",
+        "decline",
+        "should not",
+        "should"
+       ]
+      },
+      {
+       "label": "Uses the facts: +15% units, full price, 800 stores, margin, Nike discounting",
+       "any": [
+        "15%",
+        "800",
+        "full price",
+        "60.6"
+       ]
+      },
+      {
+       "label": "Strongest objection stated and answered",
+       "any": [
+        "objection",
+        "however",
+        "growth",
+        "lose"
+       ]
+      },
+      {
+       "label": "Names an assumption",
+       "any": [
+        "assum",
+        "depends on"
+       ]
+      },
+      {
+       "label": "Evidence that would change the decision, with a signal",
+       "any": [
+        "would change",
+        "evidence",
+        "if ",
+        "signal"
+       ]
+      }
+     ],
+     "model": "On should decline the national deal and offer a narrow test instead: one everyday model in 50 of the chain's stores for one season, at full price. The deal's +15% units would come at the cost of On's advantage: selective distribution protects its 60.6% gross margin and its runner credibility, while the incumbents' everywhere-and-discount model is what left Nike at 42.7% with revenue down 9.8%. Strongest objection: On gives up growth Hoka may take. Answer: the test captures some growth and measures the risk before On commits. Assumption: wide availability would lead to discounting and weaker specialty support. Evidence that would change my mind: if test stores sell at full price with no markdowns, and specialty-store sell-through near them doesn't fall, expand the deal.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Commits to a clear recommendation"
+      },
+      {
+       "pts": 3,
+       "text": "Reasons from the case's figures and the advantage identified"
+      },
+      {
+       "pts": 3,
+       "text": "Strongest objection stated fairly and answered"
+      },
+      {
+       "pts": 2,
+       "text": "Assumption named"
+      },
+      {
+       "pts": 2,
+       "text": "Observable evidence that would change the decision"
+      }
+     ],
+     "fullMark": "Turns the evidence into a measurable test (markdowns, specialty sell-through) and links the decision back to the VRIO answer."
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "title": "Coastline Ferries",
+   "kind": "fictional",
+   "text": "Coastline Ferries runs passenger and car ferries on three routes between a mainland port and two islands. For 20 years it was the only operator. Its ships are 25 years old and seat 600; fares average $48 per passenger, and cars pay $95. About 55% of passengers are island residents who commute or shop on the mainland; 45% are summer tourists. Coastline's revenue is 70% from June to September.\n\nIn 2026 a new operator, SwiftSea, launched fast foot-passenger catamarans on the busiest route only: 40 minutes instead of 75, at $39, with no cars. SwiftSea leases its two boats and can move them to other coasts. In its first summer it carried 30% of the busiest route's foot passengers, almost all of whom had crossed with Coastline in 2025. Coastline's revenue fell 8% and its profit fell 35%.\n\nCoastline has three routes, and the busiest carries most of the foot traffic between the mainland and the larger island. Residents cross all year to work, study and shop; tourists come in summer, many with cars, and stay a few days. Coastline has not bought a ship in 15 years. Its owners are a group of regional investors who want a steady dividend, and they have told the CEO that they will not fund a plan they cannot explain to the island communities.\n\nThe provincial government owns the island docks and must renew Coastline's dock licence in 2028. Island residents complain about old ships and rising fares. Coastline's CEO must present a plan to the owners in eight weeks, and the owners will vote on it. Options discussed: (1) cut fares to $35 on the busiest route for as long as SwiftSea runs there; (2) order two new fast ships of its own ($90 million); (3) redesign around residents: a resident commuter pass, more winter sailings and reserved car spaces, funded by higher summer tourist fares.\n\nCoastline's finance team has put figures on the options (Exhibit 2). Cars cannot cross on SwiftSea's boats.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Busiest route, summer 2026",
+     "columns": [
+      "",
+      "Coastline",
+      "SwiftSea"
+     ],
+     "rows": [
+      [
+       "Crossing time",
+       "75 min",
+       "40 min"
+      ],
+      [
+       "Fare (foot passenger)",
+       "$48",
+       "$39"
+      ],
+      [
+       "Cars",
+       "Yes ($95)",
+       "No"
+      ],
+      [
+       "Share of foot passengers",
+       "70%",
+       "30%"
+      ],
+      [
+       "Boats",
+       "Owned, 25 yrs old",
+       "Leased, mobile"
+      ],
+      [
+       "Year-round service",
+       "Yes",
+       "Summer only (announced)"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: Coastline finance team figures (US$ million)",
+     "columns": [
+      "Item",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Coastline revenue, 2025",
+       "$175M"
+      ],
+      [
+       "Coastline profit, 2025",
+       "$40M"
+      ],
+      [
+       "Coastline summer foot-passenger revenue on the busiest route",
+       "2025: $47M; 2026: $33M"
+      ],
+      [
+       "Option 1: foot fare cut from $48 to $35 on the busiest route",
+       "No other cost"
+      ],
+      [
+       "Option 2: two fast ships",
+       "$90M once; wins back the $14M a year lost if SwiftSea does not respond; adds $5M a year in running costs"
+      ],
+      [
+       "Option 3: resident pass, winter sailings, reserved car spaces",
+       "Costs $3M a year ($2M sailings and spaces, $1M pass discount); a $6 rise in summer tourist fares adds $6M a year if no tourist leaves (about 1M summer tourist crossings); each 1% of summer tourists lost takes about $0.5M off that"
+      ]
+     ]
+    }
+   ],
+   "source": "Announcements.md, Final Exam Guidance (format); Class 6 Competitive Dynamics.pdf p.6-10, p.33-42 (end-game, first movers, scope, mutually destructive rivalry); Class 3 What is Strategy.pdf p.3, p.24-29 (fit, trade-offs, a hybrid optimised for no one); Class 1 Introduction to Strategy.pdf (decision, cause vs signs). All figures invented for this exam.",
+   "inferred": true,
+   "questions": [
+    {
+     "id": "B2q1",
+     "points": 13,
+     "area": "E",
+     "prompt": "Two lenses are defined here. End-game lens: ask what end-game the rules of the game imply (several winners, one winner, or only losers); rivalry turns mutually destructive when players race for the same advantage. Trade-off lens: a firm gains advantage by choosing activities that fit together and giving up others; a firm that serves every customer with one offer is best for none. Choose the lens that fits what Coastline faces, say why it fits better than the other, and use it to judge how SwiftSea would respond to each of the three options and what position each option leaves Coastline in. (13 points)",
+     "concepts": [
+      {
+       "label": "Chooses a lens and justifies it with a case fact (mobile rival that can react or leave, or a one-offer model)",
+       "any": [
+        "lens",
+        "end-game",
+        "trade-off",
+        "tradeoff",
+        "because",
+        "fits"
+       ]
+      },
+      {
+       "label": "Option 1: price race on the busiest route; SwiftSea can match or move its leased boats; Coastline's costs do not fall",
+       "any": [
+        "price",
+        "fare",
+        "race",
+        "match",
+        "leased",
+        "move",
+        "same advantage"
+       ]
+      },
+      {
+       "label": "Option 2: copies SwiftSea's advantage (speed) on one route; $90M sunk against a rival that can leave",
+       "any": [
+        "speed",
+        "fast ships",
+        "copy",
+        "$90",
+        "sunk",
+        "one route"
+       ]
+      },
+      {
+       "label": "Option 3: a different game (residents, cars, winter) SwiftSea does not serve; room for both",
+       "any": [
+        "resident",
+        "cars",
+        "winter",
+        "different",
+        "both",
+        "serve"
+       ]
+      },
+      {
+       "label": "Conclusion follows from the lens and names which option avoids the race",
+       "any": [
+        "option 3",
+        "option (3)",
+        "avoid",
+        "best",
+        "rank"
+       ]
+      }
+     ],
+     "model": "I use the end-game lens: the threat is a rival that can react or leave, so the question is what game each option creates. The trade-off lens explains Coastline's weakness, not SwiftSea's response. Option 1 races SwiftSea on price. It can match $35 or move its leased boats, while Coastline's costs do not fall with revenue. The likely end-game is only losers. Option 2 copies SwiftSea's advantage, speed, on one route. The $90M is sunk, and SwiftSea can cut its price or leave and return: a second race for the same advantage, with far higher stakes. Option 3 plays a different game: residents (55% of passengers), cars and winter sailings, none of which SwiftSea serves. SwiftSea keeps summer foot tourists, Coastline keeps the rest, so both can win. Rank 3 first; the order of 2 and 1 is open if reasoned.",
+     "rubric": [
+      {
+       "pts": 3,
+       "text": "Names a lens and shows with a case fact why it fits better than the other (either lens earns full marks if used consistently; naming a lens alone earns 1)"
+      },
+      {
+       "pts": 3,
+       "text": "Option 1: how SwiftSea responds and where that leaves Coastline, with case facts (price match or leaving, leased boats, fixed cost base)"
+      },
+      {
+       "pts": 3,
+       "text": "Option 2: how SwiftSea responds and where that leaves Coastline, with case facts (copying speed on one route, sunk $90M, rival mobile)"
+      },
+      {
+       "pts": 3,
+       "text": "Option 3: the different game it plays and why SwiftSea cannot or need not respond (cars, winter, residents)"
+      },
+      {
+       "pts": 1,
+       "text": "A conclusion that follows from the lens chosen"
+      }
+     ],
+     "fullMark": "Top marks need a lens justified by a case fact, a different rival response worked out for each of the three options, and a conclusion that follows from the lens, not from the answer the student thinks is expected."
+    },
+    {
+     "id": "B2q2",
+     "points": 11,
+     "area": "F",
+     "prompt": "The CEO must present a plan to the owners in eight weeks. (a) State what has to be decided, by whom and by when, and what decision you would be making if you treated the signs of the trouble as its cause. (b) Separate the underlying cause of Coastline's profit fall from its signs. Use Exhibit 2 to show why an 8% revenue fall cut profit by 35%. (11 points)",
+     "concepts": [
+      {
+       "label": "Decision framed as which customers to serve and how to answer a focused rival, not a fare level",
+       "any": [
+        "decide",
+        "customers",
+        "serve",
+        "respond",
+        "plan"
+       ]
+      },
+      {
+       "label": "Who decides and when: owners vote on the CEO's plan in eight weeks; government decides the 2028 licence",
+       "any": [
+        "owners",
+        "eight weeks",
+        "8 weeks",
+        "2028",
+        "licence",
+        "license",
+        "government"
+       ]
+      },
+      {
+       "label": "Signs: revenue -8%, profit -35%, resident complaints",
+       "any": [
+        "sign",
+        "8%",
+        "35%",
+        "complaint"
+       ]
+      },
+      {
+       "label": "Calculation: 8% of $175M = $14M and 35% of $40M = $14M, so costs did not fall (fixed)",
+       "any": [
+        "14",
+        "175",
+        "40",
+        "135",
+        "fixed"
+       ]
+      },
+      {
+       "label": "Cause: Coastline's one model for everyone left summer foot passengers open to a focused entrant",
+       "any": [
+        "one model",
+        "everyone",
+        "all customers",
+        "focused",
+        "tradeoff",
+        "trade-off",
+        "residents, cars"
+       ]
+      }
+     ],
+     "model": "Decision: the owners must approve, within eight weeks, how Coastline answers a focused rival: which customers it serves and how. The government decides the licence in 2028, so residents matter later too. Treating the signs as the cause would mean choosing a fare level (cutting fares, option 1). The signs are revenue down 8%, profit down 35% and resident complaints. Revenue fell 8% of $175M = $14M and profit fell 35% of $40M = $14M, so costs stayed at $135M: they are fixed, and every lost dollar of revenue became lost profit. The underlying cause is Coastline's own model: one slow, ageing ship type run for residents, cars and tourists alike on mostly fixed costs. That left summer foot passengers on the busiest route open to an entrant built only for them (40 minutes, $39, no cars). SwiftSea's entry is the trigger that exposed it.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Frames the decision as an answer to the cause (which customers to serve, how to respond to a focused rival), with the owners voting on the CEO's plan in eight weeks and the 2028 licence as the later deadline. A decision framed only as 'pick a fare' earns at most 1"
+      },
+      {
+       "pts": 1,
+       "text": "Names the decision that treating the signs as the cause would produce (e.g. cut fares, option 1)"
+      },
+      {
+       "pts": 1,
+       "text": "Names the signs and says why they are not the cause"
+      },
+      {
+       "pts": 3,
+       "text": "Shows from Exhibit 2 that costs did not fall: $14M revenue lost and $14M profit lost, so costs stayed at $135M (or 35 / 8 = 4.4 with the explanation that costs are fixed)"
+      },
+      {
+       "pts": 4,
+       "text": "Cause as Coastline's own mechanism: one slow, ageing model run for residents, cars and tourists alike on mostly fixed costs, which left summer foot passengers on the busiest route open to an entrant built only for them. Naming only 'SwiftSea's entry' as the cause earns at most 1"
+      }
+     ],
+     "fullMark": "Top marks need the decision framed around the cause, the calculation showing costs unchanged, and the cause located in Coastline's own model with SwiftSea named as the trigger."
+    },
+    {
+     "id": "B2q3",
+     "points": 10,
+     "area": "R",
+     "prompt": "Recommend one of the three options for the plan due in eight weeks. Use Exhibit 2 for at least one calculation. Name the strongest objection and answer it, name the assumption the choice depends on, and say what evidence would change your mind. (10 points)",
+     "concepts": [
+      {
+       "label": "Commits to one option and a first step",
+       "any": [
+        "recommend",
+        "option 3",
+        "option (3)",
+        "option 2",
+        "option 1",
+        "first step"
+       ]
+      },
+      {
+       "label": "Calculation from Exhibit 2 (e.g. option 1: 33 x 35/48 = $24M; option 2: 14 - 5 = $9M a year; option 3: 12 - 6 = +$6M)",
+       "any": [
+        "24",
+        "9",
+        "6",
+        "37%",
+        "96%",
+        "payback",
+        "break-even",
+        "33"
+       ]
+      },
+      {
+       "label": "Why the other options lose, with case facts",
+       "any": [
+        "mobile",
+        "leased",
+        "respond",
+        "sunk",
+        "match",
+        "payback"
+       ]
+      },
+      {
+       "label": "Strongest objection answered",
+       "any": [
+        "objection",
+        "however",
+        "tourist",
+        "answer"
+       ]
+      },
+      {
+       "label": "Assumption, and evidence that would change the choice with a level",
+       "any": [
+        "assum",
+        "depends",
+        "would change",
+        "if ",
+        "uptake",
+        "%"
+       ]
+      }
+     ],
+     "model": "Recommend option 3, starting with the resident pass. Option 1: summer foot revenue on the busiest route is $33M; at $35 it falls to 33 x 35/48 = $24M, and holding $33M needs 37% more passengers (a 96% share). Option 2: $14M won back less $5M running cost is $9M a year, a 10-year payback on $90M, if SwiftSea does not respond. Option 3 nets $6M - $3M = +$3M a year while fewer than 6% of summer tourists leave (3 / 0.5), and it protects the 55% of passengers who are residents before the 2028 licence. Objection: higher fares push tourists to SwiftSea. Answer: tourists with cars cannot switch; 6% is the break-even. Assumption: residents will buy the pass. Change my mind: weak pass uptake in the first winter, or over 6% of tourists lost; then build fast ships.",
+     "rubric": [
+      {
+       "pts": 1,
+       "text": "Names one option and its first step"
+      },
+      {
+       "pts": 2,
+       "text": "Uses a correct calculation from Exhibit 2 to compare options (any option; the arithmetic must be right and used in the argument)"
+      },
+      {
+       "pts": 2,
+       "text": "Says from case facts why at least one other option loses (e.g. SwiftSea can match or leave; $90M sunk; fare cut needs a 96% share)"
+      },
+      {
+       "pts": 2,
+       "text": "Names the strongest objection to their own choice and answers it with a case fact or figure"
+      },
+      {
+       "pts": 1,
+       "text": "Names a belief the choice rests on that the case does not prove (e.g. residents value the pass and reliability over speed)"
+      },
+      {
+       "pts": 2,
+       "text": "Evidence that is observable, with a level where it measures a size, and which way the decision moves (an event such as SwiftSea going year-round needs no number)"
+      }
+     ],
+     "fullMark": "Top marks need a correct calculation that the argument actually uses, an objection that is a different risk from the assumption, and a change-of-mind trigger that says which way the decision moves."
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "title": "Deckers: Hoka and UGG",
+   "kind": "real",
+   "text": "Deckers Brands sells footwear under several brands. In the fiscal year ended 31 March 2025 its total sales were US$4.986 billion: UGG US$2.531 billion, Hoka US$2.233 billion and other brands the rest. Hoka's sales grew 23.6%. Hoka began with trail and ultramarathon runners, brought its deep-cushion approach to an everyday running shoe (the Clifton) in 2014, and now also sells to walkers, comfort-seekers and lifestyle buyers.\n\nThe rest of this case is constructed for this exam. Hoka's shoes are made by four contract factories, the same four its main rivals use. Hoka sells mainly through 1,400 specialty running stores, where staff advise customers on which shoe to buy, and through its own website. UGG's sales are concentrated in autumn and winter, and UGG has 600 stores of its own. Hoka's design studio can release six new models a year. The studio's design time is fully booked to running products through 2027: no studio work on a new line can start before January 2028, and a new line takes 18 months from the day work on it starts (Exhibit 1).\n\nThe Deckers board meets in January 2026 to approve a one-time US$150 million investment. Management has put three options forward, with results measured in year 3 (2028):\n\n(a) Hoka international flagship stores and running-community events.\n\n(b) A Hoka everyday-wear push into broad lifestyle retail. It needs three new lifestyle models from the Hoka studio. Lifestyle retailers buy at half the shelf price, and Hoka pays them a promotion allowance.\n\n(c) UGG year-round footwear, designed by UGG's own team. A 2025 pilot in 40 of UGG's 600 stores, chosen by UGG's regional managers, raised sales in those stores by 18% over the year.\n\nEach division estimated what its option would deliver and how likely it is to deliver it (Exhibit 2). Hoka's team also warns that if running-store staff stop recommending Hoka, up to 5% of existing Hoka sales (US$112 million) would be lost. The CFO wants one clear allocation of the US$150 million, with a reason.",
+   "exhibits": [
+    {
+     "title": "Exhibit 1: Hoka capability audit (constructed for this exam)",
+     "columns": [
+      "Capability",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Deep-cushion midsole with rocker shape",
+       "Three of Hoka's four main rivals launched similar models in the last 24 months. Hoka's average price is US$140; no rival model has cut its price"
+      ],
+      [
+       "Recommendation by running-store staff",
+       "In a 2025 poll of 600 running-store staff, 46% named Hoka first for a customer new to cushioned shoes; the next brand got 12%"
+      ],
+      [
+       "Shelf space in specialty running stores",
+       "Hoka is in 1,400 stores; the largest rival is in 1,500"
+      ],
+      [
+       "Contract manufacturing and quality certification",
+       "Hoka and its main rivals use the same four factories; Hoka has no factory of its own"
+      ],
+      [
+       "Design studio output",
+       "Six new models a year; design time fully booked to running through 2027 (no work on a new line can start before January 2028); a new line takes 18 months from the day work starts"
+      ]
+     ]
+    },
+    {
+     "title": "Exhibit 2: The three options, divisional estimates for year 3 (2028) if all US$150M goes to that option (constructed for this exam)",
+     "columns": [
+      "",
+      "(a) Hoka flagships and events",
+      "(b) Hoka lifestyle retail push",
+      "(c) UGG year-round"
+     ],
+     "rows": [
+      [
+       "Price the buyer pays, per pair",
+       "US$140",
+       "US$140",
+       "not given"
+      ],
+      [
+       "Hoka's revenue per pair",
+       "US$140 (own stores and own site)",
+       "US$63 (US$70 wholesale price less US$7 promotion allowance)",
+       "not given"
+      ],
+      [
+       "Cost to make a pair",
+       "US$38",
+       "US$38",
+       "not given"
+      ],
+      [
+       "Selling cost per pair (stores, events, staff)",
+       "US$30",
+       "US$0 (the retailer bears it)",
+       "not given"
+      ],
+      [
+       "Extra pairs sold a year",
+       "2.0 million",
+       "10.0 million",
+       "not given"
+      ],
+      [
+       "Extra annual sales",
+       "US$280M",
+       "US$630M",
+       "US$420M"
+      ],
+      [
+       "Contribution margin on extra sales",
+       "see per-pair figures",
+       "see per-pair figures",
+       "46%"
+      ],
+      [
+       "Division's chance of reaching these figures",
+       "70%",
+       "45%",
+       "80%"
+      ],
+      [
+       "Hoka studio capacity needed",
+       "none",
+       "3 of the 6 yearly model slots",
+       "none (UGG's own team)"
+      ],
+      [
+       "Existing sales put at risk",
+       "none",
+       "up to 5% of Hoka sales (US$112M); Hoka's team puts a 40% chance on the loss; Hoka earns a 50% contribution margin on existing sales",
+       "none"
+      ]
+     ]
+    }
+   ],
+   "source": "Real figures: COMM401 - Hoka & ON In-Class Assignment - 2.pdf p.11 (Deckers FY2025 sales US$4.986bn, UGG US$2.531bn, Hoka US$2.233bn); COMM401 - Hoka & ON In-Class Assignment - 2.pdf p.4 (Hoka +23.6%; grew from trail/ultramarathon runners into everyday wear through Clifton; advantage rests on authenticity and distribution, not technology; biggest risk becoming a fashion brand with no performance reason to exist); COMM401 - Hoka & ON In-Class Assignment - 2.pdf p.8-9 (customers: core road, long-distance and trail runners, walkers, comfort-seekers, lifestyle buyers; Clifton introduced 2014); the same facts appear in COMM401 - Hoka & ON In-Class Assignment.pdf p.3 and p.9. Constructed for the exam: the US$150M decision and its date, options (a)-(c), Exhibit 1 and Exhibit 2, the poll, store counts, the pilot, factory and studio facts, per-pair economics, probabilities, margins, the US$112M risk (5% of 2.233bn). The US$222M of sales from other brands is 4,986 - 2,531 - 2,233. Concepts: Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.6-8, p.16 (VRIO: valuable and rare vs just valuable); Class 3 What is Strategy.pdf p.3 (fit, trade-offs); Class 10 You can't be good at everything.pdf p.3-4 (trade-offs).",
+   "inferred": false,
+   "questions": [
+    {
+     "id": "B3q1",
+     "points": 11,
+     "area": "I",
+     "prompt": "Hoka's CEO says: \"Our cushioning technology is our advantage.\" Do you agree? Using Exhibit 1, decide which of Hoka's capabilities are a genuine source of advantage and which are only needed to stay in the business, and say what Hoka's real internal constraint rules out. State the test you use and why it suits this case. (11 points)",
+     "concepts": [
+      {
+       "label": "States a test and shows cushioning fails it: valuable but rivals already have it (three of four)",
+       "any": [
+        "three of four",
+        "3 of 4",
+        "rivals",
+        "not rare",
+        "copied",
+        "copy",
+        "test"
+       ]
+      },
+      {
+       "label": "Genuine source: runner trust / store-staff recommendation (46% vs 12%)",
+       "any": [
+        "46%",
+        "12%",
+        "recommend",
+        "trust",
+        "credib"
+       ]
+      },
+      {
+       "label": "Why hard to copy: three rivals sell similar shoes, yet staff name Hoka first 46% vs 12%",
+       "any": [
+        "origin",
+        "earned",
+        "trail",
+        "ultramarathon",
+        "history",
+        "similar",
+        "copy",
+        "46%"
+       ]
+      },
+      {
+       "label": "Must-haves: shelf space (1,400 vs 1,500) and shared contract factories; stocked is not recommended",
+       "any": [
+        "1,400",
+        "1,500",
+        "shelf",
+        "factor",
+        "must-have",
+        "stocked"
+       ]
+      },
+      {
+       "label": "Constraint: studio six slots, booked through 2027, 18 months per line; rules out (b) as proposed",
+       "any": [
+        "six",
+        "studio",
+        "slot",
+        "18 months",
+        "booked",
+        "(b)",
+        "2029"
+       ]
+      }
+     ],
+     "model": "I test each capability: do rivals already have it, and can they copy it? Cushioning fails: three of four rivals launched deep-cushion models within 24 months, so the CEO is wrong. The genuine source is runner trust: 46% of 600 running-store staff name Hoka first against 12% for the next brand. No rival is close, even though three rivals now sell similar shoes, so the edge does not come from the shoe and a rival cannot get it by copying the shoe. Shelf space (1,400 stores against a rival's 1,500) and contract manufacturing (the same four factories) are must-haves: being stocked is not being recommended. The real constraint is the design studio: six slots a year, booked to running through 2027, 18 months per new line. It rules out (b) as proposed: three lifestyle models either take half the running pipeline now, or wait until 2028 and arrive in mid-2029, after year 3.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "States a test for a genuine advantage (e.g. rivals do not have it and cannot copy it) and shows cushioning fails it with the three-of-four-rivals fact"
+      },
+      {
+       "pts": 3,
+       "text": "Names runner trust / staff recommendation as the genuine source with the 46% vs 12% evidence (2), and a hard-to-copy reason that names a case fact (e.g. rivals sell similar shoes yet are far behind) (1)"
+      },
+      {
+       "pts": 2,
+       "text": "Classes shelf space and contract manufacturing as must-haves, with 1,400 vs 1,500 or the shared factories"
+      },
+      {
+       "pts": 1,
+       "text": "Separates being stocked from being recommended"
+      },
+      {
+       "pts": 3,
+       "text": "Names the studio (six slots, booked through 2027, 18 months) as the real constraint (1) and says what it rules out: (b) as proposed, because three models cost half the running pipeline or arrive after year 3 (2)"
+      }
+     ],
+     "fullMark": "Top marks need a stated test, the poll evidence used to show why only trust is an edge, and the studio constraint tied to what it rules out (running pipeline or timing), not just named."
+    },
+    {
+     "id": "B3q2",
+     "points": 10,
+     "area": "V",
+     "prompt": "For options (a) and (b), explain how each creates value for buyers, how much of that value Hoka captures, and what would keep those buyers with Hoka rather than a rival. Use Exhibit 2 and show your work for Hoka's contribution per pair and in total. Then say which option puts Hoka's source of advantage at greater risk. (10 points)",
+     "concepts": [
+      {
+       "label": "Value for runners in (a): fitting, events and flagships build trust with core runners",
+       "any": [
+        "runner",
+        "community",
+        "flagship",
+        "trust",
+        "event"
+       ]
+      },
+      {
+       "label": "Value for everyday buyers in (b): comfort, reached where they already shop",
+       "any": [
+        "everyday",
+        "comfort",
+        "lifestyle",
+        "reach",
+        "retailer"
+       ]
+      },
+      {
+       "label": "(a) 140-38-30 = US$72 a pair; 2.0M x 72 = US$144M",
+       "any": [
+        "72",
+        "144"
+       ]
+      },
+      {
+       "label": "(b) 63-38 = US$25 a pair; 10M x 25 = US$250M",
+       "any": [
+        "25",
+        "250",
+        "63"
+       ]
+      },
+      {
+       "label": "Capture: about 51% of shelf price in (a), 18% in (b); retailer keeps US$77",
+       "any": [
+        "51%",
+        "18%",
+        "retailer",
+        "77",
+        "capture"
+       ]
+      },
+      {
+       "label": "What keeps buyers: trust in (a); in (b) the retailer controls the shelf and can swap brands",
+       "any": [
+        "keep",
+        "switch",
+        "swap",
+        "loyal",
+        "retailer",
+        "shelf"
+       ]
+      }
+     ],
+     "model": "Option (a) creates value for runners, who already trust Hoka, through fittings, events and flagships; Hoka keeps the whole US$140. Contribution is 140 - 38 - 30 = US$72 a pair (51% of price); 2.0M pairs give US$144M. Option (b) creates value for everyday comfort-seekers by putting Hoka where they shop. Hoka's revenue is 70 - 7 = US$63, so contribution is 63 - 38 = US$25 a pair (18%); 10M pairs give US$250M. (b) is larger in total, but Hoka captures about a third as much per pair and the retailer keeps US$77. What keeps buyers: in (a), staff and event trust (46% vs 12%); in (b) the retailer chooses the shelf and can swap brands, so nothing holds the buyer. (b) risks the advantage more: three studio slots and up to US$112M of existing sales.",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Explains how each option creates value for a different buyer (runners vs everyday comfort-seekers) with a mechanism, e.g. (b) reaches buyers where they already shop at no selling cost to Hoka"
+      },
+      {
+       "pts": 3,
+       "text": "Correct arithmetic shown, 1 pt each: (a) 72 per pair; (b) 25 per pair; both totals (144M and 250M)"
+      },
+      {
+       "pts": 2,
+       "text": "Compares how much Hoka captures (about 51% vs 18% of shelf price, or 72 vs 25 per pair) and who keeps the rest (the retailer, US$77 of US$140 in (b))"
+      },
+      {
+       "pts": 2,
+       "text": "Says what keeps buyers with Hoka in each option, from case facts (staff trust and direct sales in (a); retailer control of the shelf in (b))"
+      },
+      {
+       "pts": 1,
+       "text": "Names (b) as the greater risk to the advantage with a mechanism from the case (studio slots from running, non-runner buyers, existing sales at risk)"
+      }
+     ],
+     "fullMark": "Top marks need correct arithmetic, the point that (b)'s larger total comes from volume captured at about a third of the rate per pair, and a reason buyers stay in (a) that is not available in (b)."
+    },
+    {
+     "id": "B3q3",
+     "points": 12,
+     "area": "R",
+     "prompt": "Recommend how to allocate the US$150 million: all to one option, or a split (assume each option's results scale in proportion to the money it gets). Show the comparison you rely on, and say how you treat each division's chance of reaching its figures. State the strongest objection to your recommendation and answer it, name the one assumption it depends on most, and say what evidence would change your mind. (12 points)",
+     "concepts": [
+      {
+       "label": "Commits to an allocation with amounts",
+       "any": [
+        "$150",
+        "all",
+        "split",
+        "million",
+        "(c)",
+        "(a)"
+       ]
+      },
+      {
+       "label": "Comparison from Exhibit 2 on one basis: (a) 100.8, (b) 112.5 less 22.4 = 90.1, (c) 154.6; or per dollar 0.67 / 0.60 / 1.03",
+       "any": [
+        "100.8",
+        "112.5",
+        "90.1",
+        "154",
+        "22.4",
+        "expected",
+        "probab",
+        "per dollar"
+       ]
+      },
+      {
+       "label": "Uses the studio constraint and the risk to existing sales against (b)",
+       "any": [
+        "studio",
+        "slot",
+        "112",
+        "risk"
+       ]
+      },
+      {
+       "label": "Strongest objection answered, a different risk from the assumption (e.g. starving Hoka, the growth engine)",
+       "any": [
+        "objection",
+        "23.6",
+        "growth",
+        "starv",
+        "engine"
+       ]
+      },
+      {
+       "label": "Assumption that can be tested (pilot stores represent all stores; division chance holds)",
+       "any": [
+        "assum",
+        "80%",
+        "pilot",
+        "40 stores",
+        "represent",
+        "estimate"
+       ]
+      },
+      {
+       "label": "Evidence that would change the view with a threshold and direction",
+       "any": [
+        "change",
+        "evidence",
+        "wider test",
+        "lift",
+        "11%",
+        "poll",
+        "sell-through"
+       ]
+      }
+     ],
+     "model": "Commit: all US$150M to (c). Probability-weighted contribution: (a) 0.70 x 144 = 100.8; (b) 0.45 x 250 = 112.5, less expected loss on existing sales 0.40 x 112 x 0.50 = 22.4, so 90.1; (c) 0.80 x (420 x 46% = 193.2) = 154.6. Per dollar: 0.67, 0.60, 1.03. (b) also needs three studio slots. Objection: this starves Hoka, growing 23.6%, and the runner trust behind it. Answer: Hoka grows without this money, and (a) adds only 100.8 against 154.6. Assumption: the 40 pilot stores, chosen by UGG's managers, represent the whole chain. Change my mind: a wider test in randomly chosen stores that points to (c) sales below about US$274M (100.8 / (0.80 x 0.46)), or a chance of success below 52%; then the money goes to (a).",
+     "rubric": [
+      {
+       "pts": 2,
+       "text": "Commits to a clear allocation with amounts (any defensible allocation, including a split) and a stated reason"
+      },
+      {
+       "pts": 4,
+       "text": "Comparison correct and on one basis: probability-weighted contribution (a) 100.8, (b) 112.5 (less the expected loss of 22.4 if netted: 90.1), (c) 154.6, or another stated metric computed correctly. If the at-risk sales are netted off, loss and gain must be both expected or both maximum"
+      },
+      {
+       "pts": 1,
+       "text": "Uses the studio constraint or the risk to existing sales against (b)"
+      },
+      {
+       "pts": 2,
+       "text": "Names the strongest objection to their own recommendation and answers it with a case fact. If it is the same point as the assumption, award only one of the two lines"
+      },
+      {
+       "pts": 1,
+       "text": "Names one specific, testable assumption (e.g. pilot stores represent all stores, a division's chance figure, incremental sales)"
+      },
+      {
+       "pts": 2,
+       "text": "States evidence that would change the view with a measurable threshold or named data (e.g. (c) sales below about $274M; chance below 52%; repeat staff poll) and which way the money moves"
+      }
+     ],
+     "fullMark": "Top marks need one consistent basis for all three options, an objection that is a different risk from the assumption, and a threshold that would move the money (break-even, not 'more evidence')."
+    }
+   ]
+  }
+ ]
+}

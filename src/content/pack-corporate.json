@@ -1,0 +1,3816 @@
+{
+ "lessons": [
+  {
+   "id": "first-mover-advantage",
+   "title": "First-mover advantage: real or just a head start?",
+   "lecture": "Class 6 Competitive Dynamics",
+   "areas": [
+    "E",
+    "V"
+   ],
+   "source": "Class 6 Competitive Dynamics.pdf p.12-28",
+   "summary": "Tells you whether a rival's or your own lead will protect profit, or only looks like it does.",
+   "explain": [
+    "Being first does not mean you have an advantage. Many firms look ahead only because they are the only player so far. Always ask first: does being first really help here?",
+    "Second movers can win. The first mover pays to educate customers, solve regulation and build the ecosystem. The second mover learns from its mistakes and enters at lower cost.",
+    "Lead time, first access to suppliers and a large user base are not automatic advantages. If suppliers are standard, a later entrant gets the same terms. A unique supplier may even welcome more buyers.",
+    "A true first-mover advantage must do two things. (1) It buffers you from better or cheaper rivals. (2) It does not cost you your profit. Better terms given just to block rivals are not an advantage.",
+    "Three common real sources: a learning curve (some knowledge must stay tacit), true network effects (the product itself is worth more because others use it), and switching costs that come from value, not from fees."
+   ],
+   "example": "Messaging apps (slide 25): users would all gain from moving to a better app together, but each user is worse off if they switch alone. So iMessage is still more widely used than WeChat or WhatsApp in the US and Canada. That is a true network effect: it protects against a better product.",
+   "useWhen": "A case says a firm is first, has the most users, or has locked up suppliers, and asks if that lead will last against a specific rival.",
+   "trap": "Counting lead time, user numbers or contract fees as an advantage without asking what stops a better or cheaper rival.",
+   "emphasis": [
+    {
+     "text": "Being first mover does not mean there is any advantage.",
+     "source": "Class 6 Competitive Dynamics.pdf p.12"
+    },
+    {
+     "text": "Common pitfalls: 1. Overlook second-mover advantage. 2. Common misperceptions about what first-mover advantage actually means.",
+     "source": "Class 6 Competitive Dynamics.pdf p.12"
+    },
+    {
+     "text": "Two criteria: must buffer first-mover from price and/or quality-based competition; first-mover does not have to give up profitability for it.",
+     "source": "Class 6 Competitive Dynamics.pdf p.18-19"
+    },
+    {
+     "text": "Common pitfall: there are no network effects if there is no user-generated content or experience.",
+     "source": "Class 6 Competitive Dynamics.pdf p.17"
+    },
+    {
+     "text": "Always possible for a company to arbitrarily create switching costs (early termination fees, non-interchangeable parts, long forms). These do not create true first-mover advantage.",
+     "source": "Class 6 Competitive Dynamics.pdf p.27"
+    },
+    {
+     "text": "Some part of the underlying knowledge must remain tacit for the learning curve to provide first-mover advantage.",
+     "source": "Class 6 Competitive Dynamics.pdf p.22"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "competitive-end-game",
+   "title": "Copycats and the end-game: should you play this game?",
+   "lecture": "Class 6 Competitive Dynamics",
+   "areas": [
+    "E",
+    "R",
+    "F"
+   ],
+   "source": "Class 6 Competitive Dynamics.pdf p.4-11, p.29-42, p.43-72",
+   "summary": "Predicts whether competition will wipe out profit, before you commit to the market.",
+   "explain": [
+    "The threat is not only incumbents. Copycat entrepreneurs are free to invest in any capability, because they carry no old capabilities. Different firms may take different routes, but they face the same basic challenges.",
+    "Ask what the end-game is: one winner, many winners, or none? Game theory says that if you know the rules of the game you can predict the end-game. The first strategic decision is not the first move; it is which game to play.",
+    "Profit-eroding rivalry is likely when customer needs are the same (a race to the bottom), and when the capability has broad scope. With broad scope, one capability serves many products, so copycats converge on the same markets.",
+    "Three questions: Is my wedge different from incumbents? Does it have a first-mover advantage against copycats? Is it broad or narrow in scope? If broad, a strong first-mover advantage matters even more.",
+    "Always run profit analysis with competition in it. Plans built from today's margins and no rivals look good in hindsight only after the damage."
+   ],
+   "example": "Online pet supply (slides 43-72): store margins were 37-43%, so founders expected profit at about $250M revenue. They did not model several rivals spending $300-400M against each other. Pets.com was liquidated; Petstore.com and Petopia were bought. Same capabilities, little room to differ: the new model removed room for differentiation.",
+   "useWhen": "A case shows several new entrants chasing the same attractive market, or a plan whose profit relies on today's margins with no rival response.",
+   "trap": "Using today's industry margins as proof of future profit, and forgetting that attractive margins attract copycats who can invest in the same things.",
+   "emphasis": [
+    {
+     "text": "The first strategic decision is not the first move within the game; it's the choice of which game to play.",
+     "source": "Class 6 Competitive Dynamics.pdf p.10"
+    },
+    {
+     "text": "Two questions: Is your business model characterized by strong first-mover advantages? What is the nature of the end-game implied by your model?",
+     "source": "Class 6 Competitive Dynamics.pdf p.6"
+    },
+    {
+     "text": "Business model with broad scope: more potential to scale (tactical), less room for differentiation from copycats (strategic).",
+     "source": "Class 6 Competitive Dynamics.pdf p.34"
+    },
+    {
+     "text": "If broad in scope, more important for there to be strong first-mover advantage.",
+     "source": "Class 6 Competitive Dynamics.pdf p.42"
+    },
+    {
+     "text": "Competitive dynamics are easy to see in hindsight but may be difficult to recognize at the time.",
+     "source": "Class 6 Competitive Dynamics.pdf p.69"
+    },
+    {
+     "text": "New technologies often enable game-changing business models, but this does not necessarily mean higher profitability for firms.",
+     "source": "Class 6 Competitive Dynamics.pdf p.72"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "implementation-barriers-change",
+   "title": "Why strategy fails in action: barriers, scorecard and Kotter's steps",
+   "lecture": "Class 7 Implementing Strategic Change eHarmony",
+   "areas": [
+    "F",
+    "R"
+   ],
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.2-11, p.16-18",
+   "summary": "Finds why a good plan is not happening, and what to do first to make it happen.",
+   "explain": [
+    "Implementation is action: turning broad initiatives into clear everyday actions, and building systems so people take them. Many strategies fail because they do not turn into a clear set of measurable goals.",
+    "Barriers when forming strategy: unclear priorities and activities, and no specific action plans, deadlines or timing.",
+    "Barriers when executing: key decision makers do not see the need for change; managers at every level are unmotivated and act late; resources are limited; nobody develops success measures to track progress.",
+    "A balanced scorecard measures four areas: financial results, customers, internal business processes, and learning and growth. Start by linking each measure to the strategy.",
+    "Kotter's 8 steps: establish urgency; form a powerful guiding coalition; create a vision; communicate it; empower others (remove obstacles); plan short-term wins; consolidate improvements; institutionalize new approaches."
+   ],
+   "example": "Capsim scorecard (slide 11): Financial (stock price, profits, leverage); Internal business process (contribution margin, plant utilization, days of working capital, stock-out costs); Customer (buying criteria, awareness, accessibility, product count); Learning and growth (employee productivity, TQM items). One total score replaces guesses.",
+   "useWhen": "A case says the plan is good but results do not follow: no owners, managers do not act, leaders deny a problem, or nobody can say whether it works.",
+   "trap": "Listing every barrier or all 8 steps. On the exam, pick the one barrier the case facts prove, and the one step that has to come first.",
+   "emphasis": [
+    {
+     "text": "Our objectives: understand the barriers in implementing strategy; understand financial analysis to analyze challenges and design strategy; design a strategic change effort.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.2"
+    },
+    {
+     "text": "Many strategies fail because they do not translate into a clear set of measurable goals.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.4"
+    },
+    {
+     "text": "How can you tell whether your strategy works? How do you measure the strategy implementation process?",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.7"
+    },
+    {
+     "text": "A balanced scorecard measures four broad areas: financial results, customer goals, internal business processes, learning and growth.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.8"
+    },
+    {
+     "text": "Begin by linking measurements to strategy.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.9"
+    },
+    {
+     "text": "Step 1: Establish urgency. Need aggressive cooperation of many people.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.16"
+    },
+    {
+     "text": "Obstacles to change should be removed, including systems and structures.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.17"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "financial-diagnosis",
+   "title": "Reading the financials: sign versus cause",
+   "lecture": "Class 7 Implementing Strategic Change eHarmony; Class 11 Blue Ocean Strategy Trader Joe's",
+   "areas": [
+    "F",
+    "V",
+    "P"
+   ],
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.12-14; Class 11 Blue Ocean Strategy Trader Joe's.pdf p.6-9",
+   "summary": "Shows how to use ROIC, margins, cash flow and DuPont to find the cause of trouble and to read a firm's strategy.",
+   "explain": [
+    "Choose measures that fit the strategy and its intended result, and watch trends over time. Three groups: shareholder measures (share value, capital use, ESG), internal operating measures, and stakeholder measures.",
+    "For capital use (ROE, ROA, ROIC), ROIC is recommended, especially in capital-intensive industries. Profit up is not enough if the capital used grew faster.",
+    "Internal operating measures: contribution margins (gross and net), cash flow, and inventory analysis. These can show trouble before profit does.",
+    "DuPont splits ROE into profit margin, asset turns and leverage. A differentiator earns through high margins and a higher cost structure (Whole Foods). A cost leader earns through volume and asset turns, with low margins and low SG&A (Kroger).",
+    "Falling revenue or profit is a sign. The cause sits in margin, costs, inventory, cash, or the strategy. Read the numbers for an argument."
+   ],
+   "example": "Grocery DuPont (Class 11): Whole Foods competes as a differentiator, earning profit from higher margins and a higher cost structure. Kroger competes as a cost leader, earning profit from high sales volume and high asset turns, with very low margins and the lowest SG&A. The numbers reveal the strategy.",
+   "useWhen": "A case gives financial exhibits and asks why a firm is in trouble, or which strategy a firm is following.",
+   "trap": "Naming the headline number (falling revenue, low margin) as the cause, or judging a cost leader by gross margin.",
+   "emphasis": [
+    {
+     "text": "In strategy, we are interested in tailoring performance to the type of strategy and its intended result.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.12"
+    },
+    {
+     "text": "ROIC is recommended among these, especially in capital-intensive industries.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.13"
+    },
+    {
+     "text": "Internal operations measures: contribution margins (gross and net), cash flow, inventory analysis.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.14"
+    },
+    {
+     "text": "Whole Foods is competing as a differentiator; Kroger is competing as a cost leader.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.8"
+    },
+    {
+     "text": "Financial analysis can be a tool to identify strategy.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.33"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "eharmony-decision",
+   "title": "The eHarmony assignment: customer, alternatives, matrix, strongest objection",
+   "lecture": "Class 7 Implementing Strategic Change eHarmony",
+   "areas": [
+    "R",
+    "F",
+    "P",
+    "V"
+   ],
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.19-33; D2L Assignments.md (eHarmony 2026 in-class assignment)",
+   "summary": "Shows the exact answer sequence the professor called practice for the exam: who the customer is, three alternatives, criteria, and the strongest objection with its assumption and evidence.",
+   "explain": [
+    "The in-class assignment has four parts. A: who is the customer now? Describe the original customer and the customer now in 2 sentences. B: design 3 strategic alternatives, each in 1 sentence: the move, the target customer, and what the firm gives up.",
+    "C: evaluate which alternative fits best using 3 or 4 criteria and a decision matrix. D: state the strongest argument against your recommendation and respond: name the assumption and what evidence would change your mind. Then swap teams; the other team gives its strongest objection in 1-2 sentences.",
+    "The professor called this practice for the exam. Use only the case and the handout, no outside research. Every alternative must be supported by case facts.",
+    "The segment questions are the thinking behind A-C: What differentiates eHarmony? Is the marriage-minded segment good? If so, why did others not start there? What did the shorter questionnaire cost? Why do rivals not imitate it? Is the copycat Chemistry a threat? People find spouses through a market ('bar'), an activity, or brokerage by friends.",
+    "Takeaways: social failures give rise to market opportunities; synergies in capabilities are key to competitive advantage; trade-offs protect you from competitors until competitors copy everything; inimitability is the key to keeping an advantage but is hard to achieve."
+   ],
+   "example": "Slide 23: people meet through work or school 33%, family and friends 34%, clubs and bars 13%, the internet 4%. Slide 24 groups the ways into three categories: market 'bar', activity, brokerage. The slides then ask why eHarmony picked the marriage-minded segment, and why rivals did not.",
+   "useWhen": "The case describes a firm whose customers have changed, and asks you to choose among options, justify with criteria, and defend against an objection.",
+   "trap": "Three alternatives that are really one move with different sizes, criteria that all options score the same, or an objection too weak to hurt the recommendation.",
+   "emphasis": [
+    {
+     "text": "Part A: Who is the customer now? Describe original customer and customer now in just 2 sentences.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32"
+    },
+    {
+     "text": "Part B: Design 3 strategic alternatives (each in 1 sentence): the move, the target customer, and what the firm may give up.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32"
+    },
+    {
+     "text": "Part C: Evaluate which alternative offers the best fit using 3 or 4 criteria. Support with a decision matrix.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32"
+    },
+    {
+     "text": "Part D: Address the uncertainty. State the strongest argument against your recommendation and respond (name assumption and identify what evidence would cause you to change your mind).",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32"
+    },
+    {
+     "text": "Is eHarmony's marriage-minded segment a good segment to compete in? If this is such a good segment, why didn't on-line dating companies start here?",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.27"
+    },
+    {
+     "text": "If eHarmony's approach is a smart idea, why aren't competitors imitating this?",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.30"
+    },
+    {
+     "text": "Inimitability is the key to retaining competitive advantage, but hard to achieve.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.33"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "added-value-ikea",
+   "title": "Added value: what you add decides what you can capture (IKEA)",
+   "lecture": "Class 8 Creating Strategy- Deliberate and Emergent",
+   "areas": [
+    "V",
+    "I"
+   ],
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.2-10, p.14-28",
+   "summary": "Tells you how much of the value a firm creates it can keep, and how a firm creates new value by reconfiguring a system.",
+   "explain": [
+    "Added value has a precise meaning, not a vision statement: the best outcome with you in the coalition minus the best outcome without you. It sets the upper bound on how much you can capture.",
+    "Others do not stand still. If you take more than you add (buy from one party, add a markup, sell to another), they look for creative arrangements to cut you out. Test: imagine you are a middleman. How easy is it to cut you out? The easier, the less profit you can keep.",
+    "IKEA's added value goes beyond low prices for self-assembly. The furniture system had many designs, no standard parts, a decentralised supply chain and forecasting errors that caused excess stock and stock-outs. No single firm found fixing it worth the cost.",
+    "IKEA reconfigured the value chain: standard components across designs, central procurement, in-house designers, designs optimised for shipping and storage. The surplus is shared with end users (lower, predictable prices) and suppliers (volume, scale).",
+    "A threat can be an opportunity. If rivals can copy what you make, ask what unique capability you could sell to them instead (the 'secret sauce')."
+   ],
+   "example": "Slide 16-22: furniture makers each sold many different designs with no standard parts. Errors in forecasting rippled through the system, causing both excess stock and stock-outs. IKEA took on the fixed cost of standard components, central procurement and shipping-friendly designs, and shared the savings with customers and suppliers.",
+   "useWhen": "A case asks who captures the value a firm creates, or how easy it is to cut a business out of its chain, or what a firm's real contribution is.",
+   "trap": "Saying a firm's advantage is 'low price' or 'customer labour'. The point is the new arrangement of the whole system and who can be cut out.",
+   "emphasis": [
+    {
+     "text": "Added-value determines the upper bound on how much you are able to capture.",
+     "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.5"
+    },
+    {
+     "text": "If you attempt to capture more value than you add, they will look for creative economic arrangements to cut you out.",
+     "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.6"
+    },
+    {
+     "text": "What is Ikea's unique added value? Hint: goes beyond just low prices in return for doing your own assembly.",
+     "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.14"
+    },
+    {
+     "text": "Added value comes from reconfiguring economic relationships: added capabilities, reduce waste in the broader system.",
+     "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.22"
+    },
+    {
+     "text": "Imagine your business as a middleman in the value chain. How easy is it to cut out the middleman? The easier it is, the less profitable it is likely to be.",
+     "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.27"
+    },
+    {
+     "text": "Threats can be opportunities.",
+     "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.28"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "diversification-value",
+   "title": "Diversification: when is a business worth more inside the firm?",
+   "lecture": "Class 9 Diversification & Vertical Integration",
+   "areas": [
+    "P",
+    "V"
+   ],
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.5-9, p.13-20, p.41-47",
+   "summary": "Decides which businesses a firm should be in and where the next dollar should go.",
+   "explain": [
+    "Corporate strategy is where to compete. Its goal is a corporate advantage: the whole should add up to more than the sum of the business units. Business strategy is how to compete inside a segment.",
+    "The test: is each business better off inside the firm than as a stand-alone, or with another owner? The corporation must add value over and above what the business could earn by itself, through a specific link.",
+    "Two ways to create the link. Push down cost: scope economies from sharing activities or resources (must save more than the coordination costs). Push up willingness to pay: cross-selling, bundles, hybrid solutions, one-stop shop (must create more value than the coordination costs).",
+    "Weak reasons: an attractive market, risk reduction, tax or anti-trust rules, low performance in the core, uncertain cash flows, and growth that raises pay. These can grow the firm without creating value.",
+    "Why efforts fail: illusory synergies (Quaker-Snapple), complex integration, coordination costs, and shared control of common resources. Limits: coordination costs can outstrip gains, and synergies can be too distant. Divestiture is often good for performance."
+   ],
+   "example": "Disney (slides 29-47): characters created by movies are a shared resource that feeds stores, parks, cruises and licensing. The takeaway: the corporation must add value over and above what the businesses could earn alone, and Disney does not seem to fit adult-focused material.",
+   "useWhen": "A case offers new businesses to enter, keep or sell, and the data suggest a 'growth' or 'attractive market' story.",
+   "trap": "Diversifying because a market is attractive or growing, without asking what the firm adds to that business that nobody else could.",
+   "emphasis": [
+    {
+     "text": "Corporate strategy should make the corporate whole add up to more than the sum of its business-unit parts (corporate advantage).",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.7"
+    },
+    {
+     "text": "Savings must exceed coordination costs; created value must exceed coordination costs.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.13"
+    },
+    {
+     "text": "Why many diversification efforts fail: illusory synergies, complexity of integration, coordination costs, sharing of control.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.19"
+    },
+    {
+     "text": "Justified? 1) Better off 2) Best alternative: equivalent portfolio of stand-alone firms.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.20"
+    },
+    {
+     "text": "The corporation must add value over and above what businesses could earn by themselves.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.46"
+    },
+    {
+     "text": "In one sentence: is it worth more inside Disney than it would be on its own or with another owner? Name the specific link.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.47"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "vertical-integration",
+   "title": "Make or buy: vertical integration and its alternatives",
+   "lecture": "Class 9 Diversification & Vertical Integration",
+   "areas": [
+    "P",
+    "I"
+   ],
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.7, p.22-28",
+   "summary": "Decides which activities to keep in-house and which to buy.",
+   "explain": [
+    "Vertical integration is the make-or-buy decision: which functions stay in-house and which are outsourced. Ask whether a supplier can provide the function at lower cost or higher quality than you can.",
+    "Backward integration (into suppliers) assures supply and protects against price increases. Forward integration (into distribution) assures distribution, captures additional profit beyond activity costs, and gives control of brand and marketing.",
+    "Advantages: entry barriers, safe investment in highly specific assets (avoids hold-up), assured supply and channels, quality control, better scheduling, protected know-how.",
+    "Disadvantages: internal suppliers are not under market discipline; ties to obsolete technology; less flexibility when technology or demand changes; higher coordination, communication and control costs.",
+    "There is a middle path: long-term contracts and alliances capture many benefits without the bureaucratic costs. Choose the market when you need flexibility and discipline; choose the firm when you need control, complex coordination, or when hold-up is likely."
+   ],
+   "example": "Starbucks (slide 22): beans bought directly from growers, its own roasting plants, distribution, its own stores, and goods for supermarkets. It kept acquiring suppliers and competitors (Coffee Connection 1994, Tazo 1999, Teavana 2012).",
+   "useWhen": "A case describes a dependency on a supplier or distributor, or a firm deciding whether to build or buy a part of its chain.",
+   "trap": "Integrating because the distributor or supplier shows a large margin. Margins on paper include the cost of doing the activity, and a firm must be able to run it.",
+   "emphasis": [
+    {
+     "text": "Vertical integration: make or buy. Which function should be kept in-house, which outsourced?",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.7"
+    },
+    {
+     "text": "Ask: are these activities best housed inside the firm, or with external suppliers/buyers? (Transaction cost theory)",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.23"
+    },
+    {
+     "text": "Integration is costly: coordination, collaboration, opportunity and agency costs.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.24"
+    },
+    {
+     "text": "Strategic alliances and long-term contracting seek to capture the benefits of VI while avoiding the bureaucratic costs.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.27"
+    },
+    {
+     "text": "Disadvantages: internal suppliers not subject to market forces; tied to obsolete technology; lack of strategic flexibility.",
+     "source": "Class 9 Diversification & Vertical Integration.pdf p.26"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "blue-ocean",
+   "title": "Blue ocean: value innovation, not extra features",
+   "lecture": "Class 11 Blue Ocean Strategy Trader Joe's",
+   "areas": [
+    "V",
+    "E"
+   ],
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.15-33",
+   "summary": "Tells you if a move creates new demand and avoids rivals, or just competes harder in the same market.",
+   "explain": [
+    "Red ocean strategy: choose low cost or differentiation, compete in an existing market with existing demand, make the value-cost trade-off, and try to beat rivals. Blue ocean: create a new market space and reach non-users.",
+    "Four actions. Eliminate: factors whose removal does not affect utility and cuts cost. Reduce: factors well below the industry standard. Raise: factors that increase buyer and non-user utility. Create: factors the industry has never offered.",
+    "Value innovation lifts buyer value and lowers cost together. Cost falls by eliminating and reducing; buyer value rises by raising and creating. It lets you not only beat rivals but avoid them.",
+    "Common misconceptions: blue ocean is not technology-driven (it often recombines existing tech), not only for small firms, and not stealing existing customers (it reaches non-users with a different set of activities). It still has trade-offs, but shifts the frontier. The usual order is utility, then price, then cost.",
+    "Trader Joe's creates advantage through a unique set of activities with trade-offs: it cannot be your only grocery store. Rivals do not copy it because the trade-offs are expensive. The value stick shows how much stays with the customer, the firm, and suppliers."
+   ],
+   "example": "Cirque du Soleil (slide 22): Eliminate animal shows, star performers and multiple arenas. Reduce fun and humor, thrill and danger. Raise the unique venue and tent comfort. Create a theme and story line, and artistic music and dance. It lowered cost and raised value for a new audience of adults and corporate clients.",
+   "useWhen": "A case claims a new market, or a firm that adds features and raises prices, and asks if it is really a blue ocean or just a better red-ocean move.",
+   "trap": "Calling it blue ocean when the firm only adds features for the same customers at higher cost, or when it takes customers from rivals with a lower price.",
+   "emphasis": [
+    {
+     "text": "Red ocean: compete in existing market space with existing demand, to beat the competition.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.17"
+    },
+    {
+     "text": "Eliminate: factors whose removal does not impact utility and improves cost. Reduce: factors well below the industry's standard. Raise. Create.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.20"
+    },
+    {
+     "text": "Not only beat rivals, but avoid rivals. VI: helps beat rivals AND avoid rivals via new markets.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.23"
+    },
+    {
+     "text": "Value innovation: cost savings by eliminating and reducing; buyer value lifted by raising and creating.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.24"
+    },
+    {
+     "text": "Misconceptions: ...is technology driven? NO. ...is for small/young firms? NO. ...is stealing existing customers? NO: reaching non-users with a different set of activities.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.25"
+    },
+    {
+     "text": "Why doesn't Trader Joe's take over the world / why don't rivals copy it? Tradeoffs: activities are tailored for a certain market and they are expensive.",
+     "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.33"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "global-strategy",
+   "title": "Going global: does the advantage travel? (Walmart)",
+   "lecture": "Class 12 Global Strategy",
+   "areas": [
+    "E",
+    "P",
+    "I"
+   ],
+   "source": "Class 12 Global Strategy.pdf p.12-14, p.26-47",
+   "summary": "Judges whether a home advantage will work abroad, which entry mode to use, and what distance hurts which industry.",
+   "explain": [
+    "Reasons to go global: larger market and growth, low-cost inputs, new competencies and location economies. Reasons not to: cost of unfamiliar terrain, cost of coordinating across distance, rising wages, weak IP protection, and geopolitical risk.",
+    "Four international strategies. Multidomestic: local responsiveness over standardization. Global: standardization and economies of scale over local responsiveness. Arbitrage: use country comparative advantages (unique resources or low cost). Transnational: a combination of multidomestic and global.",
+    "A home advantage may rest on local conditions. Walmart's advantage (scale, low prices, bargaining with suppliers, logistics) needs suppliers, easy transport, no powerful intermediaries, consumers with cars, and no regulatory barriers. Where these held (Mexico, Canada) it worked. Where customers, suppliers or rules differed (Brazil, Germany, Korea, Japan) it failed.",
+    "CAGE shows why: Cultural, Administrative, Geographic and Economic distance. Each hurts different industries. Retail failed on culture (Germany staff and the morning cheer), rules (below-cost pricing laws), geography (scattered stores), and economics (credit habits in Brazil).",
+    "Mode of entry matters: entering alone is hard; acquisitions and joint ventures with strong players help where scale matters; greenfield suits emerging, fragmented markets; acquisitions and partnerships suit mature markets with strong players. Walmart bought players with under 3% share in Germany and few stores in Korea."
+   ],
+   "example": "Walmart in Mexico (slide 30): customers liked the organized 'American way' of shopping; it partnered with a domestic trucking firm and with Cifra, the strongest domestic retailer; NAFTA investment helped distribution. In Germany it bought players with under 3% share, faced price-sensitive customers loyal to German chains, and powerful suppliers.",
+   "useWhen": "A case has a firm that is strong at home entering a new country, and asks why it might fail, how to enter, or which distance matters.",
+   "trap": "Assuming a strong home advantage will work anywhere, or choosing greenfield or small acquisitions in a market with strong, mature rivals.",
+   "emphasis": [
+    {
+     "text": "Strong success domestically does not mean strong success abroad.",
+     "source": "Class 12 Global Strategy.pdf p.46"
+    },
+    {
+     "text": "Every country had different consumer purchasing habits. Walmart was only successful when customers were similar or when it partnered with / acquired stores attuned to local preferences.",
+     "source": "Class 12 Global Strategy.pdf p.46"
+    },
+    {
+     "text": "High bargaining power with suppliers and economies of scale are NECESSARY for Walmart to provide EDLP.",
+     "source": "Class 12 Global Strategy.pdf p.46"
+    },
+    {
+     "text": "Modes of entry can explain success or failure in expanding internationally. Acquisitions or JVs with strong players are important in industries where scale is critical; greenfield is better for emerging and fragmented markets.",
+     "source": "Class 12 Global Strategy.pdf p.47"
+    },
+    {
+     "text": "Part 1: Identify the single biggest strategic mistake Walmart made at entry; name the routine and the local condition it collided with; could Walmart have known?",
+     "source": "Class 12 Global Strategy.pdf p.34"
+    },
+    {
+     "text": "Did Walmart dominate in Canada because it had a clever strategy or because its main rival, Zeller's, had a strategy that failed?",
+     "source": "Class 12 Global Strategy.pdf p.45"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "forecasting-capsim",
+   "title": "Forecasting demand: survey scores, competitors and a range",
+   "lecture": "Forecasting methods",
+   "areas": [
+    "P",
+    "R"
+   ],
+   "source": "Forecasting methods.pdf p.2-7",
+   "summary": "Gives a unit forecast and a best and worst case to decide how much to produce and where the next dollar goes.",
+   "explain": [
+    "Basic forecast: last year's product sales x segment growth rate (2,407 x 1.117 = 2,689). If the product stocked out, sales were capped, so use total demand x potential market share x growth.",
+    "Survey-score method. Step 1: your score divided by the sum of all scores in the segment (55/288 = 19.1%). Step 2: segment demand next year = this year's industry demand x growth (12,487 x 1.117 = 13,948). Step 3: units = 13,948 x 0.191 = 2,664.",
+    "Then adjust for competitors. Read the segment pages for trends in price, marketing and design; check production analysis and perceptual maps for new, discontinued, struggling or moving products.",
+    "Build best and worst cases to limit inventory (avoid emergency loans) and stock-outs. Options: +/-10%; or 11 and 13 months instead of 12 (222 x 11 = 2,442 worst; 222 x 13 = 2,886 best); or +/-12.5%.",
+    "Probability method: estimate optimistic (O), pessimistic (P) and most likely (L). EV = (O + 4L + P)/6; SD = (O - P)/6; worst = EV - 2 SD; best = EV + 2 SD. Delphi gives O, P and L from independent anonymous estimates, averaged, then revised anonymously."
+   ],
+   "example": "Probability example (slide 7): O = 2,900; P = 2,350; L = 2,700. EV = (2,900 + 4 x 2,700 + 2,350)/6 = 2,675. SD = (2,900 - 2,350)/6 = 91.7, so 2 SD = 183. Worst case 2,492; best case 2,858.",
+   "useWhen": "A Capsim case gives last year's sales, segment growth, survey scores and rival moves, and asks how many units to build or where to put money.",
+   "trap": "Using last year's sales when the product stocked out, or stopping at the survey number without adjusting for what rivals will do.",
+   "emphasis": [
+    {
+     "text": "If stockout, use potential market share: total demand x market share x 1.117.",
+     "source": "Forecasting methods.pdf p.2"
+    },
+    {
+     "text": "Adjust your estimate (2,664 units) based on competitive and strategic analysis.",
+     "source": "Forecasting methods.pdf p.5"
+    },
+    {
+     "text": "Anticipate new products, discontinued products, struggling products, products that move into other segments.",
+     "source": "Forecasting methods.pdf p.5"
+    },
+    {
+     "text": "Best-case and worst-case: limit inventories (avoid emergency loans) and limit stockouts (avoid missing sales).",
+     "source": "Forecasting methods.pdf p.6"
+    },
+    {
+     "text": "EV = (O + 4L + P)/6. SD = (O - P)/6. Worst case: EV - 2 SD. Best case: EV + 2 SD.",
+     "source": "Forecasting methods.pdf p.7"
+    }
+   ],
+   "inferred": false
+  }
+ ],
+ "items": [
+  {
+   "id": "fm-1",
+   "lesson": "first-mover-advantage",
+   "area": "V",
+   "type": "mcq",
+   "level": 1,
+   "source": "Class 6 Competitive Dynamics.pdf p.17",
+   "inferred": true,
+   "stem": "MealPal is the market leader in meal-planning apps, with 2 million users. Each user's recipes and plans are private; nobody sees anyone else's content. The founder says: 'Our network effects will keep users from leaving.'",
+   "choices": [
+    "She is right: a large user base is the usual source of a network effect, and 2 million users is a large base for a meal-planning app.",
+    "She is right: users who have stored recipes and plans in the app face a cost to leave, so the leader's 2 million users tend to stay.",
+    "She is wrong: the app is no better for one user because others use it, so a better rival app could win users away.",
+    "She is wrong: network effects do exist in apps like this, but 2 million users is a small base next to the biggest apps, so rivals can still catch up."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: a big base is a network effect only when the product gains value from other users, and here every user's recipes and plans are private.",
+    "Mistake: that is a switching cost, not a network effect; the founder's claim is about value from other users, which private content cannot give.",
+    "Right: network effects need the product's function to depend on other users, for example user-generated content or shared experience.",
+    "Mistake: the issue is not the number of users; with private content the product's value does not depend on other users at all."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "fm-2",
+   "lesson": "first-mover-advantage",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.26-28",
+   "inferred": true,
+   "stem": "TelcoX was first in a small town. It now charges a $300 early-termination fee on its 2-year contracts and its customers rarely leave. A manager says this fee is TelcoX's first-mover advantage. A rival offers clearly better coverage at the same price.",
+   "choices": [
+    "Right: the $300 fee is a switching cost, and a switching cost is a first-mover advantage because it makes customers stay with the first operator.",
+    "Wrong: the fee holds customers by penalty, not because they value TelcoX more, so a better rival can still win them.",
+    "Right: in a small town few customers are left to win, so the fee protects TelcoX's early share long enough for the rival to give up.",
+    "Wrong: a 2-year contract is too short to hold customers, so the fee gives TelcoX no protection from the rival."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: this fee is set by TelcoX, not earned through value, so it does not hold against a rival with clearly better coverage at the same price.",
+    "Right: only switching costs tied to value (like Mac vs PC features) count as a true first-mover advantage.",
+    "Mistake: the rival offers better coverage at the same price, so it can win customers by paying the fee for them; the fee holds by penalty only.",
+    "Mistake: customers rarely leave, so the fee does hold them today; it just holds by penalty, not because they value TelcoX more."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "fm-3",
+   "lesson": "first-mover-advantage",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.15-16",
+   "inferred": true,
+   "stem": "NorthBrew was first to sell coffee subscriptions online in its city. It signed contracts with 3 local roasters. Many roasters sell standard beans to anyone. A new rival, BeanBox, has just launched. The CEO says first access to roasters will keep BeanBox out.",
+   "choices": [
+    "Right: NorthBrew signed its 3 roasters first, and the first firm to lock up suppliers keeps better terms than a later entrant such as BeanBox.",
+    "Wrong: roasters sell standard beans to anyone, so BeanBox can get the same terms and first access is not an inherent advantage.",
+    "Wrong: supplier access is not the issue; NorthBrew's real protection is being first to the city's subscribers, who will not move to a new rival.",
+    "Right: roasters value a steady subscription buyer, so they will favour NorthBrew's volume and give BeanBox worse terms."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: first access matters only when suppliers are scarce; here many roasters sell standard beans to anyone, so BeanBox gets the same terms.",
+    "Right: in a competitive market of standard suppliers, later entrants get the same terms (slide 16).",
+    "Mistake: the case gives no sign that subscribers are tied to NorthBrew; the point is that the roaster lead is easy to match.",
+    "Mistake: many roasters sell standard beans to anyone, so BeanBox can buy elsewhere on equal terms; no roaster can shut it out."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "fm-4",
+   "lesson": "first-mover-advantage",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.13-14",
+   "inferred": true,
+   "stem": "Voltix launched the first electric-bike rental in a city. It spent two years persuading the city council to allow bike lanes and teaching residents how to ride. Rival Ridely now enters with a similar bike, using the lanes and the customer habits Voltix created.",
+   "choices": [
+    "Voltix has a lasting first-mover advantage: it was first in the city and built the lanes and rider habits, so being first protects it from copycats.",
+    "Ridely has a second-mover advantage: it uses the lanes and rider habits Voltix paid for, so it enters at lower cost.",
+    "Timing does not decide this: both firms now offer a similar bike in the same city, so the better bike and service will win.",
+    "Ridely has a first-mover disadvantage: Voltix's riders already know its bikes, so Ridely must pay to win them over."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: Voltix paid the cost of the lanes and of teaching riders, and Ridely now uses both, so being first did not protect it.",
+    "Right: second movers learn from trial and error and benefit from the product class the first mover created.",
+    "Mistake: timing changed who paid; Voltix bore the cost of lanes and rider training, so the two firms do not start from the same cost position.",
+    "Mistake: a larger user base alone does not create an advantage, and Ridely can use the habits Voltix created at no cost."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "fm-5",
+   "lesson": "first-mover-advantage",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.21-22",
+   "inferred": true,
+   "stem": "Sunchip, first to produce a solar part, has the highest cumulative volume and the lowest unit cost. Its method is a written formula that engineers publish at conferences; any rival can read it. A rival with a new plant says it will match Sunchip's cost within a year.",
+   "choices": [
+    "Sunchip's lead protects it: it has the highest cumulative volume and the lowest unit cost, so a new rival starts far down the learning curve.",
+    "Sunchip's lead protects it for a while: a rival's new plant needs time to ramp up, so Sunchip keeps a cost gap for several years.",
+    "Little protection here: the formula is published, so a rival can copy the knowledge without years of trial-and-error learning.",
+    "Sunchip's lead protects it because it was first to market, and early customers stay loyal to the first brand even when a rival matches its cost."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: volume protects only when the knowledge cannot be copied; a published formula lets a rival skip the experience.",
+    "Mistake: the rival does not need to build volume first when it can read the method; the key is whether the knowledge is tacit.",
+    "Right: some of the knowledge must remain tacit (learned only by direct experience) for the learning curve to be a first-mover advantage.",
+    "Mistake: the case is about the learning curve, and nothing in it ties customers to Sunchip; loyalty is a different source of advantage."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "fm-s1",
+   "lesson": "first-mover-advantage",
+   "area": "E",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 6 Competitive Dynamics.pdf p.12-19",
+   "inferred": true,
+   "stem": "Zipcycle launched an e-scooter rental service in Alder City 8 months ago. It has 60% of rides and about 40,000 users. To win the city dock sites, it agreed to pay the city fees 30% above the going rate and it gives free rides to hotels, so its margin is thin. Rival Glide is launching a scooter whose battery lasts twice as long. Glide buys from the same battery makers that Zipcycle uses, and they sell to anyone.\n\nDefinition: A first-mover advantage is a lead that (1) buffers the first mover from price- or quality-based competition and (2) does not cost the first mover its profitability.\n\nDoes Zipcycle have a first-mover advantage against Glide? Answer with case facts.",
+   "concepts": [
+    {
+     "label": "Gives a clear verdict and applies both criteria",
+     "any": [
+      "both criteria",
+      "two criteria",
+      "buffer",
+      "does not have"
+     ]
+    },
+    {
+     "label": "Names Glide and its better battery as the rival test",
+     "any": [
+      "glide",
+      "battery"
+     ]
+    },
+    {
+     "label": "Says the 60% share and 40,000 users are not an advantage by themselves",
+     "any": [
+      "user base",
+      "market share",
+      "60%",
+      "only player"
+     ]
+    },
+    {
+     "label": "Notes Zipcycle gives up profit (fees, free rides) to keep its position",
+     "any": [
+      "thin margin",
+      "margin",
+      "profitab",
+      "free rides",
+      "fees"
+     ]
+    },
+    {
+     "label": "Notes the battery suppliers sell to anyone, so no supplier lock",
+     "any": [
+      "supplier",
+      "same terms",
+      "sell to anyone"
+     ]
+    }
+   ],
+   "model": "No, Zipcycle does not have a real first-mover advantage. Criterion 1 fails: nothing in the case buffers Zipcycle from a better product. Glide's battery lasts twice as long, and Zipcycle's 60% share and 40,000 users are only the result of being the only player so far; there is no sign that users gain from other users, so they are not network effects. Its supplier access does not help either, because the battery makers sell to anyone, so Glide gets the same terms. Criterion 2 fails too: Zipcycle buys its position with below-market fees and free rides, which cuts its margin. Zipcycle should not rely on timing. It should upgrade its product and look for a real source, such as switching costs tied to value.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Verdict plus both criteria applied"
+    },
+    {
+     "pts": 2,
+     "text": "Uses Glide and the battery (specific rival)"
+    },
+    {
+     "pts": 2,
+     "text": "Explains why share and users are not an advantage"
+    },
+    {
+     "pts": 1,
+     "text": "Profitability given up"
+    },
+    {
+     "pts": 1,
+     "text": "Supplier terms not exclusive"
+    }
+   ],
+   "fullMark": "A full-mark answer also names one real source Zipcycle could build (for example switching costs from value) and says what evidence would change the verdict."
+  },
+  {
+   "id": "fm-x1",
+   "lesson": "first-mover-advantage",
+   "area": "V",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.12-19",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: why is 'we were first' not the same as 'we have a first-mover advantage'? Use the two criteria.",
+   "concepts": [
+    {
+     "label": "Being first alone gives no advantage",
+     "any": [
+      "not mean",
+      "only player",
+      "not automatic",
+      "no advantage"
+     ]
+    },
+    {
+     "label": "Criterion 1: buffers from better or cheaper rivals",
+     "any": [
+      "better",
+      "cheaper",
+      "buffer",
+      "price",
+      "quality"
+     ]
+    },
+    {
+     "label": "Criterion 2: no loss of profitability",
+     "any": [
+      "profit",
+      "give up",
+      "better terms"
+     ]
+    },
+    {
+     "label": "Gives one example (learning curve, network effects or switching costs)",
+     "any": [
+      "learning curve",
+      "network",
+      "switching"
+     ]
+    }
+   ],
+   "model": "Being first only means you started before others. It is an advantage only if two things are true. First, it protects you from better or cheaper rivals who come later. For example, a real network effect means users are worse off if they leave alone, so a better product still struggles. Second, it does not cost you your profit. If you give customers or partners better terms just to block rivals, you pay for the lead. A large user base or early supplier contracts often exist only because you were the only player so far.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Being first is not an advantage by itself"
+    },
+    {
+     "pts": 1,
+     "text": "Criterion 1 explained"
+    },
+    {
+     "pts": 1,
+     "text": "Criterion 2 explained"
+    },
+    {
+     "pts": 1,
+     "text": "Example of a real source"
+    }
+   ],
+   "fullMark": "A full-mark answer also contrasts a fake source (a termination fee) with a real one (value-linked switching costs)."
+  },
+  {
+   "id": "cd-1",
+   "lesson": "competitive-end-game",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.33-34",
+   "inferred": true,
+   "stem": "Two start-ups choose their business model. NicheTea sells one product line using a method that works only for matcha. OmniBox uses a delivery capability that can serve any consumer product. Both expect to scale. Which statement fits the lecture?",
+   "choices": [
+    "OmniBox has more room to differentiate, because a capability that serves any product lets it offer something different in every market.",
+    "OmniBox can scale faster, but broad scope leaves less room to differ from copycats, so it needs a strong first-mover advantage.",
+    "NicheTea can scale faster, because a narrow method is easier to perfect and copycats cannot match its focus as the market grows.",
+    "NicheTea is at greater risk, because a method that works only for matcha is easy for copycats to copy and converge on."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: broad scope helps scaling (tactical) but lowers room for differentiation (strategic).",
+    "Right: with broad scope, copycats can use the same capability to converge on the same markets, so first-mover advantage matters more.",
+    "Mistake: a method that works only for matcha is hard to leverage into other markets, so NicheTea scales slower, though copycats have more room to differ.",
+    "Mistake: a narrow capability is harder to leverage in other markets, so copycats have more room to differ, not less."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "cd-2",
+   "lesson": "competitive-end-game",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.52-59",
+   "inferred": true,
+   "stem": "Founders of PetPal, an online pet-food retailer, show an investor that stores earn a 40% margin and say: 'We will be profitable at $25M revenue.' Their model has no other online sellers in it. Which is the biggest flaw?",
+   "choices": [
+    "The $25M target is too high: a smaller revenue target would show profit sooner and be easier for the investor to believe.",
+    "They did not check whether the stores' 40% margin would attract online entrants who compete on the same things.",
+    "They should have started from a lower margin than stores earn, because a new online firm is unlikely to match store-level returns.",
+    "They copied store margins when they should have used online-seller data, so the model must be rebuilt from an online benchmark."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the issue is not the size of the target but the missing competitive response.",
+    "Right: strong margins attract copycats, and profit analysis must include how rivals respond (the Pets.com lesson).",
+    "Mistake: a lower margin alone does not fix an analysis that leaves rivals out; the margin would still be assumed safe from copycats.",
+    "Mistake: store margins can be a fair benchmark; the flaw is leaving out how online rivals would respond to a 40% margin."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "cd-3",
+   "lesson": "competitive-end-game",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.10",
+   "inferred": true,
+   "stem": "Four months before launch, a team debates the colour of its logo and the first week's promotions. Nobody has asked whether the market can hold several profitable players. The advisor says they are skipping the first strategic decision. What is it?",
+   "choices": [
+    "Which first-week promotion to run: early sign-ups decide whether the firm survives its first months.",
+    "Which logo to pick: a distinctive identity helps the firm stand out from rivals once it launches.",
+    "Which game to enter: how copycats will converge on this market and what its end state leaves for each player.",
+    "How much to spend on marketing, matched to the largest rival's budget so the firm is not out-advertised at launch."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: that is a tactical move inside the game, not the choice of which game to play.",
+    "Mistake: logos are tactics inside a game; the choice of game comes first, and the team has not made it.",
+    "Right: the first strategic decision is the choice of which game to play, before the first move.",
+    "Mistake: matching a rival's budget is a tactical reaction, not a choice of game."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "cd-4",
+   "lesson": "competitive-end-game",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.31-33",
+   "inferred": true,
+   "stem": "Customers in a market have different tastes: some want speed, some want choice, some want the lowest price. A founder says: 'Needs differ, so rivals will certainly differentiate and there will be no price war.' One capability, a nationwide warehouse network, can serve all three tastes.",
+   "choices": [
+    "She is likely right: with three different tastes, each firm can specialise in one, so rivals will not meet head-on.",
+    "She is likely right: price wars start when customers all want the same thing, and these customers want three different things.",
+    "She is likely wrong: one capability that serves all three tastes can pull firms into the same investment and a profit-eroding fight.",
+    "She is likely wrong: some customers want the lowest price, and every rival will cut price to win them whatever capabilities it has."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: different tastes do not give different strategies if one capability, a nationwide warehouse network, serves all three.",
+    "Mistake: the lecture asks whether there is always room to differentiate; with one capability that serves all tastes, there may not be.",
+    "Right: strong economies of scope can lock firms onto the same path toward the end-game.",
+    "Mistake: the argument rests on the capability that serves all three tastes, not on price-seekers alone; some markets still allow many winners."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "cd-5",
+   "lesson": "competitive-end-game",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.4-5",
+   "inferred": true,
+   "stem": "A large bank says: 'A fintech cannot copy our new service. It lacks our branches and our old systems.' Two start-ups, funded last year, are building the same service from scratch with no old systems at all.",
+   "choices": [
+    "The bank is right: a start-up needs a branch network and old systems to serve customers, and building them takes years.",
+    "The bank forgets that entrepreneurs are free of existing capabilities, so they can build exactly what the service needs.",
+    "The bank overlooks other banks: the real copycats are large incumbents with branches, and start-ups are too small to serve many customers.",
+    "The bank is right for now: start-ups need years to earn customer trust, and the bank's lead will protect its profit meanwhile."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the two start-ups are building the service from scratch without old systems, so lacking old capabilities does not block them.",
+    "Right: unlike incumbents, copycat entrepreneurs can choose which capabilities to invest in (slide 5).",
+    "Mistake: size does not stop copying here; the funded start-ups build exactly the capabilities the service needs.",
+    "Mistake: the case offers no sign that trust protects the bank, and the service does not need branches, so the bank's lead time is short."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "cd-s1",
+   "lesson": "competitive-end-game",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 6 Competitive Dynamics.pdf p.40-42, p.59",
+   "inferred": true,
+   "stem": "Three start-ups (LeafBox, Fernly, GreenDrop) were funded within weeks of each other to sell houseplants online. Garden centres earn about 45% gross margin on plants. LeafBox's plan: break even at $20M revenue, selling all plant types nationwide through one courier network. The courier network and the plant-care app work the same for any plant, so each start-up can add any product line cheaply. All customers want healthy plants, fast and cheap.\n\nDefinition: A business model has broad scope when the same capability can serve many products or markets.\n\nShould LeafBox enter? Predict the end-game, state the assumption your answer depends on, and say what evidence would change your mind.",
+   "concepts": [
+    {
+     "label": "Commits to a clear recommendation",
+     "any": [
+      "should not enter",
+      "should enter",
+      "recommend",
+      "do not enter",
+      "don't enter",
+      "enter only"
+     ]
+    },
+    {
+     "label": "Uses broad scope to predict convergence and little room to differentiate",
+     "any": [
+      "broad scope",
+      "converge",
+      "differentiat",
+      "same capabilit"
+     ]
+    },
+    {
+     "label": "Names the rivals Fernly and GreenDrop, not 'the industry'",
+     "any": [
+      "fernly",
+      "greendrop"
+     ]
+    },
+    {
+     "label": "Predicts the end-game (profit-eroding rivalry, few or no winners)",
+     "any": [
+      "end-game",
+      "end game",
+      "price war",
+      "profit-eroding",
+      "race to the bottom",
+      "no winner"
+     ]
+    },
+    {
+     "label": "Names an assumption and evidence that would change the view",
+     "any": [
+      "assum",
+      "evidence",
+      "if "
+     ]
+    }
+   ],
+   "model": "LeafBox should not enter on this plan. The plan has broad scope: one courier network and app serve any plant, and Fernly and GreenDrop can add the same lines cheaply. Customers also want the same thing (healthy plants, fast, cheap), so there is little room to differ. I expect a profit-eroding end-game, like online pet supply, where each rival spends to match the others. The 45% garden-centre margin is not proof of profit once three rivals compete on price. My answer depends on one assumption: that LeafBox has no first-mover advantage that rivals cannot copy. I would change my mind if LeafBox owns a tacit capability (for example, a plant-health method others cannot copy) or has a clear niche segment with different needs.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Clear recommendation"
+    },
+    {
+     "pts": 2,
+     "text": "Broad scope and convergence argument"
+    },
+    {
+     "pts": 1,
+     "text": "Names Fernly and GreenDrop"
+    },
+    {
+     "pts": 1,
+     "text": "Predicts the end-game"
+    },
+    {
+     "pts": 2,
+     "text": "Assumption plus evidence that would change the view"
+    }
+   ],
+   "fullMark": "A full-mark answer also says what narrower segment or move LeafBox could take instead, and which first-mover source it would need."
+  },
+  {
+   "id": "cd-x1",
+   "lesson": "competitive-end-game",
+   "area": "F",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 6 Competitive Dynamics.pdf p.10, p.67-71",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what does 'the first strategic decision is the choice of which game to play' mean? Use the online pet-supply example.",
+   "concepts": [
+    {
+     "label": "The first decision is choosing the game, not the first move",
+     "any": [
+      "which game",
+      "choice of",
+      "before"
+     ]
+    },
+    {
+     "label": "After the first move there is little room to change how the game ends",
+     "any": [
+      "end-game",
+      "end game",
+      "locked",
+      "little room"
+     ]
+    },
+    {
+     "label": "Pet supply: founders analysed profit without rival response",
+     "any": [
+      "pets.com",
+      "pet supply",
+      "competitors",
+      "rivals",
+      "bazooka"
+     ]
+    },
+    {
+     "label": "Easy to see in hindsight, hard at the time",
+     "any": [
+      "hindsight"
+     ]
+    }
+   ],
+   "model": "In strategy, the real choice comes before the first move. Once you enter, you may not have much room to choose how the game ends. In online pet supply, founders saw 40% store margins and built a plan with no rivals in it. When several firms entered, they all invested in the same things and could not differ, so margins disappeared and Pets.com closed. The mistake was easy to see afterwards but hard to see at the time. The strategic decision was whether to enter a game whose end-game was a price war.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Choice of game comes first"
+    },
+    {
+     "pts": 1,
+     "text": "Little room after entering"
+    },
+    {
+     "pts": 1,
+     "text": "Pet supply example used correctly"
+    },
+    {
+     "pts": 1,
+     "text": "Hindsight vs the time of the decision"
+    }
+   ],
+   "fullMark": "A full-mark answer also names the questions to ask before entering (first-mover advantage? broad or narrow scope?)."
+  },
+  {
+   "id": "ib-1",
+   "lesson": "implementation-barriers-change",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.5",
+   "inferred": true,
+   "stem": "Marlow Outdoor's board approved the strategy 'become the premium gear brand.' Six months later nothing has changed. The document names no owner, no dates and no activities.",
+   "choices": [
+    "The cause is in execution: managers lack the motivation to act on the strategy, so the firm should change how it rewards them.",
+    "The cause is in strategy formulation: priorities are unclear and there are no action plans, owners or deadlines.",
+    "The strategy is wrong: six months with no change shows the market does not want a premium brand, so the board should pick another.",
+    "The cause is a lack of resources: no budget has been set for the premium brand, so managers cannot start until the board funds it."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: low motivation is not shown in the case; the document has no owners or dates, which is a formulation gap that comes first.",
+    "Right: unclear priorities and no specific action plans or deadlines are formulation-stage barriers.",
+    "Mistake: the strategy was never turned into action, so it has not been tested and cannot be judged wrong.",
+    "Mistake: the case shows no resource limit; the missing owners, dates and activities come first."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "ib-2",
+   "lesson": "implementation-barriers-change",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.6, p.16",
+   "inferred": true,
+   "stem": "Rennick Foods lost 9 points of market share in three years. The COO says: 'These are temporary; our model is fine.' The CEO plans to launch a new vision next Monday at an all-staff meeting and expects people to follow.",
+   "choices": [
+    "Step 3, create a vision: a clear vision gives staff a direction, and the CEO already has one ready to announce on Monday.",
+    "Step 5, remove obstacles: front-line staff need training and tools before any announcement, or the change will stall.",
+    "Step 1 first: key decision makers do not see the need, so build urgency before announcing any vision.",
+    "Step 6, short-term wins: one quick success would show the COO that the model needs to change."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: announcing a vision while the COO says the model is fine skips step 1; leaders must agree there is a problem first.",
+    "Mistake: front-line obstacles are step 5; here the blockage is at the top, with the COO who denies the problem.",
+    "Right: the barrier is that key decision makers fail to see the need for change, which Kotter's step 1 addresses.",
+    "Mistake: short-term wins are step 6 and cannot come before the need for change is accepted."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "ib-3",
+   "lesson": "implementation-barriers-change",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.8-9",
+   "inferred": true,
+   "stem": "A bank measures its change programme only by quarterly profit. Branch managers say they cannot see how their daily work affects the strategy. Which fix fits the balanced scorecard idea?",
+   "choices": [
+    "Add more financial ratios, such as margin and return on assets, so that managers see how profit links to their work.",
+    "Replace profit with customer satisfaction, so that branch managers see a measure connected to their daily work.",
+    "Add measures for customers, internal processes, and learning and growth, each linked to the strategy.",
+    "Brief branch managers on the strategy so they understand how their work affects quarterly profit."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: more financial ratios still leave the other three areas unmeasured.",
+    "Mistake: swapping one area for another keeps the scorecard unbalanced.",
+    "Right: a balanced scorecard has four areas and lets everyone see how daily work links to strategy.",
+    "Mistake: a briefing does not add measures; the gap is that the scorecard's other areas are not measured or linked to strategy."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "ib-4",
+   "lesson": "implementation-barriers-change",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.16-17",
+   "inferred": true,
+   "stem": "After 18 months, one division of Orin Retail hits its change targets. The CEO announces victory, disbands the change team and cuts the training. Within a year, old habits return.",
+   "choices": [
+    "She skipped steps 7 and 8: consolidate improvements to produce more change, and make new approaches part of the culture.",
+    "She skipped step 4, communicate the vision: staff hit the targets without understanding why, so they dropped the habits once the team left.",
+    "Her mistake was step 6: short-term wins at 18 months made staff relax, so the firm should have waited longer before celebrating.",
+    "She should have rolled the change out to all of Orin Retail at once, because one division is too small to hold new habits on its own."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: declaring victory early and removing support skips consolidating improvements and making the new approach part of the culture.",
+    "Mistake: the case shows the failure came after the targets were hit, when she declared victory and removed support, not from a missing message.",
+    "Mistake: short-term wins are planned on purpose; the failure is what came after them.",
+    "Mistake: size is not shown to matter; the case shows the team and training were removed after an early victory call."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "ib-5",
+   "lesson": "implementation-barriers-change",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.16",
+   "inferred": true,
+   "stem": "Everyone at Delta Pharma agrees that change is needed. But only the HR director is driving it. Finance and operations ignore HR's requests, so no decisions get made.",
+   "choices": [
+    "Step 3, create a vision: the firm needs a longer-term direction so that finance and operations know what HR is aiming for.",
+    "Step 2, build a guiding coalition: leaders who control money and operations must join HR to drive the change.",
+    "Step 8, institutionalize new approaches: HR should make its requests part of company routine so other functions follow them.",
+    "Step 6, short-term wins: HR should deliver quick results so that finance and operations see the change working."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the case does not say the direction is unclear; it says the right people are not involved.",
+    "Right: change needs shared commitment from a powerful team, not one function.",
+    "Mistake: step 8 comes at the end, after new approaches work.",
+    "Mistake: wins need leaders who commit resources first."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "ib-s1",
+   "lesson": "implementation-barriers-change",
+   "area": "F",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.5-9, p.16-17",
+   "inferred": true,
+   "stem": "A year ago Marlow Outdoor's board approved a strategy to become a premium gear brand. The board set a goal of 15% of sales from private-label gear within two years. Today it is 4%, and nobody tracks the number. The plan says 'improve quality and brand' but names no owners. In a survey, regional managers said 'our current business is fine.' Store managers are paid on discounted-item volume.\n\nDefinitions: A balanced scorecard measures four areas: financial, customer, internal processes, learning and growth. Kotter's step 1 is to establish urgency.\n\nThe CEO asks what to do first. Identify the underlying cause of the stall (not just the sign of it), your first action, and one measure you would track.",
+   "concepts": [
+    {
+     "label": "Separates the sign (4% vs 15% private label) from the cause",
+     "any": [
+      "symptom",
+      "sign",
+      "cause",
+      "underlying"
+     ]
+    },
+    {
+     "label": "Names the barrier: managers do not see the need / pay rewards the old model",
+     "any": [
+      "see the need",
+      "urgency",
+      "pay",
+      "discount",
+      "incentive",
+      "paid on"
+     ]
+    },
+    {
+     "label": "Names unclear plan: no owners, no measures",
+     "any": [
+      "owner",
+      "no measure",
+      "unclear",
+      "deadline"
+     ]
+    },
+    {
+     "label": "Picks a first action tied to the cause (urgency, coalition, fix incentives)",
+     "any": [
+      "first",
+      "establish urgency",
+      "coalition",
+      "incentive",
+      "start with"
+     ]
+    },
+    {
+     "label": "Names a measure in a scorecard area, with a number or date",
+     "any": [
+      "private-label",
+      "private label",
+      "scorecard",
+      "15%",
+      "measure"
+     ]
+    }
+   ],
+   "model": "The 4% private-label share is only the sign. The cause is that the leaders and managers who must act do not see the need for change, and the pay system rewards the old model (discount volume). The plan also has no owners and no tracking. First action: establish urgency with the regional managers, using the 4% vs 15% gap, and change store-manager pay so it rewards private-label sales. This should come before any new communication campaign. I would track private-label share of sales each month (a financial/customer measure) with a named owner per region and a quarter-end deadline. If managers still say 'we are fine' after seeing the gap, I would reconsider the plan itself.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Separates sign from cause"
+    },
+    {
+     "pts": 2,
+     "text": "Identifies the specific barrier with case facts"
+    },
+    {
+     "pts": 2,
+     "text": "First action tied to cause"
+    },
+    {
+     "pts": 2,
+     "text": "Measure with owner/number"
+    }
+   ],
+   "fullMark": "A full-mark answer also says by when and who decides (CEO with regional managers), and what evidence would change the plan."
+  },
+  {
+   "id": "ib-x1",
+   "lesson": "implementation-barriers-change",
+   "area": "F",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.8-9",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: why does the balanced scorecard use four areas instead of only profit, and how does it help a front-line employee?",
+   "concepts": [
+    {
+     "label": "Four areas named: financial, customer, internal processes, learning and growth",
+     "any": [
+      "financial",
+      "customer",
+      "internal",
+      "learning"
+     ]
+    },
+    {
+     "label": "Profit alone is a late result; other areas show drivers",
+     "any": [
+      "late",
+      "result",
+      "drivers",
+      "only profit",
+      "lagging"
+     ]
+    },
+    {
+     "label": "Linked to strategy so daily work connects to goals",
+     "any": [
+      "strategy",
+      "daily work",
+      "link",
+      "contribute"
+     ]
+    }
+   ],
+   "model": "A balanced scorecard measures four areas: financial results, customers, internal business processes, and learning and growth. Profit alone tells you the result after the fact. The other three areas show the things that cause it: are customers happy, do our processes work, are our people learning. The measures are linked to the strategy, so a front-line employee can see how her daily work, for example fewer stock-outs, contributes to the strategic goal.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Four areas"
+    },
+    {
+     "pts": 1,
+     "text": "Why profit alone is not enough"
+    },
+    {
+     "pts": 1,
+     "text": "Link to strategy and daily work"
+    }
+   ],
+   "fullMark": "A full-mark answer gives one Capsim-style example measure for each area."
+  },
+  {
+   "id": "fd-1",
+   "lesson": "financial-diagnosis",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.12-14",
+   "inferred": true,
+   "stem": "Rawson Home, a furniture chain, reports revenue down 8%. The CEO says, 'Spend more on advertising.' The numbers also show: gross margin fell from 38% to 31% because of heavy discounting, inventory days doubled, and operating cash flow turned negative.",
+   "choices": [
+    "The cause is weak advertising: revenue is the main measure of performance, and advertising is the usual lever for lifting it.",
+    "Falling revenue is the sign; margin, inventory and cash numbers point to the cause: unsold stock that must be discounted.",
+    "The cause is discounting: gross margin fell from 38% to 31%, so the firm is giving away profit and should stop discounting.",
+    "The firm is not in real trouble: it still earns a 31% gross margin, so each sale still makes money."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: you treat the headline sign (falling revenue) as the cause; the other numbers point to unsold stock.",
+    "Right: the supporting numbers show unsold stock and forced discounts; find why stock does not sell.",
+    "Mistake: discounting is a reaction to unsold stock, so stopping it does not remove the cause.",
+    "Mistake: a positive gross margin does not mean health when it falls, inventory days double and operating cash turns negative."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "fd-2",
+   "lesson": "financial-diagnosis",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.8-9",
+   "inferred": true,
+   "stem": "Two grocery chains both earn ROE of 14%. North: gross margin 38%, SG&A 30% of sales, asset turns 1.4. South: gross margin 22%, SG&A 18% of sales, asset turns 3.6. Which competes as the cost leader, and why?",
+   "choices": [
+    "North: its 38% gross margin means it controls cost better, so it is the cost leader.",
+    "Neither: both earn the same 14% ROE, so the numbers show the same strategy.",
+    "South: it earns its return through volume, with low margin, low SG&A and high asset turns of 3.6.",
+    "Cannot be told from these numbers: the analyst would also need each chain's prices against rivals' prices."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: a high gross margin is the differentiator pattern (Whole Foods), not the cost-leader pattern.",
+    "Mistake: the same ROE can come from different drivers, and the drivers show the strategy.",
+    "Right: low margin, low SG&A and high asset turns is the cost-leader pattern (Kroger).",
+    "Mistake: the DuPont drivers (margin, SG&A, asset turns) are enough to read the strategy; price comparisons are not needed."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "fd-3",
+   "lesson": "financial-diagnosis",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.13",
+   "inferred": true,
+   "stem": "Seaway Shipping's profit rose 12% this year. It also built three ships, and invested capital grew 40%. A director says: 'Profit is up, so the investment worked.'",
+   "choices": [
+    "Agree: profit rose 12%, so the three new ships earned a good return and the investment worked.",
+    "Agree in part: profit is up, but the director should check revenue per ship, since each new ship should bring more revenue.",
+    "Check ROIC: capital grew 40% against 12% profit, so the return per dollar fell and the investment may not have worked.",
+    "Check debt: the ships were probably bought on borrowing, so the key test is whether interest costs eat the 12% rise."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: profit ignores how much capital was used to earn it; capital grew 40%.",
+    "Mistake: revenue per ship does not show the return on the 40% more capital; only a return measure such as ROIC does.",
+    "Right: ROIC is recommended, especially in capital-intensive industries.",
+    "Mistake: financing is a different question; the stem asks about return on the 40% more capital, which ROIC shows."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "fd-4",
+   "lesson": "financial-diagnosis",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.14",
+   "inferred": true,
+   "stem": "A fast-growing supplier has reported profit for three years. Its cash flow from operations has been negative every year while its inventory keeps growing. A friend says: 'Profit is positive, so no trouble.'",
+   "choices": [
+    "Agree: three years of positive profit show the firm is healthy, and fast growth explains why cash and stock are moving.",
+    "Agree: negative operating cash flow is normal in a growing supplier that pays for inputs before customers pay it, so profit is the better guide.",
+    "Disagree: cash flow and inventory can show trouble before profit does; the stock may not be selling.",
+    "Disagree: growing inventory shows strong demand, and negative cash flow is the cost of building stock for it."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: profit can hide stock that is built but not sold or paid for; three years of negative cash flow is a warning.",
+    "Mistake: growth can explain one weak year, but inventory that keeps growing for three years points to stock that is not selling.",
+    "Right: contribution margins, cash flow and inventory give an earlier view of operations.",
+    "Mistake: rising inventory with negative cash flow is more often a warning of unsold stock than a sign of demand."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "fd-5",
+   "lesson": "financial-diagnosis",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.8-9",
+   "inferred": true,
+   "stem": "A board criticises a cost-leader grocer because its gross margin is 21% against a premium rival's 35%. They call it 'weak'. What should the analyst say?",
+   "choices": [
+    "Agree: a 21% gross margin against 35% is weak, because gross margin is the best single test of whether a strategy earns money.",
+    "Compare revenue growth first, since growth shows whether the cost leader is gaining on the premium rival.",
+    "Judge it against its own strategy: a cost leader earns through volume, so check asset turns, SG&A and ROIC.",
+    "Advise it to lift its gross margin toward the rival's 35% by trimming discounts, so it matches the industry's best performer."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: a low gross margin is expected for a cost leader; its return comes from volume.",
+    "Mistake: growth alone does not show whether the strategy earns a return.",
+    "Right: tailor the measures to the type of strategy and its intended result.",
+    "Mistake: copying a differentiator's margin means leaving its own strategy."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "fd-s1",
+   "lesson": "financial-diagnosis",
+   "area": "F",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.12-14; Class 11 Blue Ocean Strategy Trader Joe's.pdf p.8-9",
+   "inferred": true,
+   "stem": "Harbor Foods is a grocery chain that competes on low prices. Over three years: revenue +4% a year; gross margin 25%, 24%, 22%; SG&A as % of sales 20%, 21%, 22%; asset turns 3.1, 3.0, 2.8; ROE 12%, 9%, 6%; operating cash flow falling each year. The CEO says: 'Revenue still grows, so we are fine. Open 20 more stores.'\n\nDefinition: ROE = profit margin x asset turns x equity multiplier. A cost leader earns its return from volume, low SG&A and high asset turns.\n\nWhat is the cause of the decline and what are only signs of it? What should the CEO decide first, and what evidence would change your mind?",
+   "concepts": [
+    {
+     "label": "Separates the sign (falling ROE and cash) from the cause",
+     "any": [
+      "sign",
+      "symptom",
+      "cause"
+     ]
+    },
+    {
+     "label": "Reads the numbers: gross margin down, SG&A up, asset turns down",
+     "any": [
+      "gross margin",
+      "sg&a",
+      "asset turns"
+     ]
+    },
+    {
+     "label": "Links it to the cost-leader strategy being eroded",
+     "any": [
+      "cost leader",
+      "cost-leader",
+      "low price",
+      "volume"
+     ]
+    },
+    {
+     "label": "Challenges 20 more stores as the first decision",
+     "any": [
+      "20 more stores",
+      "new stores",
+      "open",
+      "before"
+     ]
+    },
+    {
+     "label": "States evidence that would change the view",
+     "any": [
+      "evidence",
+      "if ",
+      "would change"
+     ]
+    }
+   ],
+   "model": "Revenue growth hides the problem. The decline in ROE and cash flow is the sign; the cause is that Harbor's cost-leader model is weakening: gross margin is down 3 points (price pressure), SG&A is up 2 points (cost control slipping) and asset turns are falling (assets work less hard). Opening 20 more stores adds assets while turns fall, so it risks lowering ROE more. The CEO should first decide which of price, cost or asset use is the main driver (the board and finance team, within one quarter) and fix that. I would change my mind if new stores in the past two years earn higher turns than old ones.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Sign vs cause"
+    },
+    {
+     "pts": 2,
+     "text": "Reads three drivers from the numbers"
+    },
+    {
+     "pts": 2,
+     "text": "Challenges the 20-store plan with numbers"
+    },
+    {
+     "pts": 2,
+     "text": "First decision, who and when, and evidence to change mind"
+    }
+   ],
+   "fullMark": "A full-mark answer notes that revenue growth with falling margin and turns can mean growth is being bought, and names one test to separate price from cost causes."
+  },
+  {
+   "id": "fd-x1",
+   "lesson": "financial-diagnosis",
+   "area": "V",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.8-9",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: how can DuPont show that two firms with similar ROE follow different strategies?",
+   "concepts": [
+    {
+     "label": "ROE comes from margin, asset turns and leverage",
+     "any": [
+      "margin",
+      "asset turn",
+      "leverage"
+     ]
+    },
+    {
+     "label": "Differentiator: high margin, higher cost structure",
+     "any": [
+      "differentiat",
+      "high margin",
+      "premium"
+     ]
+    },
+    {
+     "label": "Cost leader: low margin, high turns, low SG&A",
+     "any": [
+      "cost leader",
+      "volume",
+      "turns",
+      "low sg&a"
+     ]
+    },
+    {
+     "label": "Strategy shows in the pattern, not the total",
+     "any": [
+      "pattern",
+      "same roe",
+      "drivers"
+     ]
+    }
+   ],
+   "model": "ROE is the product of profit margin, asset turns and leverage. Two firms can reach the same ROE in different ways. A differentiator such as Whole Foods earns through high gross margins and a higher cost structure. A cost leader such as Kroger earns through volume: very low margins, the highest asset turns and the lowest SG&A. So you read the strategy from the pattern of the drivers, not from the total.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "ROE drivers named"
+    },
+    {
+     "pts": 1,
+     "text": "Differentiator pattern"
+    },
+    {
+     "pts": 1,
+     "text": "Cost-leader pattern"
+    },
+    {
+     "pts": 1,
+     "text": "Strategy read from pattern"
+    }
+   ],
+   "fullMark": "A full-mark answer adds the point that financial analysis can identify strategy and should match the measure to the strategy."
+  },
+  {
+   "id": "eh-1",
+   "lesson": "eharmony-decision",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32",
+   "inferred": true,
+   "stem": "Brightly started as a free homework-help site for struggling students aged 10-17. Today 75% of its revenue comes from parents of high achievers who pay for scholarship coaching. An analyst writes for Part A: 'Our customer is students aged 10-17.' Which is the better Part A answer?",
+   "choices": [
+    "The analyst is right: the people using the site are still students aged 10-17, so the customer has not changed.",
+    "Original customer: struggling students on a free service. Now: parents of high achievers paying for scholarship coaching.",
+    "Brightly's customer is parents, who pay for their children's education; this covers both the early period and today.",
+    "The customer is the group that spends the most time on the site, since heavy users usually create the most value for Brightly."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: it describes the user, not the paying customer, and ignores the change.",
+    "Right: Part A asks for the original customer and the customer now, so the shift in who pays and why must show.",
+    "Mistake: it names no original customer, no need and no change; early on the users were students on a free site.",
+    "Mistake: usage alone does not tell you who creates the revenue; 75% comes from parents who pay."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "eh-2",
+   "lesson": "eharmony-decision",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32",
+   "inferred": true,
+   "stem": "For Part B, a team lists: (1) raise price 5%, (2) raise price 10%, (3) raise price 15%. Another team lists: (1) add live tutoring for parents who pay today, giving up the free tier; (2) go back to free homework help for struggling students, giving up premium revenue; (3) sell the scholarship content to schools, giving up direct contact with parents. Which set meets Part B?",
+   "choices": [
+    "The first set: each option is numbered and gives a specific percentage a manager can compare.",
+    "The first set: price is the variable that matters most to Brightly, so testing it at three levels is the right depth.",
+    "The second set: each alternative has a different move, a different target customer and a different give-up.",
+    "Neither set: Part B asks the team to commit to one alternative with a target customer and a give-up."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: these are the same move (a price rise) at three sizes, so they are not three alternatives.",
+    "Mistake: Part B asks for different moves, not for the most important variable tested three ways.",
+    "Right: Part B needs the move, the target customer, and what the firm gives up.",
+    "Mistake: Part B asks for three alternatives; the recommendation comes later."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "eh-3",
+   "lesson": "eharmony-decision",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32",
+   "inferred": true,
+   "stem": "A team evaluates three alternatives with criteria 'good for the company', 'profitable' and 'easy'. All three alternatives score high on every criterion. Which change makes Part C stronger?",
+   "choices": [
+    "Add more alternatives to the matrix, so that at least one scores lower than the others on the same criteria.",
+    "Use criteria that differ across options and tie to the case, such as acquisition cost or fit with capabilities.",
+    "Weight the criteria differently, so that 'profitable' counts twice as much as 'easy' in each alternative's total.",
+    "Drop the matrix and write a paragraph on why one alternative is best, since Part C only needs a clear recommendation."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: more options do not fix criteria that do not separate them.",
+    "Right: criteria must discriminate between alternatives and come from the case facts (3 or 4 are enough).",
+    "Mistake: weights do not help when every option scores high on every criterion; the criteria still do not separate the options.",
+    "Mistake: Part C asks you to support the choice with a matrix."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "eh-4",
+   "lesson": "eharmony-decision",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32",
+   "inferred": true,
+   "stem": "A team recommends moving Brightly's coaching to adults. For Part D it writes: 'The strongest argument against us is that competition exists.' Why is this weak?",
+   "choices": [
+    "It is strong: competition is the main threat to most businesses, so naming it shows the team has considered the biggest risk.",
+    "It does not hit the key assumption; a strong objection says what must be true and what evidence would change the team's mind.",
+    "It is weak because it is too short; a few more sentences about competition would make it strong.",
+    "It is strong: it names a real risk the team faces, and Part D asks for an argument against, so a real threat answers it."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: a generic risk does not test this recommendation or name what must be true for moving to adults.",
+    "Right: Part D needs the strongest argument against, the assumption and what evidence would change your mind.",
+    "Mistake: length is not the problem; specificity is, and more sentences about competition would still be generic.",
+    "Mistake: naming a risk is not enough; the risk must threaten the recommendation's key assumption."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "eh-5",
+   "lesson": "eharmony-decision",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.30-33",
+   "inferred": true,
+   "stem": "Mate-Match uses a 90-question profile and a slow sign-up that screens for serious users. Big rival JobHub has 50 times more users and 2-minute sign-up. JobHub could copy the long profile but says it would slow its own sign-ups and hurt its main business. Why have they not copied?",
+   "choices": [
+    "JobHub fears that a long profile would not work for it: Mate-Match's slow sign-up has built a brand JobHub could not match, so a copy would draw fewer users.",
+    "Copying would make JobHub give up part of its own model, a fast sign-up, so the trade-off protects Mate-Match.",
+    "JobHub sees Mate-Match as too small to matter: with 50 times fewer users, it is not worth the cost of a copy.",
+    "JobHub is waiting to see whether the 90-question profile pays off, and will copy it once Mate-Match proves the model."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the case says JobHub could build the profile; its stated reason is the cost to its own model, not a brand it cannot match.",
+    "Right: trade-offs protect you from competitors until they copy everything or accept the trade-off.",
+    "Mistake: the case gives a reason that fits JobHub's own model, a slower sign-up that would hurt its main business, not firm size.",
+    "Mistake: JobHub already says copying would slow its own sign-ups and hurt its main business, so more proof would not remove the trade-off."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "eh-s1",
+   "lesson": "eharmony-decision",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32",
+   "inferred": true,
+   "stem": "Tidewell started in 2019 as a free pen-pal site for backpackers who wanted language practice. By 2026, 70% of its paying members are professionals aged 30 to 45 who are about to move abroad for work and want a local friend before they arrive. They pay $25 a month. Backpackers are still 80% of free users and pay nothing; they join by word of mouth. A paying professional costs $90 to acquire through search ads. The CEO proposes a 'relocation concierge' (visa tips, local meet-ups, housing leads) aimed at professionals.\n\nPart A: In two sentences, describe the original customer and the customer now.\nPart D: State the strongest argument against the concierge plan, name the assumption it depends on, and say what evidence would change your mind. Use only the facts above.",
+   "concepts": [
+    {
+     "label": "Part A names the original customer (backpackers, free, language practice)",
+     "any": [
+      "backpacker",
+      "free",
+      "language practice"
+     ]
+    },
+    {
+     "label": "Part A names the customer now (professionals relocating, paying $25)",
+     "any": [
+      "professional",
+      "30 to 45",
+      "relocat",
+      "$25",
+      "pay"
+     ]
+    },
+    {
+     "label": "Strongest objection is specific to the case",
+     "any": [
+      "$90",
+      "acquisition",
+      "acquire",
+      "backpackers",
+      "free users",
+      "cost"
+     ]
+    },
+    {
+     "label": "Names the assumption",
+     "any": [
+      "assum",
+      "depends on",
+      "must be true"
+     ]
+    },
+    {
+     "label": "Names evidence that would change the mind",
+     "any": [
+      "evidence",
+      "if ",
+      "would change",
+      "retention"
+     ]
+    }
+   ],
+   "model": "Part A: The original customer was a backpacker wanting free language practice. The customer now is a professional aged 30 to 45 who is relocating for work and pays $25 a month for a local friend. Part D: The strongest argument against the concierge plan is that it deepens the firm's dependence on a segment that costs $90 to acquire through ads, while the cheap word-of-mouth base (backpackers) is ignored; if professionals only pay for a short window before moving, the $90 may not pay back. The plan assumes professionals stay paying long enough to repay the acquisition cost and that they want a concierge, not just a friend. I would change my mind if average stay is under four months ($100 of revenue), or if concierge users cancel as quickly as others.",
+   "rubric": [
+    {
+     "pts": 3,
+     "text": "Part A: both customers, in two sentences"
+    },
+    {
+     "pts": 3,
+     "text": "Strongest objection tied to case facts"
+    },
+    {
+     "pts": 2,
+     "text": "Assumption named"
+    },
+    {
+     "pts": 2,
+     "text": "Evidence that would change the view"
+    }
+   ],
+   "fullMark": "A full-mark answer works out the payback ($90 / $25 = 3.6 months) and states a clear threshold for changing its mind."
+  },
+  {
+   "id": "eh-s2",
+   "lesson": "eharmony-decision",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.27-31, p.33",
+   "inferred": true,
+   "stem": "Cadence matches mid-career engineers with senior mentors using a 90-question profile. Sign-up takes 40 minutes. JobHub, a large job site, has 50 times more users and a 2-minute sign-up. JobHub could copy the long profile, but says it would slow its main business. A Cadence member costs $150 to acquire and stays 18 months at $20 a month.\n\nDefinition: A trade-off exists when an activity that serves one customer group makes the firm worse for another, so a rival who copies must give up part of its own business.\n\n(1) Why might the mentoring segment be a good segment to compete in, and why has JobHub not entered? (2) Is JobHub a threat to Cadence? Use case facts.",
+   "concepts": [
+    {
+     "label": "Segment is attractive: revenue vs acquisition cost",
+     "any": [
+      "$360",
+      "18 months",
+      "$150",
+      "pays back",
+      "retention"
+     ]
+    },
+    {
+     "label": "Names JobHub as the specific rival and its trade-off",
+     "any": [
+      "jobhub",
+      "sign-up",
+      "slow",
+      "trade-off",
+      "tradeoff"
+     ]
+    },
+    {
+     "label": "Explains why a long profile is hard to copy",
+     "any": [
+      "trade-off",
+      "tradeoff",
+      "give up",
+      "main business"
+     ]
+    },
+    {
+     "label": "Judges threat conditionally (separate product, acquisition)",
+     "any": [
+      "separate",
+      "acquire",
+      "buy",
+      "if ",
+      "threat"
+     ]
+    },
+    {
+     "label": "Names what to watch",
+     "any": [
+      "watch",
+      "evidence",
+      "monitor",
+      "would change"
+     ]
+    }
+   ],
+   "model": "(1) The segment looks good: a member pays about $360 ($20 x 18 months) against $150 to acquire, so it pays back in about 7.5 months. JobHub has not entered because its fast sign-up is built for volume; copying a 40-minute profile would slow sign-ups and hurt its main business. That trade-off protects Cadence. (2) JobHub is a limited threat in its current form. It becomes a threat if it launches mentoring as a separate product, or buys a firm like Cadence, because then it does not give up its main business. Cadence should watch for a separate JobHub brand and track its own retention to hold the $360 vs $150 advantage.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Segment economics from case numbers"
+    },
+    {
+     "pts": 2,
+     "text": "Trade-off explains why JobHub stays out"
+    },
+    {
+     "pts": 2,
+     "text": "Threat judged against specific conditions"
+    },
+    {
+     "pts": 2,
+     "text": "What to watch"
+    }
+   ],
+   "fullMark": "A full-mark answer separates 'cannot copy' from 'will not copy while the trade-off lasts'."
+  },
+  {
+   "id": "eh-x1",
+   "lesson": "eharmony-decision",
+   "area": "R",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.32",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what are the four parts of the eHarmony assignment, and why does Part D matter?",
+   "concepts": [
+    {
+     "label": "Part A: customer original vs now",
+     "any": [
+      "customer",
+      "original",
+      "now"
+     ]
+    },
+    {
+     "label": "Part B: three alternatives with move, target and what is given up",
+     "any": [
+      "three alternatives",
+      "3 alternatives",
+      "give up",
+      "move"
+     ]
+    },
+    {
+     "label": "Part C: 3-4 criteria in a decision matrix",
+     "any": [
+      "criteria",
+      "matrix"
+     ]
+    },
+    {
+     "label": "Part D: strongest argument against, assumption, evidence that changes your mind",
+     "any": [
+      "strongest",
+      "assumption",
+      "evidence"
+     ]
+    }
+   ],
+   "model": "Part A says who the customer was and who it is now. Part B gives three different moves, each with a target customer and what the firm gives up. Part C picks the best one using three or four criteria in a matrix. Part D tests the choice: state the strongest argument against it, name the assumption it depends on, and say what evidence would make you change your mind. It matters because every recommendation can be wrong, and the exam rewards a committed answer that knows its weak point.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Part A"
+    },
+    {
+     "pts": 1,
+     "text": "Part B"
+    },
+    {
+     "pts": 1,
+     "text": "Part C"
+    },
+    {
+     "pts": 1,
+     "text": "Part D and why it matters"
+    }
+   ],
+   "fullMark": "A full-mark answer notes that the case facts, not outside research, must support every alternative."
+  },
+  {
+   "id": "av-1",
+   "lesson": "added-value-ikea",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.5-6, p.27",
+   "inferred": true,
+   "stem": "Agri-Link buys crops from 200 small farms and sells to 30 restaurants, with a 15% markup. A farm co-op has just launched its own delivery app that lets restaurants order straight from the farms. Agri-Link's CEO says: 'We have the most customers, so our margin is safe.'",
+   "choices": [
+    "She is right: with 30 restaurants and 200 farms, Agri-Link has a wide base, so its 15% markup is safe.",
+    "She is wrong: the margin depends on added value, and a middleman that is easy to bypass keeps less of it.",
+    "She is wrong: the risk is price pressure, so Agri-Link should negotiate harder with the farms and restaurants to defend its markup.",
+    "She is right: Agri-Link's supply contracts with the 200 farms protect its 15% markup, so the co-op's app cannot reach those farms."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: size does not protect a middleman who can be cut out; the co-op's app lets restaurants order straight from the farms.",
+    "Right: the easier it is to cut you out, the less profitable you are likely to be.",
+    "Mistake: added value is the upper bound on what a firm can capture; bargaining only decides the share within it, and a bypass removes the sale.",
+    "Mistake: nothing in the case says the farms are tied to Agri-Link; the app lets restaurants order straight from them."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "av-2",
+   "lesson": "added-value-ikea",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.14-22",
+   "inferred": true,
+   "stem": "A student says: 'IKEA wins because customers assemble the furniture themselves, so it can charge less.' Which is the better description of IKEA's added value?",
+   "choices": [
+    "The student is right: customer assembly is the main source of IKEA's added value, because the labour customers supply lets IKEA charge less.",
+    "IKEA's added value is its low prices, because lower prices bring more customers and more volume than rivals get.",
+    "IKEA reconfigured the whole furniture system (standard parts, central buying, in-house design, shipping-friendly designs), cutting waste.",
+    "IKEA's added value is its flat-pack product design, which cuts shipping cost per item more than rivals' designs do."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: the lecture says the story goes beyond cheaper prices for doing your own assembly; it is the whole system.",
+    "Mistake: low price is an outcome, not the source; the added value is the system that makes low prices possible.",
+    "Right: added value comes from reconfiguring economic relationships to reduce system-wide waste.",
+    "Mistake: flat-pack is one part of the system; the added value is reconfiguring the whole chain, not a single design feature."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "av-3",
+   "lesson": "added-value-ikea",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.21",
+   "inferred": true,
+   "stem": "A firm invests in standard parts and shared procurement, cutting costs across its supplier network by 20%. A manager says the firm will keep all the savings. What does the IKEA example suggest?",
+   "choices": [
+    "He is right: the firm paid for the investment, so it keeps the 20% savings as the reward for creating them.",
+    "The savings are a collective surplus: customers and suppliers get part, and the firm keeps what its added value allows.",
+    "The savings will mostly pass to customers as lower prices, so the firm earns nothing extra from creating them.",
+    "The savings go to suppliers, since the cost cut happened in their network and they will bargain for the whole of it."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: others bargain for the surplus, and your share is bounded by your added value.",
+    "Right: collective surplus is shared with other members of the ecosystem.",
+    "Mistake: customers and suppliers do share the surplus, but the firm keeps the part its added value allows.",
+    "Mistake: suppliers share in the surplus, but they do not take all of it."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "av-4",
+   "lesson": "added-value-ikea",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.28",
+   "inferred": true,
+   "stem": "Roastly is a restaurant chain famous for its roast chicken. Grocery stores can now learn to roast chicken as well. The CEO sees only a threat. What is the other reading of the slides?",
+   "choices": [
+    "Cut prices to keep customers, because grocers that learn to roast chicken will compete with Roastly on price.",
+    "Treat it as an opportunity: grocers could roast chicken with Roastly's secret sauce, using its unique capability.",
+    "Ignore it: grocers will not roast chicken as well as Roastly does, so the threat is smaller than the CEO thinks.",
+    "Open more restaurants near grocers, so that Roastly keeps its customers by being the closer choice."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: a price cut only responds to the threat and shrinks margin.",
+    "Right: threats and opportunities are two sides of the same coin; the unique capability is what Roastly can leverage.",
+    "Mistake: the slide says grocers can learn to cook chicken easily, so the threat is real, and the opportunity is missed.",
+    "Mistake: this does not use Roastly's unique capability; it only competes on location."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "av-5",
+   "lesson": "added-value-ikea",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.16-20",
+   "inferred": true,
+   "stem": "In a market for bicycles, each supplier uses its own incompatible parts and each shop forecasts alone. Stock-outs and excess stock are common. Every supplier says: 'Fixing this is not worth it for us alone.' What does the lecture say this gap means?",
+   "choices": [
+    "The gap will persist: no single supplier or shop will pay to fix a gap that benefits the whole system.",
+    "It is a gap for a new business that takes on the fixed costs and reconfigures the economic relationships.",
+    "Regulators should require standard parts, since a government can coordinate firms that will not act alone.",
+    "Shops should raise prices to cover the waste, since each shop's stock-outs and excess stock cost it money."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: no single firm can justify the cost, but a new entity can capture the system-wide gain.",
+    "Right: high coordination and fixed costs, with no direct return to any one firm, create an opening for a new arrangement.",
+    "Mistake: not what the lecture says; it points to a new business, not to regulation.",
+    "Mistake: raising prices passes on the waste rather than fixing it."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "av-s1",
+   "lesson": "added-value-ikea",
+   "area": "V",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.5-6, p.22, p.27",
+   "inferred": true,
+   "stem": "PartsLink is a distributor between 40 small repair garages and 5 parts manufacturers. It earns an 18% margin by buying parts in bulk and shipping within a day. Last month two manufacturers launched web ordering for garages, with next-day delivery at the same price. PartsLink's CEO says: 'Garages like us; we have the relationships.'\n\nDefinition: A firm's added value is the best outcome with it in the coalition minus the best outcome without it. It sets the upper bound on what the firm can capture.\n\nHow much of the 18% margin is safe? What should PartsLink do? Commit to an answer and say what evidence would change your mind.",
+   "concepts": [
+    {
+     "label": "Applies the middleman test: how easily PartsLink can be cut out",
+     "any": [
+      "cut out",
+      "bypass",
+      "middleman",
+      "middle man",
+      "go direct"
+     ]
+    },
+    {
+     "label": "Names the specific threat: manufacturers' web ordering",
+     "any": [
+      "manufacturer",
+      "web ordering",
+      "direct"
+     ]
+    },
+    {
+     "label": "Says the margin is at risk because added value is small",
+     "any": [
+      "added value",
+      "added-value",
+      "upper bound",
+      "at risk"
+     ]
+    },
+    {
+     "label": "Proposes a capability that reconfigures the system",
+     "any": [
+      "stock",
+      "forecast",
+      "data",
+      "capabilit",
+      "reconfigur"
+     ]
+    },
+    {
+     "label": "Names evidence that would change the view",
+     "any": [
+      "evidence",
+      "if ",
+      "would change"
+     ]
+    }
+   ],
+   "model": "Little of the 18% is safe. PartsLink's added value is mostly bulk buying and one-day shipping, and the manufacturers now offer next-day delivery at the same price, so garages can cut PartsLink out and PartsLink's added value shrinks. Relationships alone do not set the margin. PartsLink should find a capability the manufacturers cannot easily match: for example, a multi-brand parts stock near the garages with demand forecasting that reduces garages' waiting time and stock-outs. I would change my mind if garages stay with PartsLink after the manufacturers' offer for six months at the same price, which would show customers value something else PartsLink gives.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Middleman test applied"
+    },
+    {
+     "pts": 2,
+     "text": "Margin judged against added value"
+    },
+    {
+     "pts": 2,
+     "text": "Proposes a capability that reconfigures the chain"
+    },
+    {
+     "pts": 2,
+     "text": "Evidence to change the mind"
+    }
+   ],
+   "fullMark": "A full-mark answer also says how value would be shared with garages and manufacturers."
+  },
+  {
+   "id": "av-x1",
+   "lesson": "added-value-ikea",
+   "area": "I",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 8 Creating Strategy- Deliberate and Emergent.pdf p.14-27",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what was IKEA's added value, and why was it more than low prices?",
+   "concepts": [
+    {
+     "label": "Furniture system was inefficient",
+     "any": [
+      "inefficien",
+      "no standard",
+      "stock-out",
+      "excess"
+     ]
+    },
+    {
+     "label": "No single firm found fixing it worth it",
+     "any": [
+      "no single",
+      "fixed cost",
+      "transaction cost"
+     ]
+    },
+    {
+     "label": "IKEA reconfigured the chain (standard parts, central procurement, designs for shipping)",
+     "any": [
+      "standard",
+      "central",
+      "shipping",
+      "reconfigur",
+      "in-house design"
+     ]
+    },
+    {
+     "label": "Surplus shared with customers and suppliers",
+     "any": [
+      "share",
+      "customers",
+      "suppliers"
+     ]
+    }
+   ],
+   "model": "The furniture system wasted money: many designs, no standard parts, a decentralised supply chain, and forecasting errors that caused excess stock and stock-outs. No single firm found fixing it worth the fixed costs. IKEA took on those costs and reconfigured the chain: standard components across designs, central procurement, in-house design, and designs made for shipping and storage. The savings were shared with end users and suppliers. So its added value was a new arrangement of the system, not just low prices from self-assembly.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "System was inefficient"
+    },
+    {
+     "pts": 1,
+     "text": "Why no one fixed it"
+    },
+    {
+     "pts": 1,
+     "text": "What IKEA changed"
+    },
+    {
+     "pts": 1,
+     "text": "Surplus shared"
+    }
+   ],
+   "fullMark": "A full-mark answer adds the middleman test: IKEA's new system is hard to cut out because it reshaped the whole chain."
+  },
+  {
+   "id": "dv-1",
+   "lesson": "diversification-value",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.7, p.17, p.46",
+   "inferred": true,
+   "stem": "SnackCo, a packaged-snack maker, sees pet insurance growing 15% a year with high margins. The board says: 'It is attractive, let us enter.' SnackCo has no insurance licence, no actuaries and no shared customers.",
+   "choices": [
+    "Enter: 15% growth and high margins show the market is attractive, so SnackCo can earn more than it does in snacks.",
+    "Enter: adding pet insurance gives SnackCo a second business, which lowers its overall risk and so creates value.",
+    "Do not enter for this reason alone: nothing shows SnackCo adds value to pet insurance that others could not.",
+    "Enter now and build the licence, actuaries and customer links later, since the market is growing at 15%."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: market attractiveness alone does not create value for the corporation.",
+    "Mistake: risk reduction is a reason firms diversify, but it does not by itself create value.",
+    "Right: the corporation must add value over and above what the business would earn on its own.",
+    "Mistake: looking for the link after entry risks illusory synergies; the board has not named what SnackCo adds."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "dv-2",
+   "lesson": "diversification-value",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.13",
+   "inferred": true,
+   "stem": "Two units of Brightway both run delivery trucks that are often half empty. Merging delivery would save $2.0M a year, but extra scheduling staff and systems would cost $2.5M a year.",
+   "choices": [
+    "Merge: sharing delivery trucks removes the half-empty trips, so the $2.0M saving makes the merger worth doing.",
+    "Do not merge for this reason: the $2.0M saving is below the $2.5M coordination cost, a loss of $0.5M a year.",
+    "Merge: the $2.5M staff and systems cost is a start-up cost that will fall away, so the $2.0M saving wins over time.",
+    "Do not merge: $2.5M a year is more than the $2.0M saved, so the merger loses $2.5M a year."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: scope economies must save more than they cost to coordinate; the staff and systems cost $2.5M.",
+    "Right: $2.0M saved minus $2.5M of coordination cost is a loss.",
+    "Mistake: the $2.5M is a yearly cost, like the $2.0M saving, so the loss is $0.5M every year.",
+    "Mistake: the loss is the difference, $2.5M - $2.0M = $0.5M a year, not the whole $2.5M."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "calculation"
+   ]
+  },
+  {
+   "id": "dv-3",
+   "lesson": "diversification-value",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.13, p.15",
+   "inferred": true,
+   "stem": "A telecom firm sells TV, internet and mobile in one bundle with one bill. Customers say they like the simplicity and few switch. Which mechanism creates the value here?",
+   "choices": [
+    "Push down costs through economies of scope, because one company running three services spends less on shared networks and billing.",
+    "Push up willingness to pay through bundling and one-stop shopping: customers value one provider and one bill.",
+    "Spread capital across businesses, so that cash from one service funds the others.",
+    "Block competitors from entering, since a bundle of three services is hard for a new rival to match."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the case describes what customers value, not cost savings.",
+    "Right: cross-selling, bundles and one-stop shopping raise willingness to pay.",
+    "Mistake: nothing in the case is about capital allocation.",
+    "Mistake: nothing in the case is about blocking competitors; customers stay for simplicity."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "misread",
+    "misread"
+   ]
+  },
+  {
+   "id": "dv-4",
+   "lesson": "diversification-value",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.20, p.28",
+   "inferred": true,
+   "stem": "MedGroup owns a dental-supply unit. Alone it is worth $400M. A buyer that already supplies 3,000 dental clinics would pay $550M. The unit shares no customers, plants or brands with MedGroup's other units.",
+   "choices": [
+    "Keep it: diversification lowers risk, so a group with several units is safer than a single supplier.",
+    "Keep it: a $400M unit is worth more inside a big group because the group's size and brand help it.",
+    "Consider selling: the buyer values the unit at $550M against $400M, and MedGroup adds no specific link to it.",
+    "Keep it and invest: the unit is worth $400M now, and extra investment could lift it above the buyer's $550M."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: risk reduction is not a corporate advantage by itself.",
+    "Mistake: nothing in the case shows size helps this unit; it shares no customers, plants or brands.",
+    "Right: the 'better off' test fails: another owner creates more value, and divestiture is often associated with positive performance.",
+    "Mistake: MedGroup shares no customers, plants or brands with the unit, so it adds no link that makes it the better owner."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "dv-5",
+   "lesson": "diversification-value",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.19",
+   "inferred": true,
+   "stem": "A beverage maker buys a juice brand, claiming 'distribution synergies'. But the juice brand sells through different retailers, needs refrigerated trucks, and has different shelf rules. After two years the combined business earns less than the two did apart.",
+   "choices": [
+    "The synergies were illusory: the link was assumed, not checked; retailers, trucks and shelf rules all differ.",
+    "The synergies were real, but the combined business lost them when the juice market weakened over the two years.",
+    "The link was real, but the beverage maker paid too high a price for the juice brand, so the premium absorbed the gains.",
+    "The maker should have bought a bigger juice brand, since a larger brand has more distribution to share."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: Quaker-Snapple is the example; check the specific link before buying.",
+    "Mistake: the case shows no shared channels, so there was no real synergy to lose.",
+    "Mistake: the retailers, trucks and shelf rules all differ, so there was no real link to pay for.",
+    "Mistake: size does not fix a missing link; the retailers, trucks and shelf rules would still differ."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "dv-s1",
+   "lesson": "diversification-value",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.13, p.19-20, p.46-47",
+   "inferred": true,
+   "stem": "Kestrel Group makes premium kitchen appliances, sold through 600 showrooms with trained kitchen designers. It is considering three options for its next $30M: (A) cabinetry, sold in the same showrooms, to the same customers who buy a kitchen as a whole; the designers would sell both; (B) a pet-food unit it inherited, sold in supermarkets with separate staff; (C) a budget appliance line sold in big-box stores under a new brand.\n\nDefinition: A business creates corporate advantage when it is worth more inside the firm than on its own or with another owner because of a specific link to the rest of the firm.\n\nIn one sentence, make a recommendation: the move, the business it centres on, and what Kestrel stops doing. Then support it and give the strongest argument against it.",
+   "concepts": [
+    {
+     "label": "One-sentence recommendation with move, business and what stops",
+     "any": [
+      "cabinet",
+      "sell the pet",
+      "divest",
+      "stop"
+     ]
+    },
+    {
+     "label": "Names the specific link (showrooms, designers, same customer)",
+     "any": [
+      "showroom",
+      "designer",
+      "same customer",
+      "link"
+     ]
+    },
+    {
+     "label": "Explains why pet food or budget line has no link",
+     "any": [
+      "pet food",
+      "supermarket",
+      "big-box",
+      "budget",
+      "separate"
+     ]
+    },
+    {
+     "label": "Applies the 'worth more inside' test or coordination costs",
+     "any": [
+      "worth more",
+      "better off",
+      "coordination",
+      "another owner"
+     ]
+    },
+    {
+     "label": "Gives the strongest objection",
+     "any": [
+      "strongest",
+      "against",
+      "objection",
+      "risk"
+     ]
+    }
+   ],
+   "model": "Recommendation: put the $30M into cabinetry, sold through Kestrel's showrooms by its designers, and sell the pet-food unit. Cabinetry has a specific link: the same showrooms, designers and customers who buy a whole kitchen, so Kestrel can cross-sell and bundle, and the extra coordination is small. Pet food has no shared customers, staff or channel, so it is probably worth more with another owner. The budget line uses a new brand and big-box stores, so it shares little and could blur the premium brand. The strongest argument against: designers may not sell cabinetry well and showroom space is limited, so the link could be weaker than assumed. I would change my mind if a pilot in 20 showrooms shows low cabinetry attach rates.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Clear one-sentence recommendation"
+    },
+    {
+     "pts": 2,
+     "text": "Specific link identified"
+    },
+    {
+     "pts": 2,
+     "text": "Rejects B and C with case facts"
+    },
+    {
+     "pts": 2,
+     "text": "Strongest argument and evidence"
+    }
+   ],
+   "fullMark": "A full-mark answer compares the likely gain (cross-sell, bundle) with the coordination cost and says what would change the choice."
+  },
+  {
+   "id": "dv-x1",
+   "lesson": "diversification-value",
+   "area": "V",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.7, p.13, p.20, p.46",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: when does diversification create value, and when does it only make the firm bigger?",
+   "concepts": [
+    {
+     "label": "Corporate advantage: whole worth more than the sum of the parts",
+     "any": [
+      "more than the sum",
+      "corporate advantage",
+      "worth more"
+     ]
+    },
+    {
+     "label": "Test: better off inside than stand-alone or with another owner",
+     "any": [
+      "stand-alone",
+      "stand alone",
+      "another owner",
+      "better off"
+     ]
+    },
+    {
+     "label": "Two routes: cost savings or higher willingness to pay, net of coordination costs",
+     "any": [
+      "scope",
+      "cross-sell",
+      "bundle",
+      "coordination",
+      "willingness"
+     ]
+    },
+    {
+     "label": "Weak reasons: risk, attractive market, growth",
+     "any": [
+      "risk",
+      "attractive",
+      "bigger",
+      "growth"
+     ]
+    }
+   ],
+   "model": "Diversification creates value when the corporation adds something to a business that the business could not get alone or with another owner. This corporate advantage comes from a specific link: sharing activities that cut cost, or cross-selling and bundling that raise willingness to pay. In both cases the gain must be bigger than the coordination costs. If the reason is that a market is attractive, that risk is spread, or that the firm wants to grow, the firm gets bigger but not better.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Corporate advantage idea"
+    },
+    {
+     "pts": 1,
+     "text": "Better-off test"
+    },
+    {
+     "pts": 1,
+     "text": "Two routes net of coordination costs"
+    },
+    {
+     "pts": 1,
+     "text": "Weak reasons"
+    }
+   ],
+   "fullMark": "A full-mark answer uses Disney's characters as the specific link and notes where it stops fitting."
+  },
+  {
+   "id": "vi-1",
+   "lesson": "vertical-integration",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.24-25",
+   "inferred": true,
+   "stem": "Carvo makes sports cars. One supplier builds a special die for Carvo's body panel that has no use for any other customer. The supplier refuses to invest unless Carvo promises to buy for 10 years. Carvo worries the supplier could later raise prices.",
+   "choices": [
+    "Buy the die on the spot market, because markets spread the risk across many suppliers and hold prices down.",
+    "Bring the work in-house or use a tight long-term contract: a highly specific asset creates hold-up risk.",
+    "Rely on trust: a supplier that has invested in the die has every reason to keep the relationship, so prices will stay fair.",
+    "Source the panel from two suppliers, so Carvo can switch if one raises prices."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: a spot market does not protect a firm that depends on a specific asset; no other customer uses the die.",
+    "Right: investment in highly specific assets, and likely hold-up, are reasons to integrate or tie by contract.",
+    "Mistake: this ignores the hold-up risk; once the die exists, the supplier has its own reason to raise prices.",
+    "Mistake: the die is specific to Carvo, so a second supplier would also need a die and ask for the same promise."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "vi-2",
+   "lesson": "vertical-integration",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.26",
+   "inferred": true,
+   "stem": "A phone maker wants to build its own chip plant for $2B. Chip technology changes every 18 months and demand for its phones is very uncertain.",
+   "choices": [
+    "Build: making its own chips removes the supplier's markup, so it gives the phone maker a lasting cost advantage over rivals.",
+    "Build: a $2B plant is a barrier to entry that keeps rivals from matching the phone maker's chips.",
+    "Be careful: integration can lock in obsolete technology and cut flexibility; an alliance or long-term contract may fit better.",
+    "Buy a competitor's plant: it starts production sooner and avoids the cost of building one from scratch."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: internal suppliers are not subject to market discipline and can cost more.",
+    "Mistake: barriers are an advantage, but they do not outweigh the flexibility cost here.",
+    "Right: uncertain demand and changing technology are disadvantages of integration.",
+    "Mistake: this still raises sunk costs in the same risky, fast-changing technology."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "vi-3",
+   "lesson": "vertical-integration",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.26",
+   "inferred": true,
+   "stem": "After Gorda Foods integrated backward into packaging, its in-house packaging division now charges 15% above the market price, and plant managers must use it. Costs are up. A director says: 'It is ours, so the cost does not matter.'",
+   "choices": [
+    "Agree: the packaging division is inside the firm, so the 15% premium only moves money between units and adds no cost to the firm as a whole.",
+    "Disagree: internal suppliers face no market discipline; benchmark against outside prices or let units buy outside.",
+    "Disagree: the 15% premium shows integration was a mistake, so Gorda should sell the division and buy packaging outside.",
+    "Agree: integration protects quality, and the quality control inside the firm is worth the 15% extra cost."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the 15% extra cost flows through to the firm's total cost; costs are already up.",
+    "Right: a disadvantage of integration is cost disadvantages of internal supply, because internal suppliers are not subject to market forces.",
+    "Mistake: integration can be right when benefits exceed costs; the fix here is market discipline, not selling the division at once.",
+    "Mistake: quality control is an advantage, but the case does not mention it and it does not justify the cost."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "vi-4",
+   "lesson": "vertical-integration",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.27",
+   "inferred": true,
+   "stem": "Freshbowl, a restaurant chain, wants reliable vegetables. Buying farms would cost $80M and require farming skills. Its current spot-market buying causes shortages every summer.",
+   "choices": [
+    "Buy farms: owning them is the way to guarantee supply, so the $80M is justified by the summer shortages.",
+    "Do nothing: summer shortages are a normal cost of fresh produce, and the chain can absorb them.",
+    "Try long-term contracts or an alliance with a few farms first; they capture much of the benefit at lower cost.",
+    "Add a second spot-market supplier for the summer months, so a shortage at one supplier is covered by the other."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: there is a continuum between spot buying and full ownership, so buying is not the only way.",
+    "Mistake: the case shows a real problem, with shortages every summer.",
+    "Right: alliances and long-term contracts sit between spot market and integration.",
+    "Mistake: shortages come from the spot market itself, so a second spot supplier faces the same summer shortage."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "vi-5",
+   "lesson": "vertical-integration",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.23",
+   "inferred": true,
+   "stem": "Pellar sells shoes through independent stores that earn a 25% margin. Pellar's CEO says: 'Let us open our own stores and keep the 25%.' Running stores needs real estate, staff and inventory that Pellar has never managed.",
+   "choices": [
+    "Correct: by opening its own stores Pellar captures the full 25% margin as extra profit on every pair sold.",
+    "Correct: stores earn a 25% margin for the shoe brands that run them, so Pellar will earn the same on the ones it opens.",
+    "Incomplete: the 25% covers the cost of running stores, so Pellar must weigh profit against cost and skill.",
+    "Wrong: forward integration does not help a brand, because independent stores usually sell better than owned ones."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: forward integration captures profit beyond activity costs, not the whole margin.",
+    "Mistake: store margin is not free profit; it pays for real estate, staff and inventory.",
+    "Right: ask whether the activity is best housed inside the firm, and count the costs.",
+    "Mistake: forward integration can give control of brand and marketing; the question is cost and ability."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "vi-s1",
+   "lesson": "vertical-integration",
+   "area": "I",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.23-27",
+   "inferred": true,
+   "stem": "Oakhaven Dairy makes premium yoghurt. It buys milk from 30 farms at market prices (many other buyers would take the same milk). It sells through two national grocers that together buy 80% of its output. Its filling line uses a packaging machine made by one supplier; the machine only works with Oakhaven's cup design, and the supplier has hinted at a price rise. The CEO is thinking of (a) buying the farms, (b) opening its own shops, (c) bringing the packaging machine production in-house.\n\nDefinition: Vertical integration means keeping an activity inside the firm instead of buying it. It helps when assets are highly specific and hold-up is likely; it hurts when flexibility and market discipline matter.\n\nWhich activity, if any, should Oakhaven bring in-house, and which should it not? Give reasons using case facts.",
+   "concepts": [
+    {
+     "label": "Picks the packaging machine as the activity with hold-up risk",
+     "any": [
+      "packaging",
+      "machine",
+      "hold-up",
+      "hold up",
+      "specific"
+     ]
+    },
+    {
+     "label": "Says farms should stay on market terms",
+     "any": [
+      "farms",
+      "market",
+      "many other buyers",
+      "standard"
+     ]
+    },
+    {
+     "label": "Says own shops are a different capability and do not remove grocer power",
+     "any": [
+      "shop",
+      "grocer",
+      "capabilit",
+      "different"
+     ]
+    },
+    {
+     "label": "Mentions the middle path (long-term contract or alliance)",
+     "any": [
+      "long-term",
+      "contract",
+      "alliance",
+      "second source"
+     ]
+    },
+    {
+     "label": "Names a cost or an evidence point that would change the view",
+     "any": [
+      "cost",
+      "flexib",
+      "evidence",
+      "if "
+     ]
+    }
+   ],
+   "model": "Oakhaven should secure the packaging machine, and leave milk supply and retail alone. The machine is a highly specific asset: it only works with Oakhaven's cup, and the single supplier is hinting at higher prices, so hold-up is likely. A long-term contract with price terms, or bringing production in-house, protects Oakhaven. The farms should stay on market terms because many buyers take the same milk, so Oakhaven can buy at market price without risk, and owning farms would add costs and farming skills it lacks. Own shops would not reduce grocer power in a useful way and need a different capability. I would change my mind if the supplier refuses a long-term contract, which makes in-house production worth its cost.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Packaging machine with hold-up reasoning"
+    },
+    {
+     "pts": 2,
+     "text": "Keeps farms on market terms"
+    },
+    {
+     "pts": 2,
+     "text": "Rejects shops with case facts"
+    },
+    {
+     "pts": 2,
+     "text": "Middle path and what would change the view"
+    }
+   ],
+   "fullMark": "A full-mark answer compares the cost of in-house production with the price rise risk."
+  },
+  {
+   "id": "vi-x1",
+   "lesson": "vertical-integration",
+   "area": "P",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.23-27",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: how do you decide whether to make or buy an activity, and what is between the two?",
+   "concepts": [
+    {
+     "label": "Make-or-buy question: inside the firm or outside?",
+     "any": [
+      "make",
+      "buy",
+      "in-house",
+      "outsourc"
+     ]
+    },
+    {
+     "label": "Benefits of integrating (control, supply, specific assets)",
+     "any": [
+      "control",
+      "supply",
+      "specific",
+      "hold-up",
+      "quality"
+     ]
+    },
+    {
+     "label": "Costs of integrating (coordination, lost flexibility, no market discipline)",
+     "any": [
+      "coordination",
+      "flexib",
+      "discipline",
+      "cost"
+     ]
+    },
+    {
+     "label": "Alliances and long-term contracts as middle path",
+     "any": [
+      "alliance",
+      "long-term",
+      "contract"
+     ]
+    }
+   ],
+   "model": "The question is whether an activity is best kept inside the firm or bought from outside. Integrating helps when you need control, assured supply, quality, or must invest in assets that only fit you, which creates hold-up risk if you buy. It costs more in coordination, can lock you into old technology, and removes market discipline from your own suppliers. Between the two are alliances and long-term contracts, which capture many benefits without the bureaucracy.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Make-or-buy question"
+    },
+    {
+     "pts": 1,
+     "text": "Benefits"
+    },
+    {
+     "pts": 1,
+     "text": "Costs"
+    },
+    {
+     "pts": 1,
+     "text": "Middle path"
+    }
+   ],
+   "fullMark": "A full-mark answer applies the idea to one example, such as Starbucks."
+  },
+  {
+   "id": "bo-1",
+   "lesson": "blue-ocean",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.24-25",
+   "inferred": true,
+   "stem": "Grandview Hotels adds a spa, bigger TVs and a rooftop bar to its mid-priced rooms and raises prices 15%. Its CEO calls this 'our blue ocean'. Its customers are the same business travellers its rivals serve.",
+   "choices": [
+    "Correct: new features such as a spa, bigger TVs and a rooftop bar open a new market space beyond the rivals' offers.",
+    "Correct: a 15% price rise that customers accept shows Grandview has found demand its rivals do not serve.",
+    "Incorrect: it adds features for the same customers at higher cost; nothing is eliminated or reduced and no non-users are reached.",
+    "Incorrect: a blue ocean needs new technology, and a spa and bigger TVs are not a technology breakthrough."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: adding features is a red-ocean move that trades more value for more cost.",
+    "Mistake: a price rise does not prove new demand; the customers are the same business travellers.",
+    "Right: value innovation lifts buyer value and lowers cost at once, reaching new demand.",
+    "Mistake: blue ocean is not technology-driven; the issue here is no cost reduction and no new customers."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "bo-2",
+   "lesson": "blue-ocean",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.20",
+   "inferred": true,
+   "stem": "A grocery chain wants to cut cost without losing buyer value. A survey shows few shoppers use coupons or care about them, and shoppers rate fresh-produce quality as very important. Which move fits the 'Eliminate' action?",
+   "choices": [
+    "Reduce produce variety to the best sellers, since fewer lines cut cost and most shoppers buy only a few kinds.",
+    "Drop the coupon programme: few shoppers use or care about coupons, so it saves cost without losing buyer value.",
+    "Reduce store hours, because fewer open hours cut staffing cost and the chain can run fewer shifts.",
+    "Create a loyalty app for shoppers, since it adds a factor the industry does not offer."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: this is a 'Reduce' move the survey does not support; only coupons are shown to matter little to shoppers.",
+    "Right: eliminate factors whose removal does not affect utility and improves cost.",
+    "Mistake: the survey does not show shoppers care little about hours; this is a guess, not an elimination.",
+    "Mistake: this is a 'Create' move; the stem asks which move fits 'Eliminate'."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "bo-3",
+   "lesson": "blue-ocean",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.17-18, p.25",
+   "inferred": true,
+   "stem": "FitBox must choose. Option 1: cut prices 10% to take members from nearby gyms. Option 2: design a short, low-cost home-and-park programme for the many people who never join a gym because of cost, intimidation and time.",
+   "choices": [
+    "Option 1: cutting prices 10% targets proven demand from gym members who already pay, so the risk is lower.",
+    "Option 2: it reaches non-users with a different set of activities instead of fighting rivals for members.",
+    "Both options are blue ocean: cutting price 10% also changes what customers get from FitBox.",
+    "Neither option is blue ocean: FitBox runs a gym business, and a new market space needs a new kind of business."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: it competes in an existing market on price, which is a red-ocean move.",
+    "Right: blue ocean is not about stealing customers but reaching non-users.",
+    "Mistake: Option 1 only takes members from rivals; it is a red-ocean move.",
+    "Mistake: Option 2 reaches non-users with a different set of activities; blue ocean does not need a new kind of business or technology."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "bo-4",
+   "lesson": "blue-ocean",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.12-13, p.33",
+   "inferred": true,
+   "stem": "A small chain sells 800 products, only a few brands, in small stores with no coupons and low prices. Large rival MegaMart, with 40,000 products, could copy it but does not. Why is that most likely?",
+   "choices": [
+    "MegaMart's managers lack the skill to run small stores with few brands, so they cannot copy the chain.",
+    "Copying would force MegaMart to drop what its own customers expect; the trade-offs are expensive for it.",
+    "The small chain holds a patent on small, low-price stores, so copying it would be illegal for MegaMart.",
+    "MegaMart has not noticed the small chain, because a rival with only 800 products is too small to appear in its market reports."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the case says MegaMart could copy; the issue is the cost of the trade-off, not a skill gap.",
+    "Right: trade-offs mute rivalry by making imitation expensive for others.",
+    "Mistake: nothing indicates legal protection, and the case says MegaMart could copy.",
+    "Mistake: nothing in the case says MegaMart is unaware. It could copy, but copying would force it to drop what its own customers expect."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "misread",
+    "misread"
+   ]
+  },
+  {
+   "id": "bo-5",
+   "lesson": "blue-ocean",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.25",
+   "inferred": true,
+   "stem": "An analyst says: 'Blue ocean strategy only works for small start-ups with new technology. Our 90-year-old bank cannot do it.'",
+   "choices": [
+    "She is right: only young firms can create new market space, because an old bank is tied to its existing customers.",
+    "She is right: blue ocean needs a new invention, and a 90-year-old bank has no new technology to offer.",
+    "She is wrong: blue ocean is not technology-driven, and incumbents can use it as well as new firms.",
+    "She is wrong: blue ocean is about taking customers from rivals, which a bank with 90 years of customers is well placed to do."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: the misconceptions slide says it is not only for small or young firms.",
+    "Mistake: it often recombines existing technology.",
+    "Right: both incumbents and new firms can do it.",
+    "Mistake: blue ocean reaches non-users with a different set of activities; it is not about stealing customers."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "bo-s1",
+   "lesson": "blue-ocean",
+   "area": "V",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.20-25",
+   "inferred": true,
+   "stem": "Rival coffee shops compete on bean variety, barista skill, seating space and loyalty cards. Many people never visit cafes: queues are long, menus are confusing and a cup costs $6. A new chain, QuickCup, plans kiosks in offices and stations with 5 drinks, a 30-second service, and a $2.50 price. It will have no seating and no loyalty card.\n\nDefinition: Value innovation lowers cost by eliminating and reducing factors, and raises buyer value by raising and creating factors, at the same time. The four actions are Eliminate, Reduce, Raise, Create.\n\nIs QuickCup a blue ocean strategy? Use the four actions, name one trade-off it accepts, and explain why rivals will find it hard to copy.",
+   "concepts": [
+    {
+     "label": "Gives a verdict with the test: new demand and value innovation",
+     "any": [
+      "blue ocean",
+      "value innovation",
+      "non-user",
+      "non user",
+      "new demand"
+     ]
+    },
+    {
+     "label": "Uses the four actions with case facts",
+     "any": [
+      "eliminate",
+      "reduce",
+      "raise",
+      "create"
+     ]
+    },
+    {
+     "label": "Names the trade-off (no seating, 5 drinks)",
+     "any": [
+      "seating",
+      "5 drinks",
+      "trade-off",
+      "tradeoff",
+      "give up"
+     ]
+    },
+    {
+     "label": "Explains why rivals find it hard to copy",
+     "any": [
+      "copy",
+      "rival",
+      "hard",
+      "expensive",
+      "customers expect"
+     ]
+    },
+    {
+     "label": "Names an assumption or evidence",
+     "any": [
+      "assum",
+      "evidence",
+      "if "
+     ]
+    }
+   ],
+   "model": "Yes, QuickCup is close to a blue ocean because it targets non-users with a different set of activities and lowers cost while raising value for them. Eliminate: seating and loyalty cards. Reduce: menu variety (5 drinks) and barista craft. Raise: speed (30 seconds) and convenience (offices, stations). Create: a quick grab-and-go coffee with a low and clear price. The trade-off is that QuickCup cannot serve people who want a place to sit or a large menu. Rivals will find it hard to copy because a full cafe that adds kiosks would clash with its own seating and menu, and speed needs different operations. The claim holds only if non-users really switch; I would change my mind if kiosk sales come mostly from existing cafe customers.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Verdict using value innovation / non-users"
+    },
+    {
+     "pts": 2,
+     "text": "Four actions with case facts"
+    },
+    {
+     "pts": 2,
+     "text": "Trade-off and why hard to copy"
+    },
+    {
+     "pts": 2,
+     "text": "Assumption or evidence"
+    }
+   ],
+   "fullMark": "A full-mark answer notes that sales from existing café customers would show a red-ocean move."
+  },
+  {
+   "id": "bo-x1",
+   "lesson": "blue-ocean",
+   "area": "V",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.23-25",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what is value innovation, and why must it lower cost and raise buyer value at the same time?",
+   "concepts": [
+    {
+     "label": "Lower cost by eliminating and reducing",
+     "any": [
+      "eliminate",
+      "reduce"
+     ]
+    },
+    {
+     "label": "Raise buyer value by raising and creating",
+     "any": [
+      "raise",
+      "create"
+     ]
+    },
+    {
+     "label": "Both together, versus the red-ocean value-cost trade-off",
+     "any": [
+      "trade-off",
+      "tradeoff",
+      "both",
+      "same time",
+      "red ocean"
+     ]
+    },
+    {
+     "label": "Avoid rivals, not just beat them",
+     "any": [
+      "avoid",
+      "non-user",
+      "new market"
+     ]
+    }
+   ],
+   "model": "Value innovation means you do not accept the usual choice between low cost and high value. You eliminate and reduce the factors the industry competes on to cut cost, and you raise and create factors the industry never offered to lift buyer value. Doing both at once lets you leave the existing market and reach non-users, so you avoid rivals as well as beat them. A firm that only adds features raises cost without a new market, which is a red-ocean move.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Eliminate and reduce lower cost"
+    },
+    {
+     "pts": 1,
+     "text": "Raise and create lift value"
+    },
+    {
+     "pts": 1,
+     "text": "Both at once, not a trade-off"
+    },
+    {
+     "pts": 1,
+     "text": "Avoid rivals"
+    }
+   ],
+   "fullMark": "A full-mark answer uses Cirque du Soleil as the example."
+  },
+  {
+   "id": "gs-1",
+   "lesson": "global-strategy",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 12 Global Strategy.pdf p.28, p.46",
+   "inferred": true,
+   "stem": "Bulkmart's low prices at home rest on huge-volume buying, cars-and-big-box shopping, and two powerful chains that sell nothing it cannot match. In Country X, shoppers walk to small daily shops, suppliers are many and small, and a few powerful distributors control access. A manager says: 'Our model won, so it will win here.'",
+   "choices": [
+    "She is right: Bulkmart's huge-volume buying will give it the same cost advantage in Country X, since suppliers there are many.",
+    "She is wrong: the advantage depends on home conditions that Country X lacks, so it may not carry over.",
+    "She is right: low prices appeal to shoppers in most countries, so Bulkmart's price edge carries over to Country X.",
+    "She is wrong mainly because shoppers in Country X earn less, so Bulkmart's home price points would still be too high for them."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: Country X has many small suppliers and powerful distributors, so huge-volume buying does not give the same edge.",
+    "Right: a home advantage depends on suppliers, infrastructure, intermediaries and consumer habits.",
+    "Mistake: price loyalty and habits differ by country; Country X shoppers walk to small daily shops, not cars-and-big-box.",
+    "Mistake: the case gives no income facts. The distances it does show are shopping habits (walking to small daily shops), many small suppliers and powerful distributors."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "gs-2",
+   "lesson": "global-strategy",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 12 Global Strategy.pdf p.43-44",
+   "inferred": true,
+   "stem": "A foreign retailer enters Country Y. Local rules forbid below-cost pricing, ban Sunday trading, and require works councils. Which CAGE distance is hurting the retailer most?",
+   "choices": [
+    "Cultural: differences in language, norms and religion",
+    "Administrative: rules, policies and institutions",
+    "Geographic: physical distance and transport costs",
+    "Economic: differences in income and cost of resources"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: culture covers language, norms and religion, not laws on pricing, trading days and works councils.",
+    "Right: administrative distance covers rules, policies and weak institutions, as in Germany's works councils and below-cost pricing rules.",
+    "Mistake: geography covers physical distance and transport, and the case names none.",
+    "Mistake: economic distance covers income and the cost of resources, not laws."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "misread",
+    "misread"
+   ]
+  },
+  {
+   "id": "gs-3",
+   "lesson": "global-strategy",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 12 Global Strategy.pdf p.47",
+   "inferred": true,
+   "stem": "Dormart, a large retailer, wants to enter a mature market with three strong local chains that hold the best locations and supplier ties. Which entry route best fits the lecture?",
+   "choices": [
+    "Enter with greenfield stores, since building from scratch costs the least and avoids paying for a rival.",
+    "Buy several tiny chains with under 3% share and poor locations, then grow them into a national network.",
+    "Partner with or acquire a strong local player, because the market is mature and scale matters.",
+    "Export products from overseas to the three local chains, so Dormart needs no stores or supplier ties of its own."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: greenfield suits emerging, fragmented markets; here three strong chains hold the best locations and supplier ties.",
+    "Mistake: this is what Walmart did in Germany and it failed.",
+    "Right: acquisitions and joint ventures with strong players fit mature markets where scale is critical.",
+    "Mistake: not a good match for a retailer that needs local stores and supplier ties."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "gs-4",
+   "lesson": "global-strategy",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 12 Global Strategy.pdf p.14",
+   "inferred": true,
+   "stem": "A phone maker sells one model in 40 countries with the same ads, parts and price logic, and does almost no local adaptation, to get scale. Which international strategy is this?",
+   "choices": [
+    "Multidomestic: adapting products and ads to each country",
+    "Arbitrage: exploiting differences in cost or resources between countries",
+    "Global strategy: standardizing products for scale across countries",
+    "Transnational: balancing standardization with local adaptation"
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: multidomestic puts local responsiveness ahead of standardization.",
+    "Mistake: arbitrage exploits country differences in resources or cost.",
+    "Right: global strategy uses standardization and economies of scale over local responsiveness.",
+    "Mistake: transnational combines both; this firm does not adapt locally."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "gs-5",
+   "lesson": "global-strategy",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 12 Global Strategy.pdf p.31, p.45-46",
+   "inferred": true,
+   "stem": "Fastmart reports a big win in Neighbourland. Its CEO says this proves its strategy is better. Facts: Neighbourland shoppers have habits similar to home, Fastmart bought a local chain with 100 stores, it is next to home, and its main local rival's own plan collapsed.",
+   "choices": [
+    "The CEO is right: a big win in a new country shows that Fastmart's strategy is better than its rivals' and can be repeated.",
+    "The CEO should check how much came from conditions (similar shoppers, a ready chain, nearness, a failed rival) before generalising.",
+    "Neighbourland shows the model travels to nearby countries, so Fastmart should enter the next nearest country the same way.",
+    "The win mostly reflects the rival's collapse, so the CEO should treat it as luck and judge the strategy on far-away countries only."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the win may come from favourable conditions or the rival's failure, which the facts show.",
+    "Right: ask whether success came from a clever strategy or from a failed rival and similar conditions.",
+    "Mistake: success here rests on similar shoppers, a ready chain and a failed rival; the next country may lack these.",
+    "Mistake: too dismissive; similar shoppers, a ready chain and nearness are real conditions, to be weighed before judging the strategy."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "gs-s1",
+   "lesson": "global-strategy",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 12 Global Strategy.pdf p.14, p.43-47",
+   "inferred": true,
+   "stem": "Brightcart is a successful online grocer at home, with one strength: very low delivery cost per order thanks to dense delivery routes. It is considering Country Z, where shoppers buy small baskets daily at street markets, wages are low, three powerful suppliers set terms, and two strong chains hold the best sites and supplier relationships. Brightcart could (a) start alone, (b) buy a chain with 2% share, or (c) form a joint venture with the largest local chain.\n\nDefinition: Greenfield entry suits emerging, fragmented markets; acquisitions or joint ventures with strong players suit mature markets with strong rivals. CAGE = Cultural, Administrative, Geographic, Economic distance.\n\nRecommend an entry mode for Brightcart and name what it must change or give up. Use case facts.",
+   "concepts": [
+    {
+     "label": "Clear mode choice with reason",
+     "any": [
+      "joint venture",
+      "jv",
+      "partner",
+      "option c",
+      "(c)"
+     ]
+    },
+    {
+     "label": "Ties choice to strong local rivals and supplier power",
+     "any": [
+      "strong",
+      "three powerful suppliers",
+      "best sites",
+      "supplier"
+     ]
+    },
+    {
+     "label": "Rejects acquiring a 2% chain or going alone with reasons",
+     "any": [
+      "2%",
+      "alone",
+      "greenfield",
+      "small share"
+     ]
+    },
+    {
+     "label": "Names a home advantage that may not travel (dense routes)",
+     "any": [
+      "dense",
+      "route",
+      "delivery cost",
+      "does not travel",
+      "advantage"
+     ]
+    },
+    {
+     "label": "Names what Brightcart gives up or what evidence would change the view",
+     "any": [
+      "give up",
+      "control",
+      "share",
+      "evidence",
+      "if "
+     ]
+    }
+   ],
+   "model": "Brightcart should form a joint venture with the largest local chain. Country Z is a mature market with two strong chains that hold the best sites and supplier ties, and three powerful suppliers set terms, so entering alone would struggle to win scale. A 2% chain would repeat Walmart's German mistake (small players, poor position). A JV gives access to sites, suppliers and local habits. Brightcart's advantage is dense delivery routes, which depend on shoppers ordering big baskets online; here shoppers buy small baskets daily, so the advantage may not carry. Brightcart must give up control and share profit with the partner, and adapt its model. I would change my mind if a pilot shows high basket value and repeat orders in dense areas.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Mode choice with reason"
+    },
+    {
+     "pts": 2,
+     "text": "Uses rivals and suppliers from the case"
+    },
+    {
+     "pts": 2,
+     "text": "Home advantage may not travel"
+    },
+    {
+     "pts": 2,
+     "text": "What it gives up and what would change the view"
+    }
+   ],
+   "fullMark": "A full-mark answer names which CAGE distance matters most here (economic or cultural) and why."
+  },
+  {
+   "id": "gs-x1",
+   "lesson": "global-strategy",
+   "area": "I",
+   "type": "explain",
+   "level": 2,
+   "source": "Class 12 Global Strategy.pdf p.26-28, p.46",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: why did Walmart's strong home advantage not work in many countries?",
+   "concepts": [
+    {
+     "label": "Advantage: scale, supplier power, logistics, low prices",
+     "any": [
+      "scale",
+      "supplier",
+      "logistics",
+      "low price"
+     ]
+    },
+    {
+     "label": "It depends on local conditions (suppliers, infrastructure, consumers, rules)",
+     "any": [
+      "conditions",
+      "infrastructure",
+      "consumers",
+      "intermediar",
+      "regulat"
+     ]
+    },
+    {
+     "label": "Where conditions differed, it failed (e.g. Brazil, Germany)",
+     "any": [
+      "brazil",
+      "germany",
+      "korea",
+      "china",
+      "japan",
+      "argentina"
+     ]
+    },
+    {
+     "label": "Entry mode also mattered",
+     "any": [
+      "entry",
+      "acquisition",
+      "greenfield",
+      "joint venture"
+     ]
+    }
+   ],
+   "model": "Walmart's advantage was scale, low prices, strong bargaining with suppliers and logistics. These depend on conditions: strong suppliers, easy transport, no powerful intermediaries, consumers who drive to big stores, and no regulatory barriers. In Mexico and Canada they held. In Brazil, Germany and others customers, suppliers, and rules differed, so the advantage did not work. Entry mode also mattered: it bought small, weak players in Germany and few stores in Korea, so it could not reach scale.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Advantage named"
+    },
+    {
+     "pts": 1,
+     "text": "Depends on local conditions"
+    },
+    {
+     "pts": 1,
+     "text": "Examples of failure"
+    },
+    {
+     "pts": 1,
+     "text": "Entry mode"
+    }
+   ],
+   "fullMark": "A full-mark answer uses CAGE to name which distance hurt in which country."
+  },
+  {
+   "id": "fc-1",
+   "lesson": "forecasting-capsim",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Forecasting methods.pdf p.2",
+   "inferred": true,
+   "stem": "Product Dot sold 1,800 units last year but stocked out in the last three months. Segment growth is 12%. A teammate forecasts 1,800 x 1.12 = 2,016 units. What is the problem?",
+   "choices": [
+    "No problem: last year's sales times the growth rate is a sound forecast, since 1,800 x 1.12 = 2,016 units.",
+    "Last year's sales were capped by the stock-out, so use total demand x potential market share x growth.",
+    "Growth should be left out, because the stock-out already lowered sales and the segment may not keep growing.",
+    "He should use the competitor's sales, since a rival that did not stock out shows the true size of demand."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: a stock-out hides the true demand, so 1,800 is below what customers wanted.",
+    "Right: with a stock-out, use potential market share.",
+    "Mistake: growth is part of every version of the forecast.",
+    "Mistake: competitors' sales are not your demand; use total demand times your potential share."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "fc-2",
+   "lesson": "forecasting-capsim",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Forecasting methods.pdf p.4-5",
+   "inferred": true,
+   "stem": "A survey-score forecast says 2,664 units. Before the decision, the Courier shows rival 'Eve' is repositioning into your segment with a lower price. Your teammate says: 'The formula is final.'",
+   "choices": [
+    "He is right: Eve has not yet moved, so the survey formula still reflects the current market and 2,664 is the safe number.",
+    "He is wrong: the survey number is a starting point; adjust it for rivals' moves, pricing and marketing.",
+    "Raise the forecast above 2,664, because a rival moving into the segment confirms it is attractive and draws more customers in.",
+    "Keep 2,664 and wait until Eve wins share before adjusting, since results should drive the forecast."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: the formula uses survey scores, not rivals' next moves; the Courier already shows Eve repositioning into your segment.",
+    "Right: step 3 of the method is competitive and strategic analysis.",
+    "Mistake: a new rival in your segment is more likely to cut your share, especially with a lower price.",
+    "Mistake: waiting for results means missing sales or holding stock."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "fc-3",
+   "lesson": "forecasting-capsim",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Forecasting methods.pdf p.6",
+   "inferred": true,
+   "stem": "A manager says: 'Why make a worst case and a best case? We just need one forecast.' What is the best answer?",
+   "choices": [
+    "It lets the team build to the best case, so no sale is lost to a stock-out.",
+    "It is needed only for the case report; production decisions use the single most likely forecast.",
+    "It limits excess inventory and stock-outs by planning production for a range of demand.",
+    "It replaces competitor analysis: the spread between worst and best case already covers whatever rivals do."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Mistake: building to the best case risks excess inventory; a range limits both excess stock and stock-outs.",
+    "Mistake: the purpose is operational, not for the report.",
+    "Right: the range limits inventory and stock-outs.",
+    "Mistake: competitors still matter; the range does not replace analysing them."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "fc-4",
+   "lesson": "forecasting-capsim",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Forecasting methods.pdf p.7",
+   "inferred": true,
+   "stem": "Five managers sit in a room, discuss, and agree on one estimate. The leader says: 'This is the Delphi method.' What is missing?",
+   "choices": [
+    "Nothing is missing: Delphi is a method in which a group of experts discusses and agrees on one estimate.",
+    "Delphi needs independent, anonymous estimates that are averaged, then revised anonymously.",
+    "They need a longer meeting, because Delphi works when every manager has time to defend an estimate.",
+    "They should apply the probability formula first, then discuss the result until the managers agree."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Mistake: Delphi avoids group discussion pressure by using independent, anonymous estimates.",
+    "Right: Delphi uses independent, anonymous estimates averaged, then revised anonymously.",
+    "Mistake: length is not the issue; discussion in a room is what Delphi avoids.",
+    "Mistake: the formula uses O, L and P estimates, which Delphi can supply, but agreement by discussion is not Delphi."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "fc-n1",
+   "lesson": "forecasting-capsim",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Forecasting methods.pdf p.2",
+   "inferred": true,
+   "stem": "Your product sold 3,120 units last year with no stock-out. The segment grows 9.4%. What is the basic forecast, in units?",
+   "answer": 3413.3,
+   "tol": 1,
+   "unit": "units",
+   "solution": [
+    "Growth factor = 1 + 0.094 = 1.094",
+    "Forecast = 3,120 x 1.094 = 3,413.3"
+   ],
+   "formula": "last year's sales x (1 + growth)",
+   "cause_hint": "forgetting to add 1 to the growth rate",
+   "calc": "3120*1.094"
+  },
+  {
+   "id": "fc-n2",
+   "lesson": "forecasting-capsim",
+   "area": "R",
+   "type": "num",
+   "level": 2,
+   "source": "Forecasting methods.pdf p.7",
+   "inferred": true,
+   "stem": "Optimistic = 3,300 units; pessimistic = 2,700; most likely = 3,000. Using the probability method, what is the worst-case forecast (EV - 2 SD)?",
+   "answer": 2800,
+   "tol": 1,
+   "unit": "units",
+   "solution": [
+    "EV = (3,300 + 4 x 3,000 + 2,700)/6 = 3,000",
+    "SD = (3,300 - 2,700)/6 = 100",
+    "Worst = 3,000 - 2 x 100 = 2,800"
+   ],
+   "formula": "EV - 2 x (O - P)/6",
+   "cause_hint": "dividing by 3 instead of 6, or forgetting to double SD",
+   "calc": "(3300+4*3000+2700)/6 - 2*((3300-2700)/6)"
+  },
+  {
+   "id": "fc-s1",
+   "lesson": "forecasting-capsim",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "points": 7,
+   "source": "Forecasting methods.pdf p.2-7",
+   "inferred": true,
+   "stem": "Product Dot competes in a segment where last year's total demand was 9,500 units, growing 12%. Dot's survey score is 48 and the sum of all scores in the segment is 250. Dot sold 1,800 units last year but stocked out for three months. Rival Eve is moving a product into this segment.\n\nDefinition: survey method = (your score / sum of scores) x (last year's segment demand x growth). Probability method: EV = (O + 4L + P)/6.\n\nGive a forecast for Dot, explain why you do not just use last year's sales x growth, say how Eve changes your view, and give a rough range.",
+   "concepts": [
+    {
+     "label": "Segment demand 9,500 x 1.12 = 10,640",
+     "any": [
+      "10,640",
+      "10640"
+     ]
+    },
+    {
+     "label": "Share 48/250 = 19.2% and units about 2,043",
+     "any": [
+      "19.2",
+      "2,043",
+      "2043",
+      "2,04"
+     ]
+    },
+    {
+     "label": "Says the stock-out caps last year's sales (1,800 x 1.12 = 2,016 understates)",
+     "any": [
+      "stock-out",
+      "stockout",
+      "2,016",
+      "understate"
+     ]
+    },
+    {
+     "label": "Adjusts down for Eve entering the segment",
+     "any": [
+      "eve",
+      "adjust",
+      "lower",
+      "reduce"
+     ]
+    },
+    {
+     "label": "Gives a range and explains why (inventory and stock-out)",
+     "any": [
+      "range",
+      "worst",
+      "best",
+      "10%",
+      "inventory"
+     ]
+    }
+   ],
+   "model": "Segment demand next year is 9,500 x 1.12 = 10,640 units. Dot's share by survey is 48/250 = 19.2%, so the forecast is 10,640 x 0.192 = about 2,043 units. I do not use 1,800 x 1.12 = 2,016 because the stock-out capped last year's sales, so it understates demand. Eve moving into the segment will take some share, so I would lower the number, for example to about 1,900, until I see Eve's price and positioning. A range of plus or minus 10% gives about 1,710 to 2,090. The range helps avoid emergency loans from excess stock and lost sales from stock-outs.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Correct survey-method calculation"
+    },
+    {
+     "pts": 2,
+     "text": "Explains stock-out problem"
+    },
+    {
+     "pts": 1,
+     "text": "Adjusts for Eve"
+    },
+    {
+     "pts": 2,
+     "text": "Range and reason"
+    }
+   ],
+   "fullMark": "A full-mark answer states the 10% range from the adjusted number and says which case feeds production and which feeds marketing."
+  },
+  {
+   "id": "fc-x1",
+   "lesson": "forecasting-capsim",
+   "area": "P",
+   "type": "explain",
+   "level": 2,
+   "source": "Forecasting methods.pdf p.4-6",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: how do you build a demand forecast from survey scores, and why do you adjust it?",
+   "concepts": [
+    {
+     "label": "Share = your score / sum of scores",
+     "any": [
+      "sum of",
+      "share",
+      "divided"
+     ]
+    },
+    {
+     "label": "Segment demand = last year's total x growth",
+     "any": [
+      "growth",
+      "total demand",
+      "industry demand"
+     ]
+    },
+    {
+     "label": "Units = demand x share",
+     "any": [
+      "units",
+      "multiply",
+      "x"
+     ]
+    },
+    {
+     "label": "Adjust for rivals' price, marketing, design and new products",
+     "any": [
+      "competit",
+      "rival",
+      "new product",
+      "adjust"
+     ]
+    }
+   ],
+   "model": "First, find your share: your survey score divided by the sum of all scores in the segment. Second, find next year's segment demand: this year's total industry demand times the growth rate. Third, multiply: demand times your share gives units. Then adjust for competitors: look for trends in price, marketing and design, and new, struggling or moving products. Finally make a best and worst case so you avoid too much stock or lost sales.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Share from scores"
+    },
+    {
+     "pts": 1,
+     "text": "Segment demand"
+    },
+    {
+     "pts": 1,
+     "text": "Units"
+    },
+    {
+     "pts": 1,
+     "text": "Adjustment for competitors"
+    }
+   ],
+   "fullMark": "A full-mark answer works through the 55/288, 12,487 x 1.117 example from the slide."
+  }
+ ]
+}

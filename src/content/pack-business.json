@@ -1,0 +1,3668 @@
+{
+ "lessons": [
+  {
+   "id": "fit",
+   "title": "Strategy = fit + tradeoffs (operational efficiency is not strategy)",
+   "lecture": "Class 1 Introduction to Strategy",
+   "areas": [
+    "I",
+    "V"
+   ],
+   "source": "Class 1 Introduction to Strategy.pdf p.24-30; Class 3 What is Strategy.pdf p.3",
+   "summary": "Tells you whether a firm's edge is a real strategic position or just doing the same things better.",
+   "explain": [
+    "Strategy is a goal-oriented plan. The firm takes a strategic position: it deliberately chooses a set of activities to deliver unique value. It answers two questions: where do we compete, and how do we compete?",
+    "Test 1, fit: the activities must support each other. Excellence in one single activity is not enough.",
+    "Test 2, tradeoffs: taking one path means you cannot take the other at the same time. A tradeoff is real when it puts an economic penalty on a firm that tries to compete in two ways at once. Look for inflexibility. Example: BMW cannot serve all segments and a straddling strategy dilutes its brand.",
+    "Operational efficiency means doing similar activities better than rivals. It may be needed to survive. It is not enough for strategic differentiation. Copying best practice, or improving in isolation, is not strategy.",
+    "Careful: 'fit' and 'tradeoff' can be misused. Anything 'fits' if you look hard enough for relatedness. Show the economic reason: shared capabilities, lower marginal cost, higher marginal revenue."
+   ],
+   "example": "Southwest vs a typical airline: Southwest uses secondary airports, first come first served seating, peanuts and only 737s. A typical airline uses major hubs, assigned seats, code share, meals for sale and many aircraft types. Each Southwest choice supports the others (fit). Adding the typical airline's features would damage them (tradeoffs).",
+   "useWhen": "A question asks if a firm's edge is strategic, if a new activity fits, or if a rival could copy it.",
+   "trap": "Listing features and calling them 'fit' or 'tradeoff' with no economic reason. Or calling a better process 'strategy'.",
+   "emphasis": [
+    {
+     "text": "Sustaining strategic position means making tradeoffs",
+     "source": "Class 1 Introduction to Strategy.pdf p.24"
+    },
+    {
+     "text": "Impose real economic penalties for companies that try to compete in two ways at once",
+     "source": "Class 1 Introduction to Strategy.pdf p.26"
+    },
+    {
+     "text": "Misuse of 'fit' and 'tradeoffs' can be used to justify any set of activities",
+     "source": "Class 1 Introduction to Strategy.pdf p.27"
+    },
+    {
+     "text": "Operational efficiency: may be necessary for survival but not sufficient for strategic differentiation",
+     "source": "Class 1 Introduction to Strategy.pdf p.29"
+    },
+    {
+     "text": "Not enough just to have differentiated product features",
+     "source": "Class 1 Introduction to Strategy.pdf p.19"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "tactical",
+   "title": "Tactical vs strategic differences (and the laundry-list trap)",
+   "lecture": "Class 1 Introduction to Strategy",
+   "areas": [
+    "E",
+    "I"
+   ],
+   "source": "Class 1 Introduction to Strategy.pdf p.29-33; Class 5 Airborne Express.pdf p.8-10, p.38",
+   "summary": "Stops you from calling every difference between two firms 'strategic'.",
+   "explain": [
+    "At any time there is room for tactical improvement: new products, services, technology. Incumbents look for these too, so they get copied. Seeing a difference between competitors does not mean it is persistent or strategic.",
+    "A strategic difference is a choice to optimise operations for a different customer profile. It is based on the opposite of best practice: a feature that is not universally desired and is needed only by some customers.",
+    "Laundry-list approach (weak): list every way the small firm differs from the big one. Strategic approach (strong): who is the big firm optimised for? Why is its model weak for the subset the small firm targets? Why does it choose its core over that subset?",
+    "Compare apples to apples. Compare Airborne with FedEx on overnight delivery, not trucks vs planes or two-day vs overnight."
+   ],
+   "example": "Bill Bowerman's ideal shoe: enough support for a runner during the race, then it falls apart at the finish line. Every ounce removed saves 55 pounds carried over a mile (880 steps). Racers want this; most customers do not. It is the opposite of 'best practice' (durability for everyone), so it is a strategic choice.",
+   "useWhen": "A question asks how a small firm survives beside a big one, or whether a difference between two firms matters.",
+   "trap": "Writing a long list of differences. Or comparing unlike services (overnight vs two-day) and calling the gap a weakness.",
+   "emphasis": [
+    {
+     "text": "Just because we observe differences between competitors does not mean these are persistent strategic differences",
+     "source": "Class 1 Introduction to Strategy.pdf p.31"
+    },
+    {
+     "text": "Strategic differentiation based on opposite of best practices. Can't be universally desired features; only needed by some customers",
+     "source": "Class 1 Introduction to Strategy.pdf p.32"
+    },
+    {
+     "text": "Laundry List approach: list every way in which AE is different from FedEx",
+     "source": "Class 5 Airborne Express.pdf p.8"
+    },
+    {
+     "text": "Compare apples to apples",
+     "source": "Class 5 Airborne Express.pdf p.10"
+    },
+    {
+     "text": "Instead of brainstorming laundry list... more insightful to ask why some features are systematically built into or left out of incumbents' business models",
+     "source": "Class 5 Airborne Express.pdf p.38"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "business-model",
+   "title": "Business model and the wedge: value created and captured",
+   "lecture": "Class 3 What is Strategy",
+   "areas": [
+    "V",
+    "P"
+   ],
+   "source": "Class 3 What is Strategy.pdf p.4, p.26-27; Class 1 Introduction to Strategy.pdf p.14-19; Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.24-25",
+   "summary": "Shows how an offer creates value, who keeps it, and why a product customers want is not enough.",
+   "explain": [
+    "A business model is the underlying logic of the firm: how it operates and how it creates and captures value. Two questions: what is the value proposition? What is the target market?",
+    "A product customers want is necessary but not sufficient. Demand is half the puzzle. The other half is supply: can you drive a wedge between revenue and cost, and a wider wedge than competitors?",
+    "You can always raise revenue by adding cost (features, service, locations). Strategy means raising revenue faster than cost.",
+    "The wedge is average willingness to pay minus average cost: the value offered. A bigger wedge than rivals is competitive advantage. You can push down cost, push up willingness to pay, or do both.",
+    "Ideally the product rests on differentiated capabilities. If your firm does not make it, customers cannot expect rivals to. If rivals try, they do it less efficiently."
+   ],
+   "example": "Redbox: value proposition is the most popular new releases, soon after release, near busy shopping areas, at a lower price than stores. Netflix: anything, anytime, anywhere. Each targets different customers with a different logic. Blockbuster tried to offer all of it.",
+   "useWhen": "A question asks how an offer creates value, who gets the value, what the value proposition and target market are, or why a loved product still loses money.",
+   "trap": "Saying 'customers love it' without a wedge. Or describing the product instead of the logic: value proposition, target market, and where cost and willingness to pay sit.",
+   "emphasis": [
+    {
+     "text": "Having a product that customers want is necessary... but it is not sufficient for having a profitable business (Why not?)",
+     "source": "Class 1 Introduction to Strategy.pdf p.14"
+    },
+    {
+     "text": "The key is having a strategy for driving up revenue at a faster rate than costs",
+     "source": "Class 1 Introduction to Strategy.pdf p.17"
+    },
+    {
+     "text": "Not enough just to have differentiated product features",
+     "source": "Class 1 Introduction to Strategy.pdf p.19"
+    },
+    {
+     "text": "Two questions: a) What is firm's value proposition? b) What is its target market?",
+     "source": "Class 3 What is Strategy.pdf p.4"
+    },
+    {
+     "text": "Bigger WEDGE = CA",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.25"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "strategic-choice",
+   "title": "Spotting when a strategic choice is due, and finding the cause (Blockbuster)",
+   "lecture": "Class 3 What is Strategy",
+   "areas": [
+    "F",
+    "E",
+    "P"
+   ],
+   "source": "Class 3 What is Strategy.pdf p.6-9, p.12-14, p.18-36; Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-19; Class 5 Airborne Express.pdf p.2",
+   "summary": "Helps you say what has to be decided, and separate the underlying cause from the signs of trouble.",
+   "explain": [
+    "Most of the time a firm should simply improve operations. Rarely the rules change and a conscious strategic choice is needed. These moments are not regular, not predictable and not marked as decision points.",
+    "Technology changes strategy through cost. It can cut fixed cost (smaller scale, targeting small pockets of demand) and cut variable cost (cheaper to reach more customers). DVD and Internet did both: storage and browsing, shipping and returns.",
+    "Technology can remove tradeoffs (focused firms must widen) or add tradeoffs (multi-segment firms must focus). Firms easily see chances to add. They struggle to see when to make a new tradeoff or drop an idea, often too late.",
+    "Do not watch profit only. Look for hidden differences among your own customers, and watch economies of scope. Blockbuster's hybrid (mail, store, kiosk) offered all features to everyone and was optimised for no one. Pure plays could be more profitable.",
+    "Symptom vs cause: use 5 Whys. State the problem, ask why about five times, let several people answer, allow branches, and look for common causes."
+   ],
+   "example": "Blockbuster stocked titles above a demand cutoff, in dense areas. Netflix pooled demand over a huge population and had a much lower cutoff (anything, anytime, anywhere). Redbox carried popular new releases cheaply near shopping. Blockbuster's hybrid (online, in-store, kiosk) served all customers and was optimised for none.",
+   "useWhen": "Profit still looks fine but technology changes cost, new focused rivals appear, or a question asks 'what has to be decided' or 'what is the real problem'.",
+   "trap": "Treating falling sales or profit (a sign) as the problem, or answering by adding more features. The decision may be to subtract features, or to focus on one customer group.",
+   "emphasis": [
+    {
+     "text": "Recognize rare occasions when you need to make fundamental changes in the industry. Not regular, predictable occurrences. Not clearly marked as decision points",
+     "source": "Class 3 What is Strategy.pdf p.7"
+    },
+    {
+     "text": "Firms have more difficulty recognizing when to make new tradeoffs or abandon an idea. Often until it's too late",
+     "source": "Class 3 What is Strategy.pdf p.9"
+    },
+    {
+     "text": "Firms equate threat with negative profitability",
+     "source": "Class 3 What is Strategy.pdf p.31"
+    },
+    {
+     "text": "Recognizing strategic issues is not just about monitoring profitability. Even revenue and profitability growth can be strategically ambiguous",
+     "source": "Class 3 What is Strategy.pdf p.32"
+    },
+    {
+     "text": "Be especially wary of the emergence of new tradeoffs. May need to subtract service features rather than add. Will not be intuitive",
+     "source": "Class 3 What is Strategy.pdf p.35"
+    },
+    {
+     "text": "All features for all customers everywhere. Not optimized for any customer",
+     "source": "Class 3 What is Strategy.pdf p.25"
+    },
+    {
+     "text": "Recap slide repeated: strategic choices can be hard to recognize; profitability can be strategically ambiguous",
+     "source": "Class 5 Airborne Express.pdf p.2"
+    },
+    {
+     "text": "5Whys: a series of questions that lead to the cause. Important steps: look for common causes and draw conclusions",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "five-forces",
+   "title": "Five Forces: is this industry worth competing in?",
+   "lecture": "Class 2 External Analysis",
+   "areas": [
+    "E"
+   ],
+   "source": "Class 2 External Analysis.pdf p.8-17; Class 3 External Analysis Pre-Class Slides.pdf p.4-10; Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.3, p.13",
+   "summary": "Tells you how attractive an industry is and which force controls profits.",
+   "explain": [
+    "Five Forces answers: how attractive is the industry as a place to compete? Key question: what critical issues must be overcome to compete successfully? Forces: entry, substitutes, rivalry, buyer power, supplier power (plus complementors).",
+    "Entry: you want barriers high (brand, economies of scale or scope, capital or regulatory requirements, reputation for retaliation, switching costs, access to distribution). Easy entry boosts rivalry, as does difficult exit.",
+    "Substitutes: you want fewer, because they boost rivalry. Rivalry: you want it low (industry growth, cost of exit, switching costs, how firms compete, differentiation).",
+    "Buyer power: switching costs, demand, number and size of buyers, price sensitivity. Supplier power: number and size of suppliers, threat of forward integration. Complementors: you want more, without losing power.",
+    "Steps: define the industry, identify and group participants, assess drivers of each force, then test: is the analysis consistent with actual long-run profitability? Which forces control it? An unattractive industry can still hold a strong strategy (Southwest)."
+   ],
+   "example": "Airlines are an unattractive industry (class discussion of Southwest). Yet Southwest has an advantage because its activities are unique, fit together, involve tradeoffs and are VRIO. The industry sets the attractiveness. The firm's activities decide how well it does inside it.",
+   "useWhen": "The question asks if an industry is worth entering or staying in, why profits are low, or which force is controlling profitability.",
+   "trap": "Describing all five forces in general. Name the one or two controlling forces for the specific firms given. Also: an unattractive industry does not mean no firm can have an advantage.",
+   "emphasis": [
+    {
+     "text": "High Level Issue: How attractive is the industry as a place to compete?",
+     "source": "Class 2 External Analysis.pdf p.16"
+    },
+    {
+     "text": "Key (Underlying Question): What are the critical issues that must be overcome to compete successfully in the industry?",
+     "source": "Class 2 External Analysis.pdf p.16"
+    },
+    {
+     "text": "Easy entry boosts rivalry, as does Difficult Exit",
+     "source": "Class 2 External Analysis.pdf p.9"
+    },
+    {
+     "text": "Substitutes acts like a booster for rivalry",
+     "source": "Class 2 External Analysis.pdf p.10"
+    },
+    {
+     "text": "Is the industry analysis consistent with actual long-run profitability?",
+     "source": "Class 2 External Analysis.pdf p.17"
+    },
+    {
+     "text": "Unattractive industry, but Strategy is great",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.13"
+    },
+    {
+     "text": "Five Forces slides repeated in three decks (Class 2, Class 3 pre-class, Class 4 recall)",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.3"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "competitor",
+   "title": "Competitor analysis: what will this specific rival do?",
+   "lecture": "Class 2 External Analysis",
+   "areas": [
+    "E",
+    "R"
+   ],
+   "source": "Class 2 External Analysis.pdf p.18-19; Class 5 Airborne Express.pdf p.34-35",
+   "summary": "Predicts a named rival's move from its strategy, resources, objectives and assumptions.",
+   "explain": [
+    "Competitor analysis asks about one named rival: What do they have? What is their goal? Four boxes feed the rival's likely strategic moves.",
+    "Current strategy: how is the rival positioned? What is the basis of its advantage? What investments is it making (a sign of its expected growth path)? Resources and capabilities: what does it have now, and what weaknesses?",
+    "Objectives: financial and strategic goals, how well it is meeting them, and whether it is under pressure to improve.",
+    "Assumptions: what top managers believe about their strategic situation, and how those beliefs shape what the rival does.",
+    "Use it to predict a response: capabilities say what the rival can do, objectives say what it wants, assumptions say what it believes. Do not project your own logic onto it."
+   ],
+   "example": "FedEx (class discussion of Airborne): if growth among its core customers is high, FedEx keeps investing in facilities and equipment and goes after core customers. If core growth stops, it treats past fixed cost as sunk, cuts investment and may drop price toward marginal cost, going after marginal customers.",
+   "useWhen": "A question names a rival and asks how it will react to your move, or why it moved.",
+   "trap": "Predicting from industry averages or from what you would do in its place. A rival acts from its own goals, beliefs and capabilities.",
+   "emphasis": [
+    {
+     "text": "What do they have? What's their goal?",
+     "source": "Class 2 External Analysis.pdf p.18"
+    },
+    {
+     "text": "What kinds of investments is it making (as an indicator of its expected growth trajectory)?",
+     "source": "Class 2 External Analysis.pdf p.19"
+    },
+    {
+     "text": "Is it under pressure to improve its performance?",
+     "source": "Class 2 External Analysis.pdf p.19"
+    },
+    {
+     "text": "How will their beliefs affect the competitor's behavior in the market?",
+     "source": "Class 2 External Analysis.pdf p.19"
+    },
+    {
+     "text": "AE must be careful to monitor growth among FedEx's highest marginal profit customers",
+     "source": "Class 5 Airborne Express.pdf p.34"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "vrio",
+   "title": "VRIO: advantage or just staying in the game?",
+   "lecture": "Class 4 Internal Analysis_ Cost and Differentiation Strategies",
+   "areas": [
+    "I"
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.6-16, p.19; Class 5 Airborne Express.pdf p.39-40",
+   "summary": "Separates a genuine, lasting source of advantage from a capability a firm needs just to compete.",
+   "explain": [
+    "VRIO asks four questions of a resource, capability or competency: Is it valuable? Is it rare? Is it costly to imitate? Is the firm organised to capture the value? Resources can be tangible (labour, capital, land, plant) or intangible (culture, knowledge, IP).",
+    "Valuable only = competitive parity: you need it to stay in the game. Valuable and rare = temporary advantage. Add inimitable and organised = durable advantage. Valuable and rare are the basis for temporary advantage; inimitable and organised give durability.",
+    "A single resource may not be VRIO. A set of activities that fit together can be. Fit among activities creates VRIO and tradeoffs create barriers. Choices alone are not enough.",
+    "Example in numbers: Southwest turns planes in 20-25 minutes, the industry averages 45. Slowing to the industry average would need about 110 more aircraft, about $6.6 billion. That shows how valuable the activity is.",
+    "An underdog with no VRIO activity can stretch and leverage: converge and focus resources, extract learning from failure, borrow, recycle, co-opt, shield, expedite. The more ambiguous a source is, the harder to imitate. Ask what could substitute for it."
+   ],
+   "example": "Southwest fast turns: 3,100 flights a day, 468 aircraft, 750 minutes of daily use. About 7 turns per plane per day, 25 minutes saved per turn: 25 x 7 x 468 = 81,900 minutes. 81,900 / 750 = 110 aircraft x $60M = $6.6B. Brand, culture and labour relations are also VRIO.",
+   "useWhen": "The question asks what a firm's real edge is, whether it lasts, or whether a new rival or substitute erodes it.",
+   "trap": "Calling a must-have capability an advantage, or naming a resource without testing rarity and imitability. Also: a good choice is not VRIO unless it is rare, hard to copy and organised.",
+   "emphasis": [
+    {
+     "text": "Valuable and Rare: basis for temporary advantage. Inimitable and Organized: durability of advantage",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.16"
+    },
+    {
+     "text": "Choices, alone, are likely insufficient for CA",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.16"
+    },
+    {
+     "text": "If not a VRIO single resource, sets of activities can be VRIO",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.16"
+    },
+    {
+     "text": "Chart: 'Just Valuable' = Parity; 'Valuable & Rare' and beyond = Strength (axis: Low to High level of value)",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.8"
+    },
+    {
+     "text": "Unattractive industry, but Strategy is great: Unique, Tradeoffs, Fit; Activities are VRIO",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.13"
+    },
+    {
+     "text": "The more ambiguous the more difficult to imitate",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.19"
+    },
+    {
+     "text": "What functional similar action/resource could be substituted for your VRIO elements?",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.19"
+    },
+    {
+     "text": "In-class activity: Temu offers cheaper prices on many of the same products. Which of your VRIO elements survive and which don't?",
+     "source": "Class 5 Airborne Express.pdf p.40"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "cost-diff",
+   "title": "Cost leadership vs differentiation (and stuck in the middle)",
+   "lecture": "Class 4 Internal Analysis_ Cost and Differentiation Strategies",
+   "areas": [
+    "V",
+    "I"
+   ],
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.21-33; Class 4 Pre-class slides Cost and Differentiation strategy.pdf p.3-15",
+   "summary": "Shows how a firm competes: by pushing down cost, pushing up willingness to pay, and what tradeoff that forces.",
+   "explain": [
+    "Choices set the firm's central economic logic: low cost, premium pricing, or value innovation. Three logics: push down costs, push up willingness to pay, or both. Competitive advantage is a bigger wedge (willingness to pay minus cost) than rivals.",
+    "Cost leadership: deliver at the lowest possible cost through cost drivers: economies of scale (fixed cost spread), learning curve (cumulative output), economies of scope (shared resources). But cost leaders must respect buyers' minimum thresholds: no one wants the absolute lowest-priced hot dog.",
+    "Differentiation: pick needs buyers value (durability, faster delivery, image, bundled services, variety, ease of use) and selectively add cost to provide them uniquely. Differentiators must be cost-aware: the wedge must grow. A price rise removes buyers.",
+    "Focus: choose either advantage but aim at narrow segments with unusual needs. Narrowing scope creates a cost or differentiation advantage.",
+    "Tradeoff decisions are needed to avoid being stuck in the middle ('middle of the road', mediocre). Different offering: find a low-rivalry niche (Five Forces). Same offering done differently: leverage VRIO resources."
+   ],
+   "example": "Walmart cost logic: volume leads to economies of scale, low unit cost, low price, more volume. Differentiation logic: investments in uniqueness lead to premium prices and higher margins, but only if the firm is cost-aware.",
+   "useWhen": "A question asks how a firm competes, whether its price and spending fit one logic, or why a firm earns less than rivals.",
+   "trap": "Adding costly features without higher willingness to pay, or cutting cost below what buyers accept. Mixing both without a tradeoff: stuck in the middle.",
+   "emphasis": [
+    {
+     "text": "Must make trade off decisions to avoid 'middle of the road' (mediocre)",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.21"
+    },
+    {
+     "text": "Cost leaders must consider minimum thresholds of buyers. No one wants the absolute lowest priced hotdog",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.26"
+    },
+    {
+     "text": "Differentiators must be cost-aware! Must increase WEDGE. Increase in price removes potential buyers",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.29"
+    },
+    {
+     "text": "Narrowing of scope creates cost or differentiation advantage",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.32"
+    },
+    {
+     "text": "Cannot offer the same thing in a similar way! Different offering: find low rivalry niche (5Forces). Same offering different approach: leverage VRIO resources",
+     "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.33"
+    },
+    {
+     "text": "Slides repeated in the pre-class deck and the main Class 4 deck (generic strategies, wedge, cost and differentiation logic)",
+     "source": "Class 4 Pre-class slides Cost and Differentiation strategy.pdf p.3-15"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "airborne",
+   "title": "Airborne Express: how a small firm survives by tradeoffs",
+   "lecture": "Class 5 Airborne Express",
+   "areas": [
+    "E",
+    "P",
+    "R"
+   ],
+   "source": "Class 5 Airborne Express.pdf p.5-37",
+   "summary": "Shows why a bigger, better rival may leave a segment alone, and where a small firm can price and grow.",
+   "explain": [
+    "Puzzle: a small third player (Airborne, AE) survived against FedEx and UPS in a market with strong economies of scale and scope, without new technology or a different product. The answer is pure strategic choice.",
+    "FedEx is optimised for a core customer profile: last-minute, low-volume, irregular, far. 'When it absolutely, positively has to be there overnight.' Such customers are not price-sensitive but operationally demanding: $90M planes, a $250M hub, training, spare capacity, 98% on time. FedEx pays high fixed cost to lower variable cost, spread over volume.",
+    "For less demanding customers the model is inefficient. Example: 10,000 packages weekly from one Toronto address to one Vancouver address is treated as if they could go anywhere, 0 to 10,000 packages, to 10,000 addresses.",
+    "FedEx could physically take AE's customers (its planes are 65-70% full), but the question is whether it is the most profitable use. Firms add customers while marginal revenue exceeds marginal cost, but they take higher marginal-profit opportunities first. A segment need not be unprofitable to deter a rival: it only has to be less profitable than the rival's other opportunities.",
+    "So AE can price just below FedEx's current price without fearing a fall to marginal cost. Watch FedEx's core growth. If high, FedEx keeps investing in the core. If not, FedEx treats fixed cost as sunk, cuts investment and may go after marginal customers like AE's."
+   ],
+   "example": "AE targets customers who ship regular, planned, less urgent volume. FedEx, built for 'absolutely, positively overnight' for anything from anyone, bears costs for flexibility that these customers do not need. FedEx earns less marginal profit there than in its core, so it has no urge to cut price to marginal cost to chase them.",
+   "useWhen": "A small firm faces a larger, better-resourced rival and asks where it can survive. Or a big firm asks whether to chase a small rival's segment or where to put its next dollar of capacity.",
+   "trap": "Arguing the big rival 'could' serve the niche because it has capacity or technology. The test is marginal profit: is it the best use of its next dollar compared with its core?",
+   "emphasis": [
+    {
+     "text": "A segment does not have to be unprofitable to deter a competitor. It just has to be less profitable than the competitor's other opportunities",
+     "source": "Class 5 Airborne Express.pdf p.36"
+    },
+    {
+     "text": "Compare apples to apples",
+     "source": "Class 5 Airborne Express.pdf p.10"
+    },
+    {
+     "text": "Tradeoffs center on operational capabilities that lack flexibility in some way",
+     "source": "Class 5 Airborne Express.pdf p.37"
+    },
+    {
+     "text": "Instead of brainstorming laundry list... ask why some features are systematically built into or left out of incumbents' business models",
+     "source": "Class 5 Airborne Express.pdf p.38"
+    },
+    {
+     "text": "AE must be careful to monitor growth among FedEx's highest marginal profit customers",
+     "source": "Class 5 Airborne Express.pdf p.34"
+    },
+    {
+     "text": "Would adding all of AE's customers be the most profitable option available to FedEx?",
+     "source": "Class 5 Airborne Express.pdf p.27"
+    },
+    {
+     "text": "Economies of Scope are bad for strategic tradeoffs (slide repeated in Class 10)",
+     "source": "Class 5 Airborne Express.pdf p.3"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "southwest",
+   "title": "You can't be good at everything: Southwest vs People Express",
+   "lecture": "Class 10 You can't be good at everything",
+   "areas": [
+    "I",
+    "E",
+    "R"
+   ],
+   "source": "Class 10 You can't be good at everything.pdf p.5-46",
+   "summary": "Explains why copying a winner's practices can fail, and why a narrow scope can be the real source of advantage.",
+   "explain": [
+    "Southwest and People Express were both low-cost carriers in the same industry with the same technology and rivals. People Express copied many of Southwest's choices (selective hiring, profit sharing, empowerment, cross-training, a third fewer employees) but got poor service, delays, overbooking, and overworked, underpaid, unhappy staff who left.",
+    "Southwest's labour 'miracle' (more passengers per employee, lower pay per employee, higher satisfaction) is often credited to culture. But culture and morale are outcomes of choices. Focus on the key choices.",
+    "The key was scope. Southwest: southwestern US, small cities and secondary airports, less congestion, avoid bad weather, one aircraft type (737), no international or long-haul. People Express: eastern US, 747s, long-haul and London, busiest routes (NY to Chicago, Denver).",
+    "Narrow scope means fewer delays, faster turns, more departures, and slack to invest in staff attitude. Labour has productivity limits: better people working more must be paid more or service falls and they quit. Extraordinary performance works only under restrictive scope: diseconomies of scope.",
+    "No single dominant strategy: each set of investments is best for a different scope. Tradeoffs create buffers against convergence. Profit opportunities are negatively correlated. A firm must choose: keep lean and give up some growth, or grow national and invest in costly new capabilities."
+   ],
+   "example": "People Express copied Southwest's HR practices but flew 747s, long-haul and into congested hubs. Delays rose, workers were overloaded and unhappy, service fell. Don Burr asked: 'What the hell did I do that I shouldn't have done?' The answer: he copied the practices but not the narrow scope that made them work.",
+   "useWhen": "A firm copies a successful rival and fails, or a successful firm wants to grow into new regions or segments. Any 'can it have both?' question.",
+   "trap": "Crediting culture or morale as the cause. Culture is an outcome of choices. Also assuming that a good practice transfers to every firm, or that a firm can keep its edge in every market it could enter.",
+   "emphasis": [
+    {
+     "text": "Distinguish between strategic choices and outcomes of choices",
+     "source": "Class 10 You can't be good at everything.pdf p.14"
+    },
+    {
+     "text": "Not comparing apples to apples. There are diseconomies of scale around SW's human capital advantages",
+     "source": "Class 10 You can't be good at everything.pdf p.31"
+    },
+    {
+     "text": "Southwest's human capital advantage is subject to diseconomies of scope",
+     "source": "Class 10 You can't be good at everything.pdf p.37"
+    },
+    {
+     "text": "Extraordinary performance is possible if the system is only designed to operate under restrictive scope conditions",
+     "source": "Class 10 You can't be good at everything.pdf p.37"
+    },
+    {
+     "text": "Tradeoffs create buffers against convergence in firms' activity choices",
+     "source": "Class 10 You can't be good at everything.pdf p.43"
+    },
+    {
+     "text": "Intuition: profit opportunities are negatively correlated",
+     "source": "Class 10 You can't be good at everything.pdf p.44"
+    },
+    {
+     "text": "When there's no single dominant strategy, a firm must make a choice. Cannot have best of both worlds",
+     "source": "Class 10 You can't be good at everything.pdf p.45"
+    },
+    {
+     "text": "What the hell did it do that it shouldn't have done?",
+     "source": "Class 10 You can't be good at everything.pdf p.29"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "diversification",
+   "title": "Diversification and vertical integration: does the whole add up to more?",
+   "lecture": "Class 10 Pre-Class slides",
+   "areas": [
+    "P",
+    "V"
+   ],
+   "source": "Class 10 Pre-Class slides.pdf p.2-24",
+   "summary": "Tests whether adding a business, buying a supplier or selling a unit really creates value.",
+   "explain": [
+    "Corporate strategy is the quest for competitive advantage across multiple industries. It should make the whole add up to more than the sum of its business units. Before diversifying, think not about what the company does but about what it does better than its competitors.",
+    "A single business gives depth and a clear image but brings market risk, limited growth, dependence on suppliers and buyers, and no economies of scope. Related diversification can push down cost (shared activities; must save more than coordination costs) or push up willingness to pay (cross-selling, bundles, one-stop shop; must create more value than coordination costs).",
+    "Many diversification efforts fail: wrong motives (manager's ego, pay linked to size), illusory synergies (Quaker-Snapple), complex integration, coordination costs.",
+    "Vertical integration is make or buy. Backward integration secures inputs and protects against price rises. Forward integration controls distribution, brand and extra profit. Costs: internal suppliers not disciplined by markets, tied to old technology, lack of flexibility, coordination costs. Alliances and contracts sit between.",
+    "Divestiture (selling or spinning off a unit) is on average linked to better performance. Example: General Electric split into three focused companies (healthcare, aviation, energy)."
+   ],
+   "example": "General Electric was a classic unrelated diversifier (finance, appliances, medical systems, NBC, power and more). In 2021 it announced a split into three companies focused on healthcare, aviation and energy.",
+   "useWhen": "A firm considers entering a new business, buying a supplier or distributor, or selling a unit. Or a question asks where the next dollar should go and whether synergies are real.",
+   "trap": "Accepting 'synergy' without naming the shared activity, the saving or extra willingness to pay, and the coordination costs it must exceed.",
+   "emphasis": [
+    {
+     "text": "Corporate strategy should make the corporate whole add up to more than the sum of its business unit parts",
+     "source": "Class 10 Pre-Class slides.pdf p.5"
+    },
+    {
+     "text": "Scope Economies: must save more than coordination costs",
+     "source": "Class 10 Pre-Class slides.pdf p.11"
+    },
+    {
+     "text": "Value Enhancers: must create more value than coordination costs",
+     "source": "Class 10 Pre-Class slides.pdf p.11"
+    },
+    {
+     "text": "Before diversifying, managers must think not about what their company does but about what it does better than its competitors",
+     "source": "Class 10 Pre-Class slides.pdf p.16"
+    },
+    {
+     "text": "Why many diversification efforts fail: wrong motives; illusory synergies; complexity of implementation",
+     "source": "Class 10 Pre-Class slides.pdf p.17"
+    },
+    {
+     "text": "On average, divestiture is associated with positive performance outcomes",
+     "source": "Class 10 Pre-Class slides.pdf p.24"
+    }
+   ],
+   "inferred": false
+  }
+ ],
+ "items": [
+  {
+   "id": "fit-1",
+   "lesson": "fit",
+   "area": "I",
+   "type": "mcq",
+   "level": 1,
+   "source": "Class 1 Introduction to Strategy.pdf p.29",
+   "inferred": true,
+   "stem": "Brightline Couriers cut late deliveries by 30% with new routing software. Next quarter its rival Nova buys the same software.",
+   "choices": [
+    "Operational efficiency: the same activities done better, which Nova can copy, so it is not a lasting strategic difference.",
+    "Fit: the software links Brightline's dispatch, hubs and drivers into one system, which turns the 30% gain into a lasting position.",
+    "A tradeoff: Nova must now give up something to run the same software, so Brightline's position is protected by that penalty.",
+    "A strategic position: Brightline chose to serve customers who value on-time delivery, and a 30% cut strengthens that choice."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: same activities done better is operational efficiency. It is needed to survive but is not enough, and it is copied.",
+    "Fit means activities inside one firm reinforce each other. Nova buys the same software, so the gain comes from a tool, not from a bundle Nova cannot reach.",
+    "A tradeoff means choosing one path blocks the other. Buying the same software costs Nova money but blocks nothing, so there is no penalty.",
+    "A position needs a difference rivals do not match. Nova buys the same tool next quarter, so the gain is copied and is operational efficiency."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "fit-2",
+   "lesson": "fit",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 1 Introduction to Strategy.pdf p.24; Class 1 Introduction to Strategy.pdf p.19",
+   "inferred": true,
+   "stem": "A budget hotel chain wins customers with very low prices. Managers now add a spa, a gourmet restaurant and a 24-hour concierge 'because guests like each one'. Which test does the plan fail most clearly?",
+   "choices": [
+    "Cost alone: the extras raise cost per guest, so the plan fails only because the spa and restaurant are too expensive to run.",
+    "Fit: the new activities do not support the low-price position and raise cost, so the set no longer works together.",
+    "Operational efficiency: the extras are good activities, but the chain runs them less well than full-service hotels do.",
+    "Customer demand: guests may not value a spa at a budget hotel, so the plan fails on willingness to pay."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Cost is part of it, but even if prices covered the extras, a spa and a concierge do not support a low-price offer. The failing test is fit.",
+    "Right: individual attractive features do not make a strategy. Activities must reinforce each other.",
+    "Nothing in the case says the chain runs them badly. The failure is that the extras do not fit the low-price position, not how well they are run.",
+    "The case says guests like each feature, so demand is not the failing test. The extras clash with the low-price position."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "fit-3",
+   "lesson": "fit",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 1 Introduction to Strategy.pdf p.26-27",
+   "inferred": true,
+   "stem": "A student writes: 'Larger rival Zenith faces a tradeoff, so it cannot serve our customers.' She gives no reason. What would make the claim valid?",
+   "choices": [
+    "Show that Zenith's managers say they prefer their current customers, which signals where Zenith's strategy is focused.",
+    "Show that Zenith is optimised for a different customer profile, such as large shippers, which marks where its focus lies.",
+    "Show the economic penalty: serving both groups would raise Zenith's cost or hurt what its core customers value.",
+    "Point out that Zenith is much larger, since a larger firm has a harder time running a second service at the same quality."
+   ],
+   "answer": 2,
+   "feedback": [
+    "A stated preference shows focus, not a penalty. A tradeoff is real only when serving both groups costs Zenith something.",
+    "A different profile shows focus but not a penalty. The student still needs a cost or lost value from serving both groups.",
+    "Right: a tradeoff is real only when competing both ways carries an economic penalty.",
+    "Size alone is not a tradeoff. Large firms often add segments at low marginal cost, so the student still has to show a penalty."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "fit-4",
+   "lesson": "fit",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 1 Introduction to Strategy.pdf p.28",
+   "inferred": true,
+   "stem": "A budget retailer is asked to add a premium product line. It would use the same warehouses, online ordering and marketing, and each new product has low extra cost and adds revenue. A student says 'tradeoff: stay focused'. What is the best reply?",
+   "choices": [
+    "Agree: premium products would dilute the budget brand, so the retailer should stay focused on one line.",
+    "Agree: budget and premium shoppers are different customers, so the two lines share too little to fit.",
+    "Disagree, but only if the same shoppers buy both lines, since fit comes from the lines sharing one customer group.",
+    "There is little tradeoff. Shared warehouses, ordering and marketing lower marginal cost and raise marginal revenue."
+   ],
+   "answer": 3,
+   "feedback": [
+    "Brand dilution is a real tradeoff in some firms, but nothing in this case shows it. Shared warehouses, ordering and marketing keep extra cost low.",
+    "Different shoppers do not rule out fit. Shared warehouses, ordering and marketing create fit through cost and revenue effects.",
+    "Fit comes from shared capabilities and cost and revenue effects, not from identical customers. The case already gives shared capabilities.",
+    "Right: economic fit through common capabilities means the tradeoff is weak here."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "fit-5",
+   "lesson": "fit",
+   "area": "V",
+   "type": "short",
+   "level": 3,
+   "points": 6,
+   "source": "Class 1 Introduction to Strategy.pdf p.24-29",
+   "inferred": true,
+   "stem": "Definition: 'Strategy is a deliberately chosen set of activities that delivers unique value. It needs fit (activities support each other) and tradeoffs (choosing one path rules out another). Operational efficiency, doing the same things better than rivals, is not strategy.'\n\nMaple Mile Fitness is a regional gym chain known for $15 monthly memberships, simple equipment and no staff on the floor after 8 p.m. Its CEO proposes four additions: personal trainers, a spa, a kids' club and a juice bar. She says: 'Each one is popular, and customers will pay more.' Using the definition, should Maple Mile add all four? Explain in 6 points.",
+   "concepts": [
+    {
+     "label": "States a conclusion (do not add all four, or only add what fits)",
+     "any": [
+      "not all",
+      "do not add",
+      "should not",
+      "only add",
+      "no,"
+     ]
+    },
+    {
+     "label": "Fit: the additions raise cost and staff and clash with the low-cost activities",
+     "any": [
+      "fit",
+      "clash",
+      "support each other",
+      "conflict"
+     ]
+    },
+    {
+     "label": "Tradeoff: it cannot be both the cheapest gym and a premium gym; straddling blurs the position",
+     "any": [
+      "tradeoff",
+      "trade-off",
+      "both",
+      "straddl",
+      "blur"
+     ]
+    },
+    {
+     "label": "Says popular features alone are not strategy / not operational efficiency",
+     "any": [
+      "popular",
+      "each one",
+      "operational",
+      "not enough"
+     ]
+    }
+   ],
+   "model": "No, Maple Mile should not add all four. Its position is a very low price with simple equipment and little staffing. Trainers, a spa and a kids' club all need staff and space, so they raise cost and conflict with the $15 price. That is a failure of fit: the activities no longer support each other. It is also a tradeoff: a gym cannot be the cheapest and a premium experience at once without blurring its position and paying economic penalties. 'Each one is popular' is the wrong test. Strategy asks whether the set works together. A juice bar that uses existing space and adds little cost may be acceptable. The rest should be refused or sold as add-ons that do not change the core model.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Clear conclusion that separates what to add from what not to add"
+    },
+    {
+     "pts": 2,
+     "text": "Fit argument tied to case facts (price, no staff after 8 p.m.)"
+    },
+    {
+     "pts": 1,
+     "text": "Tradeoff / straddling argument"
+    },
+    {
+     "pts": 1,
+     "text": "Rejects 'each one is popular' as the test"
+    }
+   ],
+   "fullMark": "A full-mark answer names a limited exception (an addition that uses existing assets and adds little cost) and says what evidence would justify it."
+  },
+  {
+   "id": "fit-6",
+   "lesson": "fit",
+   "area": "I",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 1 Introduction to Strategy.pdf p.29-31",
+   "inferred": true,
+   "stem": "Explain in your own words, as to a classmate who missed class: why is operational efficiency not strategy, even though a firm may need it to survive?",
+   "concepts": [
+    {
+     "label": "Efficiency = same activities done better than rivals",
+     "any": [
+      "same activities",
+      "better than",
+      "doing similar",
+      "efficien"
+     ]
+    },
+    {
+     "label": "Rivals can copy it / incumbents also look for improvements",
+     "any": [
+      "copy",
+      "imitat",
+      "rivals",
+      "incumbent",
+      "everyone"
+     ]
+    },
+    {
+     "label": "Needed to survive but not enough for a lasting difference",
+     "any": [
+      "survive",
+      "necessary",
+      "not sufficient",
+      "not enough"
+     ]
+    },
+    {
+     "label": "Strategy = different choices that fit and have tradeoffs",
+     "any": [
+      "unique",
+      "fit",
+      "tradeoff",
+      "different set"
+     ]
+    }
+   ],
+   "model": "Operational efficiency means doing the same kind of activities as rivals, only better. It helps a firm survive, but it is not enough to be different in a lasting way. At any time there is room for tactical improvement, and incumbents look for those improvements too, so rivals copy them. Strategy is different: a firm chooses a unique set of activities that fit together and accepts tradeoffs. Rivals cannot easily copy that set without giving up something else. So efficiency is the entry ticket, and strategy is what makes the firm hard to copy.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Defines efficiency as the same activities done better"
+    },
+    {
+     "pts": 1,
+     "text": "Says rivals copy it"
+    },
+    {
+     "pts": 1,
+     "text": "Says it is needed to survive but not sufficient"
+    },
+    {
+     "pts": 1,
+     "text": "Contrasts with fit + tradeoffs"
+    }
+   ],
+   "fullMark": "Adds a concrete example (for example Southwest's activity set vs a typical airline)."
+  },
+  {
+   "id": "tac-1",
+   "lesson": "tactical",
+   "area": "E",
+   "type": "mcq",
+   "level": 1,
+   "source": "Class 5 Airborne Express.pdf p.8-9",
+   "inferred": true,
+   "stem": "An analyst compares small Orbit Parcel with larger Zenith and writes 12 differences: logo colour, app design, truck brand, office cities, and more. Her manager says it is not useful. What is the main weakness?",
+   "choices": [
+    "She never asked which customers Zenith is built for, or why serving Orbit's customers fits Zenith poorly.",
+    "She should group the 12 differences into cost, service and brand, then compare each group between Orbit and Zenith.",
+    "She should rank the 12 differences by how much each costs Orbit, then focus on the costliest ones.",
+    "She should have compared Orbit with the parcel industry's average firm, since an average shows what typical rivals do."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: strategic analysis starts from the rival's core customer profile and why it prioritises it.",
+    "Grouping a long list does not pick out the strategic differences. The manager needs Zenith's core customer profile, not a neater list.",
+    "Cost to Orbit does not show why Zenith leaves some customers alone. The question is what Zenith is built for.",
+    "The question is about one named rival. An industry average hides why Zenith serves some customers poorly."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "tac-2",
+   "lesson": "tactical",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 5 Airborne Express.pdf p.10",
+   "inferred": true,
+   "stem": "A case compares Regional Air Cargo (overnight by plane) with Zenith's two-day ground service and concludes: 'Regional has much higher costs, so it is badly run.' What is wrong with the reasoning?",
+   "choices": [
+    "It compares unlike services: overnight air should be set against another overnight service, not against two-day ground.",
+    "It uses one year of data: cost gaps in a single year can reverse, so the conclusion needs several years of figures.",
+    "It should compare Regional with the freight industry's average, because an average is a fairer benchmark than one rival.",
+    "It judges on cost alone: a carrier's quality should be measured by customer satisfaction, not by what it spends."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: planes and overnight are inherently costlier than trucks and two-day. Compare apples to apples.",
+    "More years would not fix the comparison. Overnight air costs more than two-day ground in every year, so the gap says nothing about management.",
+    "An industry average hides the specific comparison. The fix is a like-for-like service, not a wider benchmark.",
+    "Cost is a fair thing to compare. The error is setting an overnight air service against a two-day ground one."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "tac-3",
+   "lesson": "tactical",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 1 Introduction to Strategy.pdf p.31-32",
+   "inferred": true,
+   "stem": "Cafe A adds a loyalty app. Cafe B stops all table service and serves only take-away to commuters near the station, because seated guests cost it more than they pay. Which is more likely a strategic difference?",
+   "choices": [
+    "Cafe B: it drops table service, a feature others treat as standard, to serve commuters who do not need it.",
+    "Cafe A: a loyalty app locks in repeat customers, so the cost of leaving builds a lasting difference.",
+    "Both: each cafe chose to do something its rivals did not do at the time, so both create a distinct position.",
+    "Neither: both cafes sell coffee in the same area, so any difference between them is a matter of detail."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: dropping a common feature for one profile is the opposite of best practice, based on a choice.",
+    "Rivals can add an app quickly, so the difference does not last. Dropping table service is a choice that rivals find harder to match.",
+    "A difference rivals can add quickly is only tactical. The loyalty app is easy to copy; the take-away choice is not.",
+    "Cafe B chose a customer profile (commuters) and gave up table service for it. That is a choice of activities, not a detail."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "tac-4",
+   "lesson": "tactical",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 1 Introduction to Strategy.pdf p.31",
+   "inferred": true,
+   "stem": "Two years after one grocer introduced self-checkout, nearly all its rivals offered it. What does this pattern suggest?",
+   "choices": [
+    "A tactical improvement: incumbents look for such gains, so rivals copied it within two years and no lasting difference remained.",
+    "Fit: self-checkout works with the grocer's other activities, so rivals needed years to copy the whole bundle.",
+    "A strategic position: the first grocer gained an edge, which rivals then confirmed was valuable by copying it so quickly.",
+    "A tradeoff: rivals adopted it only after weighing the cost, so each of them gave up something to match the first grocer."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: tactical gains are copied, so they do not make persistent differences.",
+    "Nearly all rivals offered it within two years, so there was no bundle that held them back. A copied feature is tactical.",
+    "Being first does not make a difference strategic. A strategic difference persists, and this one was copied.",
+    "If nearly all rivals could copy it freely, there was no tradeoff."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "tac-5",
+   "lesson": "tactical",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 5 Airborne Express.pdf p.9, p.38",
+   "inferred": true,
+   "stem": "A small carrier survives beside a giant. Which is the best first question to explain why?",
+   "choices": [
+    "What does the giant do that the small carrier does not? Listing the gaps shows where the small firm differs.",
+    "Does the small carrier have newer technology or a better product than the giant, which would explain why customers stay?",
+    "What is the industry's average cost per parcel, so the small carrier can be compared with a typical firm?",
+    "Which customer profile is the giant optimised for, and why is serving the small carrier's customers a poor fit for it?"
+   ],
+   "answer": 3,
+   "feedback": [
+    "That starts the laundry list. A list of differences does not explain why the giant leaves the segment alone.",
+    "Better technology would not explain why the giant leaves this segment alone. The first question is which customers the giant is built for, and why the small carrier's customers fit it poorly.",
+    "Industry averages do not explain a specific rival. The question needs the giant's own core customers.",
+    "Right: it finds the underserved segment and why the incumbent prioritises its core."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "tac-6",
+   "lesson": "tactical",
+   "area": "E",
+   "type": "short",
+   "level": 3,
+   "points": 6,
+   "source": "Class 5 Airborne Express.pdf p.8-10, p.37-38",
+   "inferred": true,
+   "stem": "Definition: 'A strategic difference exists when competitors choose to optimise operations for different customer profiles. It is usually based on features that are not universally wanted and are needed only by some customers.'\n\nContinental Freight is large. It runs scheduled night flights from three hubs, with automated sorting, and promises delivery by 8 a.m. for any parcel, any day. Lakeline Freight is small. It runs one daily truck-and-air route for companies that ship the same pallets between the same two cities each week. Lakeline's price is 20% below Continental's. A student writes: 'Lakeline is cheaper because it is smaller and has older trucks.' Is this a good explanation? Explain in 6 points.",
+   "concepts": [
+    {
+     "label": "Says no / it is a laundry-list or tactical explanation",
+     "any": [
+      "laundry",
+      "no,",
+      "not a good",
+      "tactical",
+      "not strategic"
+     ]
+    },
+    {
+     "label": "Names Continental's core profile (urgent, irregular, any parcel any day)",
+     "any": [
+      "urgent",
+      "irregular",
+      "any parcel",
+      "any day",
+      "core customer",
+      "optimised for",
+      "optimized for"
+     ]
+    },
+    {
+     "label": "Explains why Continental's model is inefficient for Lakeline's regular shippers",
+     "any": [
+      "regular",
+      "same two cities",
+      "pay for flexibility",
+      "do not need",
+      "don't need",
+      "wasted"
+     ]
+    },
+    {
+     "label": "Frames the difference as a choice of customer profile, not size or trucks",
+     "any": [
+      "choice",
+      "customer profile",
+      "segment",
+      "strategic difference"
+     ]
+    }
+   ],
+   "model": "No. 'Smaller with older trucks' is a laundry-list answer and may only be tactical. The better explanation starts with Continental's core profile: customers who need any parcel moved on any day, on short notice, from anywhere. Continental pays for hubs, automation and spare capacity to give that flexibility. Lakeline's customers ship the same pallets between the same cities every week, so they do not need that flexibility, yet Continental's model makes them pay for it. Lakeline chose to optimise for this predictable profile and gave up the flexibility. That is a strategic difference: a choice of customer profile with a tradeoff, not just size.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Says the student's explanation is weak and why"
+    },
+    {
+     "pts": 2,
+     "text": "Names Continental's core customer profile and the capabilities it needs"
+    },
+    {
+     "pts": 2,
+     "text": "Explains the poor fit for Lakeline's customers"
+    },
+    {
+     "pts": 1,
+     "text": "Calls it a choice of customer profile with a tradeoff"
+    }
+   ],
+   "fullMark": "A full-mark answer also notes that the comparison must be like for like (same service level) and asks why Continental prefers its core over Lakeline's segment."
+  },
+  {
+   "id": "tac-7",
+   "lesson": "tactical",
+   "area": "E",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 5 Airborne Express.pdf p.8-9, p.38",
+   "inferred": true,
+   "stem": "Explain in your own words, as to a classmate who missed class: what is the 'laundry list' approach, and why is the strategic approach better?",
+   "concepts": [
+    {
+     "label": "Laundry list = list all differences from a rival",
+     "any": [
+      "list",
+      "every way",
+      "differences"
+     ]
+    },
+    {
+     "label": "Does not show which differences matter or persist",
+     "any": [
+      "matter",
+      "persist",
+      "tactical",
+      "copied"
+     ]
+    },
+    {
+     "label": "Strategic approach starts with the rival's customer profile",
+     "any": [
+      "customer profile",
+      "optimi",
+      "core customer"
+     ]
+    },
+    {
+     "label": "Asks why the rival leaves some features out or in",
+     "any": [
+      "why",
+      "left out",
+      "built into",
+      "incumbent"
+     ]
+    }
+   ],
+   "model": "The laundry list approach writes down every way a small firm differs from a big rival. It does not tell you which differences matter or last, because many are tactical and can be copied. The strategic approach starts with the big rival: which customers is it optimised for? Where does its model fit the rest of the market badly? Why does it choose its core over that gap? This shows why a small firm can live there, because the big firm's choices (what it builds in and what it leaves out) make serving those customers less attractive.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Defines laundry list"
+    },
+    {
+     "pts": 1,
+     "text": "Says it fails to show what matters or lasts"
+    },
+    {
+     "pts": 1,
+     "text": "Describes starting from rival's customer profile"
+    },
+    {
+     "pts": 1,
+     "text": "Mentions why incumbents build in or leave out features"
+    }
+   ],
+   "fullMark": "Uses the Airborne vs FedEx example."
+  },
+  {
+   "id": "bm-1",
+   "lesson": "business-model",
+   "area": "V",
+   "type": "mcq",
+   "level": 1,
+   "source": "Class 1 Introduction to Strategy.pdf p.14-15",
+   "inferred": false,
+   "stem": "Pixel Pantry sells meal kits. Surveys show 90% of customers love them, but each box costs more to make and deliver than its price. A board member says: 'Demand is strong, so the business model works.' What is the best reply?",
+   "choices": [
+    "Raise the price above cost: 90% approval shows willingness to pay is high enough to cover cost plus a margin.",
+    "Agree: strong demand is the hard part of a business, and cost per box can be cut later as volume grows.",
+    "Disagree: loving a product is weak evidence of demand, since survey answers are not purchases.",
+    "Demand is only half the puzzle. The model also needs a wedge between revenue and cost, wider than rivals' wedges."
+   ],
+   "answer": 3,
+   "feedback": [
+    "Approval is not willingness to pay. Each box costs more than its price, and a higher price may lose the buyers the survey counts.",
+    "Demand is only half of it. Each box costs more than its price today, and the case gives no sign that volume will cut cost.",
+    "The case gives the problem as cost above price, not doubt about the survey. Even real demand does not give a wedge.",
+    "Right: customers wanting it is necessary but not sufficient."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "misread",
+    ""
+   ]
+  },
+  {
+   "id": "bm-2",
+   "lesson": "business-model",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 3 What is Strategy.pdf p.4",
+   "inferred": false,
+   "stem": "A student summarises a rival's business model: 'It sells running shoes through 400 stores and online.' What is missing from a business-model answer?",
+   "choices": [
+    "Its operating scale: staff numbers, stores per region and sales per store, which show how large and how efficient the firm is.",
+    "A list of the rival's main competitors, since a model is judged against the alternatives customers have.",
+    "The value proposition and target market: what value it offers, to whom, and how it earns from that.",
+    "Its recent profit and share price, which show whether the model is working."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Operating numbers describe size, not the logic of value. A model states what value is offered and to whom.",
+    "Competitors matter later. The model first needs the firm's own logic of value.",
+    "Right: a business model states the value proposition and target market, and how value is created and captured.",
+    "Profit and share price are outcomes of the model, not the model itself."
+   ],
+   "cause": [
+    "misread",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "bm-3",
+   "lesson": "business-model",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.25",
+   "inferred": true,
+   "stem": "A cloud accounting app saves each small firm 10 hours a month, worth about $500 to the customer. It charges $20 a month. Its cost to serve is $15 a month. A rival charges $20 for a similar app. Who ends up with most of the value created?",
+   "choices": [
+    "The customers: they keep about $480 ($500 minus the $20 price), and the firm keeps about $5 of margin.",
+    "The app firm: it creates the $500 and keeps its $5 margin, so it captures the larger share of what it creates.",
+    "The app firm: its wedge is the $500 of value minus its $15 cost, about $485, and its lead over rivals protects it.",
+    "The rival: it charges the same $20 and may have a lower cost than $15, so it captures more than this firm."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: rivalry at $20 means customers keep most of the value. The wedge is large but the firm captures little.",
+    "Value created is not value kept. The firm keeps price minus cost, $5, while customers keep about $480 of the $500.",
+    "The firm keeps price minus cost, $5, not willingness to pay minus cost. Rivalry at $20 leaves the rest with customers.",
+    "Whoever has the lower cost, each seller keeps only a few dollars of margin. Customers keep most of the $500 at a $20 price."
+   ],
+   "cause": [
+    "",
+    "calculation",
+    "calculation",
+    "concept"
+   ]
+  },
+  {
+   "id": "bm-4",
+   "lesson": "business-model",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 1 Introduction to Strategy.pdf p.19",
+   "inferred": false,
+   "stem": "A start-up's app has a unique set of features. Rivals could copy them in six months using their existing user data and engineers. Which judgment is best?",
+   "choices": [
+    "A real advantage: six months of lead time lets the start-up gather its own user data before rivals launch copies.",
+    "Features alone are weak. The advantage must come from capabilities that rivals cannot use as efficiently.",
+    "Not yet an advantage: it needs a stronger brand name, since a brand is what stops rivals copying features.",
+    "Price is the answer: if rivals can copy features in six months, the start-up should match them at a lower price."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Six months is a short lead, and rivals already hold user data and engineers. The lead does not give the start-up a capability they lack.",
+    "Right: the product should leverage differentiated capabilities.",
+    "A brand may help, but the stem points to capabilities. The test is whether rivals can use their own capabilities to copy more efficiently.",
+    "Price is not the only test. The slides ask about the capabilities behind the offer, which a lower price does not create."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "bm-5",
+   "lesson": "business-model",
+   "area": "V",
+   "type": "short",
+   "level": 3,
+   "points": 6,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.24-25; Class 3 What is Strategy.pdf p.4",
+   "inferred": true,
+   "stem": "Definition: 'The wedge is customers' average willingness to pay minus average cost. A bigger wedge than rivals means competitive advantage. A firm can push down cost, push up willingness to pay, or do both.'\n\nHarbor Bakes sells sourdough loaves in its own cafes at $9. Customers in its target group would pay up to $11. Its cost is $7 per loaf. A supermarket sells ordinary bread to a broad market: its customers would pay $7 and its cost is $3.50. Which logic does Harbor Bakes use? Does it have a bigger wedge? Who keeps the value? Answer in 6 points.",
+   "concepts": [
+    {
+     "label": "Names the logic: push up willingness to pay (differentiation)",
+     "any": [
+      "willingness to pay",
+      "differentiation",
+      "premium"
+     ]
+    },
+    {
+     "label": "Wedge Harbor = $4 vs supermarket = $3.50",
+     "any": [
+      "$4",
+      "4 vs",
+      "3.50",
+      "3.5"
+     ]
+    },
+    {
+     "label": "Harbor's wedge is only slightly bigger",
+     "any": [
+      "slightly",
+      "bigger",
+      "only a little",
+      "small"
+     ]
+    },
+    {
+     "label": "Value split: firm $2 and customer $2 per loaf",
+     "any": [
+      "$2",
+      "firm keeps",
+      "customers keep",
+      "captures"
+     ]
+    }
+   ],
+   "model": "Harbor Bakes pushes up willingness to pay (a premium, differentiated offer) and accepts higher cost. Its wedge is $11 minus $7 = $4 per loaf. The supermarket's wedge is $7 minus $3.50 = $3.50. So Harbor has a bigger wedge, but only slightly. Of the $4 of value, Harbor keeps $2 (price $9 minus cost $7) and customers keep $2 (willingness to pay $11 minus price $9). The advantage is thin, so it depends on whether rivals can copy the product, and whether cost can be held while willingness to pay stays high.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Identifies the logic (willingness to pay)"
+    },
+    {
+     "pts": 2,
+     "text": "Computes both wedges correctly"
+    },
+    {
+     "pts": 1,
+     "text": "Concludes Harbor's advantage is real but small"
+    },
+    {
+     "pts": 2,
+     "text": "Splits the value between firm and customer"
+    }
+   ],
+   "fullMark": "A full-mark answer adds what could erase the wedge: rivals copying the product, or customer willingness to pay falling."
+  },
+  {
+   "id": "bm-6",
+   "lesson": "business-model",
+   "area": "V",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 1 Introduction to Strategy.pdf p.14-17",
+   "inferred": true,
+   "stem": "Explain in your own words, as to a classmate who missed class: why is a product customers want not enough for a profitable business?",
+   "concepts": [
+    {
+     "label": "Demand is only half; supply is the other half",
+     "any": [
+      "half",
+      "supply",
+      "demand"
+     ]
+    },
+    {
+     "label": "Needs a wedge between revenue and cost",
+     "any": [
+      "wedge",
+      "revenue",
+      "cost"
+     ]
+    },
+    {
+     "label": "Wider than rivals' wedge",
+     "any": [
+      "rivals",
+      "competitors",
+      "wider"
+     ]
+    },
+    {
+     "label": "Revenue can always be raised by adding cost",
+     "any": [
+      "adding cost",
+      "more cost",
+      "features"
+     ]
+    }
+   ],
+   "model": "Demand tells us whether customers want the product. Supply tells us whether it can be made at a cost that leaves profit. A firm needs a gap between revenue and cost, the wedge, and it needs a wider gap than competitors. Any firm can raise revenue by adding features, service or locations, but these cost money. Strategy means revenue grows faster than cost. Without capabilities that give it a wider wedge than rivals, a loved product only attracts competitors.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Demand is half the puzzle"
+    },
+    {
+     "pts": 1,
+     "text": "Names the revenue-cost wedge"
+    },
+    {
+     "pts": 1,
+     "text": "Compares to rivals"
+    },
+    {
+     "pts": 1,
+     "text": "Notes that adding costly features can raise revenue but not profit"
+    }
+   ],
+   "fullMark": "Gives an example of a loved product with a thin or negative wedge."
+  },
+  {
+   "id": "sc-1",
+   "lesson": "strategic-choice",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18",
+   "inferred": true,
+   "stem": "TrailMix Outfitters sells hiking boots in 60 stores. Revenue fell 12% in two quarters. Managers want more advertising and a sale. Interviews show customers try boots in the stores, then buy the same boots from online rivals who offer free delivery and lower prices. Which statement names the underlying cause?",
+   "choices": [
+    "Online rivals now win a larger share of hiking-boot sales, which shows that buyers have moved away from TrailMix's stores.",
+    "The store model no longer matches how customers buy: stores carry the cost of browsing while online rivals take the sale.",
+    "TrailMix's advertising and sale are too weak: shoppers need a stronger reason to buy in the stores, so spending should rise.",
+    "Revenue has fallen 12% in two quarters, which shows that the 60-store model is failing to keep customers over this period."
+   ],
+   "answer": 1,
+   "feedback": [
+    "A shift in share is a sign: it says what happened, not why the store model loses the sale after customers try boots on.",
+    "Right: it explains why revenue is falling. It is the cause, not a number.",
+    "Interviews show customers already come into the stores and try boots. They then buy online, so promotion does not touch the cause.",
+    "The 12% fall is the sign of trouble, not its cause. The cause explains why customers behave this way."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "sc-2",
+   "lesson": "strategic-choice",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 3 What is Strategy.pdf p.31-32, p.36",
+   "inferred": true,
+   "stem": "StreamBox rents discs from kiosks. A new cheaper disc format cut its shipping and storage cost and profit rose 8%. A director says: 'Profit is up, so there is no strategic issue.' What is the best response?",
+   "choices": [
+    "Disagree: profit is up now, so the firm should use the saving to cut prices and defend share before rivals arrive.",
+    "Agree: rising profit shows customers still value the model, so strategy can wait until profit starts to fall.",
+    "Disagree: lower costs may let focused rivals serve parts of the market better, so check hidden customer differences and scope.",
+    "Disagree: the cheaper format lets the firm add services for every customer group, so profit can grow further."
+   ],
+   "answer": 2,
+   "feedback": [
+    "A price cut is a reaction, not a diagnosis of what the new cost structure lets focused rivals do.",
+    "Firms equate threat with falling profit. Profit can hide a strategic problem until rivals succeed.",
+    "Right: strategic issues are not seen in own profitability until rivals succeed.",
+    "Adding services for every group is Blockbuster's hybrid mistake: offering all to all and optimising for no one."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "sc-3",
+   "lesson": "strategic-choice",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 3 What is Strategy.pdf p.24-29, p.35",
+   "inferred": true,
+   "stem": "In 2006 ReelCo has 2,000 stores. It added rental by mail and kiosks. Each channel earns a small profit. Overall profit is flat and customers who want only mail or only kiosks are not fully served. What decision should the board frame?",
+   "choices": [
+    "How to raise sales per store employee across the 2,000 stores, since flat profit shows weak operating efficiency in the group.",
+    "How much to raise membership prices so each channel earns more, since the problem is thin profit per channel.",
+    "Whether to keep serving everyone with everything, or to choose which customers to optimise for and give up the rest.",
+    "Which further channel to add next, so that customers who want only mail or only kiosks are fully served."
+   ],
+   "answer": 2,
+   "feedback": [
+    "This is operational efficiency. It does not touch the choice that makes the hybrid weak.",
+    "Price is a lever inside a model. It does not address the model itself.",
+    "Right: the strategic decision is a new tradeoff, not a new feature.",
+    "Firms easily see additions. The hard decision is the tradeoff, which this option avoids."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "sc-4",
+   "lesson": "strategic-choice",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 3 What is Strategy.pdf p.21-22, p.26-27",
+   "inferred": true,
+   "stem": "A case says: 'Netflix and Redbox both took customers from Blockbuster.' Which explanation reasons about the specific rivals, not the industry in general?",
+   "choices": [
+    "Rental rivalry intensified in those years, and Blockbuster's customers moved to whichever rival cut prices most.",
+    "Customers moved to digital, so physical rental firms lost customers to whichever new format arrived first in their area.",
+    "Netflix pools demand over a huge population, so it carries far more titles; Redbox stocks hit new releases cheaply near shopping.",
+    "Technology lowered costs across the industry, so Netflix and Redbox both won by being cheaper than the stores."
+   ],
+   "answer": 2,
+   "feedback": [
+    "This is too vague. It names no rival, no customer group and no choice.",
+    "This is a general trend, not an explanation of what each named rival did.",
+    "Right: it names what each rival is optimised for.",
+    "This is about the industry in general. It does not say what Netflix or Redbox is optimised for."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "sc-5",
+   "lesson": "strategic-choice",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 3 What is Strategy.pdf p.15-16, p.33-36",
+   "inferred": true,
+   "stem": "A DVD firm has two customer groups. Group X wants new releases at once, near home. Group Y wants rare titles from anywhere. The firm's stores serve X well and Y poorly. New technology lowers the cost of serving Y at a distance. According to the slides' logic, what should the firm do?",
+   "choices": [
+    "Add rare titles to every store, so Group Y is served locally and the stores stop losing those customers.",
+    "Cut prices for Group X, so the stores keep their strongest customers while Group Y is served as before.",
+    "Keep serving both groups equally through the existing stores, since the firm has already built those stores.",
+    "Decide which group to be optimised for and accept losing the other, rather than half-serving both."
+   ],
+   "answer": 3,
+   "feedback": [
+    "It raises cost in many stores for a small group. It adds a feature instead of making a choice.",
+    "A price move does not resolve the model problem. Group Y is still poorly served.",
+    "This is the hybrid trap. Serving both groups from the same stores optimises for neither.",
+    "Right: pure-play models can beat a hybrid that carries both sets of costs."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "sc-6",
+   "lesson": "strategic-choice",
+   "area": "F",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 3 What is Strategy.pdf p.6-9, p.31-36; Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17-18",
+   "inferred": true,
+   "stem": "Definition: 'A strategic choice must be made when a change in technology moves fixed or variable cost so that tradeoffs between customer groups are added or removed. Falling profit is a sign; the cause is what the sign comes from.'\n\nPeak Tickets sells tickets through phone agents and 40 retail counters. Profit grew 5% last year. A new mobile platform now lets two smaller rivals, QuickSeat (last-minute concert tickets only) and GroupGo (large groups only), operate with very low fixed cost. Peak's customers include last-minute buyers, who find its counters slow, and group buyers, who find phone booking clumsy. Complaints are rising. The board asks: 'What do we have to decide, and by when?' Answer in 8 points: what has to be decided, by whom, by when, and the underlying cause versus the signs.",
+   "concepts": [
+    {
+     "label": "Decision framed as a choice about customer groups / model, not a feature",
+     "any": [
+      "which customers",
+      "choose",
+      "focus",
+      "optimis",
+      "optimiz",
+      "tradeoff",
+      "segment"
+     ]
+    },
+    {
+     "label": "Decision-maker named (board or CEO)",
+     "any": [
+      "board",
+      "ceo",
+      "management",
+      "leadership"
+     ]
+    },
+    {
+     "label": "Timing tied to rivals scaling or before the core erodes",
+     "any": [
+      "before",
+      "soon",
+      "now",
+      "urgent",
+      "deadline",
+      "next",
+      "quarter",
+      "year"
+     ]
+    },
+    {
+     "label": "Cause: new tech cut fixed cost so focused rivals fit one group better",
+     "any": [
+      "fixed cost",
+      "technology",
+      "mobile",
+      "platform",
+      "focused",
+      "pure"
+     ]
+    },
+    {
+     "label": "Signs: complaints, profit not a safe signal",
+     "any": [
+      "complaint",
+      "sign",
+      "symptom",
+      "profit"
+     ]
+    }
+   ],
+   "model": "The board has to decide which customer groups Peak will be optimised for, and whether to give up the others or split the business, instead of adding features for everyone. The CEO and board must decide, before QuickSeat and GroupGo grow large enough to pull away the last-minute and group customers, so within the next planning cycle. The underlying cause is not the complaints. The mobile platform cut fixed cost and let focused rivals serve each group better than Peak's one model. Peak's profit is up, but that is not a safe signal: threats show up in own profit only after rivals succeed. The complaints and rivals' rise are signs of that change.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Frames the decision as a choice of customer group / tradeoff"
+    },
+    {
+     "pts": 1,
+     "text": "Says who decides"
+    },
+    {
+     "pts": 1,
+     "text": "Gives a time frame tied to the case"
+    },
+    {
+     "pts": 2,
+     "text": "Names the underlying cause (technology lowered fixed cost, focused rivals)"
+    },
+    {
+     "pts": 2,
+     "text": "Separates the signs (complaints, profit up, rivals' growth) from the cause"
+    }
+   ],
+   "fullMark": "A full-mark answer also notes that adding features for all groups would copy Blockbuster's hybrid mistake, and gives one thing that would change the diagnosis."
+  },
+  {
+   "id": "sc-7",
+   "lesson": "strategic-choice",
+   "area": "F",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 3 What is Strategy.pdf p.12-14, p.25, p.31-36",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: why could Blockbuster's profit keep rising while its model was in danger?",
+   "concepts": [
+    {
+     "label": "DVD and Internet cut fixed and variable cost",
+     "any": [
+      "fixed",
+      "variable",
+      "dvd",
+      "internet"
+     ]
+    },
+    {
+     "label": "Its own profit rose and hid the threat",
+     "any": [
+      "profit",
+      "hid",
+      "threat",
+      "negative profit"
+     ]
+    },
+    {
+     "label": "Focused rivals could be more profitable",
+     "any": [
+      "pure",
+      "focused",
+      "netflix",
+      "redbox"
+     ]
+    },
+    {
+     "label": "Hybrid served everyone and optimised none",
+     "any": [
+      "hybrid",
+      "all customers",
+      "none",
+      "not optimi"
+     ]
+    }
+   ],
+   "model": "DVDs and the Internet cut both fixed cost (storage, browsing) and variable cost (shipping, returns). That helped Blockbuster's profit, so nothing looked wrong. But the same changes let focused rivals build models for one customer group: Netflix for anything, anytime, anywhere; Redbox for popular new releases. Pure-play firms could be more profitable than a firm serving everyone. Blockbuster added mail and kiosks, a hybrid with high cost for demanding customers and low cost for the rest, optimised for no one. Firms equate a threat with falling profit, and that error hid the choice.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Technology changed costs"
+    },
+    {
+     "pts": 1,
+     "text": "Own profit hid the threat"
+    },
+    {
+     "pts": 1,
+     "text": "Pure plays could be more profitable"
+    },
+    {
+     "pts": 1,
+     "text": "Hybrid optimised for no one"
+    }
+   ],
+   "fullMark": "Names the missing decision: choose which customers to serve."
+  },
+  {
+   "id": "ff-1",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.13",
+   "inferred": true,
+   "stem": "In Lakeview's market four well-known banks compete. A comparison site now shows all four prices side by side and customers switch with one click. Profits fall. Which force changed most?",
+   "choices": [
+    "Buyer power: one-click switching lowered switching costs and raised customers' price sensitivity at all four banks.",
+    "Rivalry among the four banks: falling prices show they are competing harder, so rivalry is the force that changed most.",
+    "Threat of new entrants: the comparison site is a new competitor, so entry became easier and pushed profits down.",
+    "Threat of substitutes: the comparison site replaces the banks' own selling, so a different product does the same job."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: the comparison site gives buyers power. Falling prices are the sign.",
+    "Rivalry looks like the cause because prices fall, but it is the result of buyers gaining power to compare and switch.",
+    "The site is not a bank entering the market. No new firm sells banking in the case.",
+    "The site sells nothing in place of banking. It changes how buyers choose among the same four banks."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "ff-2",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.9",
+   "inferred": true,
+   "stem": "Zenith Grocer wants to deter new entrants in its region. Which action matches an entry-barrier mechanism?",
+   "choices": [
+    "Run a one-week 10% promotion, so shoppers buy more now and entrants find fewer customers later.",
+    "Cut head-office staff to save cost this year, since lower overhead makes entering the region look unattractive.",
+    "Sign exclusive leases on the best shopping-centre sites, so entrants cannot reach distribution.",
+    "Sell its weakest stores to cut costs, so the chain is leaner and harder to beat when entrants arrive."
+   ],
+   "answer": 2,
+   "feedback": [
+    "A temporary promotion builds no structural barrier. Shoppers return to normal habits after a week.",
+    "A cost saving may help margins but does not raise any barrier to entry.",
+    "Right: denying access to distribution is a named mechanism.",
+    "Selling sites frees locations an entrant could take, and a leaner cost base does not block access to the market."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "ff-3",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.10",
+   "inferred": true,
+   "stem": "FlexiBus runs inter-city buses. Three other bus firms compete with it. A new rail pass costs about the same as a bus ticket and is faster. Which force is the new pressure?",
+   "choices": [
+    "New entrants: the rail pass is a new competitor in the region's travel market, so entry barriers have fallen.",
+    "Threat of substitutes: rail does the same job as a bus at about the same price, and does it faster.",
+    "Rivalry: the rail pass makes the market more crowded, so rivalry among bus firms is the force that changed.",
+    "Supplier power: rail operators now supply an alternative route, so suppliers gained leverage over bus firms."
+   ],
+   "answer": 1,
+   "feedback": [
+    "A rail pass is not another bus company. It is a different product doing the same job, which makes it a substitute.",
+    "Right: substitutes boost rivalry. Relative price and performance matter.",
+    "The rivalry among the three bus firms already existed. The new pressure comes from a different product.",
+    "Rail operators do not supply FlexiBus with anything. Nothing about suppliers is described."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "ff-4",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.13",
+   "inferred": false,
+   "stem": "An analyst writes: 'Airlines face powerful buyers, volatile fuel suppliers and many rivals. So no airline can have a competitive advantage.' What is the flaw?",
+   "choices": [
+    "None: industry structure sets what each firm earns, so firms in a weak industry end up with similar low returns.",
+    "Five Forces judges the industry. A firm can still win with unique, fitting, VRIO activities (Southwest).",
+    "The analyst should use VRIO instead of Five Forces, since VRIO shows advantage and Five Forces only counts rivals.",
+    "The analyst ignored substitutes: Five Forces needs all five forces before it can say whether any airline earns an advantage."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Industry structure sets average attractiveness. It does not rule out an advantage for one firm.",
+    "Right: the slides show an unattractive industry with a great strategy.",
+    "Both are used: Five Forces for the industry, VRIO for the firm. One does not replace the other.",
+    "Even with all five forces, Five Forces judges the industry, not one firm. A firm can still win with unique, fitting activities."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "misread"
+   ]
+  },
+  {
+   "id": "ff-5",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.17",
+   "inferred": false,
+   "stem": "An analysis finds high entry barriers and weak buyers in the paper-cup industry. Yet every firm has earned poor profits for ten years. What should the analyst do first?",
+   "choices": [
+    "Drop the forces that look weak, since the strong forces are the ones that explain the poor profit.",
+    "Replace Five Forces with another framework, since a method that does not fit the profit data is out of date.",
+    "Accept the analysis and look at management, since a sound industry structure means poor profits are the firms' own fault.",
+    "Test the analysis against profit: a force is probably misjudged (for example rivalry, difficult exit or substitutes)."
+   ],
+   "answer": 3,
+   "feedback": [
+    "This hides the contradiction instead of testing it against long-run profit.",
+    "Choosing a framework to avoid a contradiction is not analysis.",
+    "The slides ask for a consistency test between structure and long-run profit before blaming anyone.",
+    "Right: if profits contradict the analysis, re-check the drivers."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "ff-6",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 2 External Analysis.pdf p.8-17",
+   "inferred": true,
+   "stem": "Definition: 'Five Forces: threat of new entrants, threat of substitutes, rivalry among existing competitors, buyer power, supplier power. The analyst names the forces that control profitability and what could change them.'\n\nNorthbay Ferries runs a 40-minute passenger crossing. Its only direct rival is Seaspan Ferries, with the same boats and times. Both have large fixed costs and cannot easily sell their boats. A toll-free bridge, 25 minutes longer by road but free, opened last year. Commuters are price-sensitive and can switch at no cost. The two ferry firms buy boats from one shipyard. Northbay's profit fell 18%. Which two forces control profitability? What can Northbay do about one? Answer in 8 points.",
+   "concepts": [
+    {
+     "label": "Names the bridge as the substitute",
+     "any": [
+      "bridge",
+      "substitute"
+     ]
+    },
+    {
+     "label": "Names Seaspan and high exit cost / fixed cost as rivalry driver",
+     "any": [
+      "seaspan",
+      "exit",
+      "fixed cost",
+      "rivalry"
+     ]
+    },
+    {
+     "label": "Explains why buyers add pressure (price-sensitive, no switching cost)",
+     "any": [
+      "price-sensitive",
+      "price sensitive",
+      "switching",
+      "buyer"
+     ]
+    },
+    {
+     "label": "Says shipyard supplier is not the main issue or why",
+     "any": [
+      "shipyard",
+      "supplier"
+     ]
+    },
+    {
+     "label": "Proposes an action that changes a force",
+     "any": [
+      "pass",
+      "loyalty",
+      "differentiate",
+      "switching cost",
+      "frequency",
+      "service",
+      "commuter"
+     ]
+    }
+   ],
+   "model": "The two controlling forces are the threat of substitutes (the toll-free bridge) and rivalry with Seaspan. The bridge gives commuters a free alternative, and because they are price-sensitive with no switching cost, buyer power raises the effect. Northbay and Seaspan have the same boats and times and cannot easily exit, so they fight on price. The shipyard supplier matters less, because it affects both ferry firms equally and did not change. Northbay could raise switching costs and differentiate: a commuter pass with guaranteed seats, more frequent crossings at rush hour, or onboard services that make the 25 minutes saved worth the toll-free road less. That targets the bridge and rivalry together.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Identifies substitutes (bridge) and rivalry (Seaspan) as controlling forces"
+    },
+    {
+     "pts": 2,
+     "text": "Explains with case facts (price sensitivity, no switching cost, exit costs)"
+    },
+    {
+     "pts": 1,
+     "text": "Explains why supplier power is lesser"
+    },
+    {
+     "pts": 2,
+     "text": "Recommends a concrete action that changes a force (e.g., raise switching costs)"
+    },
+    {
+     "pts": 1,
+     "text": "Names Seaspan, not 'competitors in general'"
+    }
+   ],
+   "fullMark": "A full-mark answer says which assumption the choice depends on (for example that commuters value time over the free road) and what evidence would change the analysis."
+  },
+  {
+   "id": "ff-7",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 2 External Analysis.pdf p.16-17",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what question does Five Forces answer, and what do you do with the answer?",
+   "concepts": [
+    {
+     "label": "Industry attractiveness",
+     "any": [
+      "attractive",
+      "worth competing",
+      "place to compete"
+     ]
+    },
+    {
+     "label": "Finds controlling forces for profitability",
+     "any": [
+      "control",
+      "strong",
+      "weak",
+      "which force"
+     ]
+    },
+    {
+     "label": "Test against actual profitability",
+     "any": [
+      "test",
+      "consistent",
+      "profit"
+     ]
+    },
+    {
+     "label": "Use to shape strategy: raise barriers, change switching costs, power balance",
+     "any": [
+      "barrier",
+      "switching",
+      "power",
+      "strategy",
+      "formulat"
+     ]
+    }
+   ],
+   "model": "Five Forces asks how attractive the industry is as a place to compete. We judge each force (entry, substitutes, rivalry, buyers, suppliers), then find which ones control profitability. We test our view against actual long-run profit: if the analysis says weak forces but profits are poor, we missed something. Finally we use it to shape strategy: raise entry barriers, change switching costs, shift the power balance. It describes the industry, not the firm, so a firm may still win in an unattractive industry with its own advantage.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "States the question (attractiveness)"
+    },
+    {
+     "pts": 1,
+     "text": "Finds the controlling forces"
+    },
+    {
+     "pts": 1,
+     "text": "Tests with actual profit"
+    },
+    {
+     "pts": 1,
+     "text": "Uses it to change barriers / switching costs / power"
+    }
+   ],
+   "fullMark": "Adds that Five Forces describes the industry, not the firm's own advantage."
+  },
+  {
+   "id": "ca-1",
+   "lesson": "competitor",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.19",
+   "inferred": true,
+   "stem": "Rival Orion's CEO says in an interview: 'Customers always pay for the best sensor.' Orion keeps raising prices even as its sales fall. Which part of competitor analysis best explains its behaviour?",
+   "choices": [
+    "Resources and capabilities: Orion has the best sensor, which is why it believes it can keep raising prices.",
+    "Assumptions: its management believes customers will always pay for quality, and that belief drives its pricing.",
+    "Objectives: Orion's goal is higher profit per sale, and rising prices are how it pursues that financial target on every sale.",
+    "Current strategy: Orion is positioned as a premium brand, so raising prices is consistent with that position."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Capabilities say what Orion can do, not why it keeps a losing price when sales fall.",
+    "Right: beliefs about its situation shape behaviour, even when evidence is against them.",
+    "The stem states no goal for Orion. The CEO's words ('Customers always pay for the best sensor') are a belief about buyers, and that belief explains why prices keep rising while sales fall.",
+    "This describes what Orion does, not why it stays the course when sales fall."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "ca-2",
+   "lesson": "competitor",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.18-19",
+   "inferred": true,
+   "stem": "You plan a 10% price cut and want to predict whether rival Kestrel will match it. Which evidence is best?",
+   "choices": [
+    "Kestrel's objectives (is it under pressure to grow?), its spare plant capacity and what its managers believe about price.",
+    "Your own cost saving from the cut, because a bigger saving means Kestrel will have to match it to stay in the market.",
+    "The average price response across the industry, since most firms follow a cut and Kestrel is probably a typical one.",
+    "How fast industry sales are growing, since in a fast market rivals hold price and in a slow one they match cuts."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: objectives, resources and assumptions of the named rival predict its move.",
+    "This is about you, not the rival. Kestrel's reaction depends on its own goals, resources and beliefs.",
+    "Industry averages are the classic mistake. Kestrel's own situation matters, not what a typical firm does.",
+    "General market data does not predict one rival's reaction."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "ca-3",
+   "lesson": "competitor",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.19",
+   "inferred": true,
+   "stem": "You predict Kestrel will not match your price cut because its plants are full. Which new fact would most weaken your prediction?",
+   "choices": [
+    "A report that Kestrel's plants are running at 55% of capacity, leaving room to serve more customers.",
+    "A report that industry sales grew 2% this year, which shows more demand across the whole market.",
+    "A report that your own costs fell by 8%, which shows you can afford to cut your price further.",
+    "A report that Kestrel's plants are full because of a long-term contract with one large customer."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: your prediction depended on its capacity. This is the assumption that fails, so the prediction needs revising.",
+    "This is general data. It does not touch the assumption about Kestrel's full plants.",
+    "This says something about you, not about Kestrel's capacity to respond.",
+    "This confirms the full plants instead of weakening the prediction. Kestrel has even less room to serve new buyers."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "ca-4",
+   "lesson": "competitor",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 2 External Analysis.pdf p.19",
+   "inferred": true,
+   "stem": "An analyst predicts: 'Nimbus will cut prices because that is what I would do in its position.' What is the main problem?",
+   "choices": [
+    "None: rational firms in the same industry face similar incentives, so what the analyst would do is a fair predictor of Nimbus.",
+    "It relies on one analyst; the forecast should average the views of several analysts about what Nimbus will do.",
+    "It ignores industry profit, which should decide whether Nimbus cuts price, whatever its own goals and beliefs are.",
+    "It projects the analyst's own logic. The forecast should rest on Nimbus's capabilities, objectives and assumptions."
+   ],
+   "answer": 3,
+   "feedback": [
+    "Different goals, beliefs and resources produce different moves, even among rational firms.",
+    "Averaging several analysts' own views still projects your side's logic. The forecast must rest on Nimbus's capabilities, objectives and assumptions.",
+    "Industry profit does not decide one firm's behaviour. The rival's own situation does.",
+    "Right: the framework forces you to use the rival's view, not yours."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "ca-5",
+   "lesson": "competitor",
+   "area": "E",
+   "type": "short",
+   "level": 3,
+   "points": 6,
+   "source": "Class 2 External Analysis.pdf p.18-19",
+   "inferred": true,
+   "stem": "Definition: 'Competitor analysis looks at a rival's current strategy, its resources and capabilities, its objectives, and its assumptions (what managers believe about their situation) to predict its strategic moves.'\n\nCedar Cycles plans a 10% cut on its mid-priced e-bike. Its rival Orbit Bikes sells premium e-bikes and runs its factory at 92% of capacity. Orbit's CFO must hit a margin target to meet a bank covenant this year. Orbit's CEO told the press: 'Price cuts destroy brand. We never follow.' Orbit is building a new battery plant. Will Orbit match Cedar's price cut? Explain in 6 points, using the four parts of the definition.",
+   "concepts": [
+    {
+     "label": "Concludes Orbit is unlikely to match",
+     "any": [
+      "unlikely",
+      "will not",
+      "won't",
+      "not match",
+      "unlikely to follow",
+      "not follow"
+     ]
+    },
+    {
+     "label": "Objectives: margin target and bank covenant",
+     "any": [
+      "margin",
+      "covenant",
+      "cfo",
+      "objective"
+     ]
+    },
+    {
+     "label": "Resources: factory near full, little room for extra volume",
+     "any": [
+      "92",
+      "capacity",
+      "full",
+      "factory"
+     ]
+    },
+    {
+     "label": "Assumptions: CEO believes price cuts destroy brand",
+     "any": [
+      "brand",
+      "never follow",
+      "assumption",
+      "believes",
+      "ceo"
+     ]
+    },
+    {
+     "label": "Current strategy and investments: premium, new battery plant",
+     "any": [
+      "premium",
+      "battery",
+      "strategy",
+      "invest"
+     ]
+    }
+   ],
+   "model": "Orbit is unlikely to match the cut. Its objectives point away from it: the CFO must reach a margin target for a bank covenant, and matching a 10% cut would hit margin. Its resources also limit it: the factory is at 92% of capacity, so extra volume from a lower price is hard to serve. Its managers' assumption is that price cuts destroy brand, and the CEO said it never follows. Its current strategy is premium, and its investment in a battery plant shows where it is putting money. Orbit is more likely to defend with product and brand. The risk is that the covenant or sales loss changes its mind.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Clear prediction"
+    },
+    {
+     "pts": 2,
+     "text": "Objectives and pressure (margin, covenant)"
+    },
+    {
+     "pts": 1,
+     "text": "Resources / capacity"
+    },
+    {
+     "pts": 1,
+     "text": "Assumptions (CEO belief)"
+    },
+    {
+     "pts": 1,
+     "text": "Current strategy and investments"
+    }
+   ],
+   "fullMark": "A full-mark answer also names what evidence would change the prediction (for example Orbit's sales falling sharply)."
+  },
+  {
+   "id": "ca-6",
+   "lesson": "competitor",
+   "area": "E",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 2 External Analysis.pdf p.18-19",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what are the four parts of competitor analysis, and what do they tell you?",
+   "concepts": [
+    {
+     "label": "Current strategy",
+     "any": [
+      "current strategy",
+      "positioned",
+      "positioning"
+     ]
+    },
+    {
+     "label": "Resources and capabilities",
+     "any": [
+      "resources",
+      "capabilit"
+     ]
+    },
+    {
+     "label": "Objectives",
+     "any": [
+      "objective",
+      "goal",
+      "pressure"
+     ]
+    },
+    {
+     "label": "Assumptions / beliefs",
+     "any": [
+      "assumption",
+      "believe",
+      "belief"
+     ]
+    }
+   ],
+   "model": "Competitor analysis takes one named rival and asks four questions. What is its current strategy and where is it investing? What resources and capabilities does it have, and what are its weaknesses? What are its objectives, and is it under pressure to perform? What do its managers assume about their situation? Together they predict what the rival will do: capabilities say what it can do, objectives what it wants, assumptions what it believes. You use this to forecast its response, not to guess from the industry or from your own logic.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Strategy"
+    },
+    {
+     "pts": 1,
+     "text": "Resources/capabilities"
+    },
+    {
+     "pts": 1,
+     "text": "Objectives"
+    },
+    {
+     "pts": 1,
+     "text": "Assumptions and use for prediction"
+    }
+   ],
+   "fullMark": "Gives an example of predicting one rival's move."
+  },
+  {
+   "id": "vrio-1",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "mcq",
+   "level": 1,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.8, p.16",
+   "inferred": true,
+   "stem": "Maple Bank lists its strengths: a mobile app, ATMs, deposit insurance, and a service culture built over 20 years in which tellers solve problems on their own. All rival banks have apps, ATMs and insurance. Two rivals tried to copy the culture and failed. Which is the best source of advantage?",
+   "choices": [
+    "The service culture: it is valuable, rare, and hard to copy, because two rivals tried to copy it and failed.",
+    "The ATM network: customers use it every day, so it is the most valuable asset Maple Bank owns.",
+    "Deposit insurance: customers will not bank without it, so it is the strongest advantage Maple has.",
+    "The mobile app: it is valuable and used daily, so it is the capability that sets Maple apart from rivals."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: valuable, rare, and hard to copy (rivals failed). It is the only one that separates Maple.",
+    "Valuable but not rare: every rival has ATMs. It is needed to stay in the game, which is parity.",
+    "It is required to operate and every rival has it, so it does not separate Maple Bank.",
+    "Valuable, but every bank has an app. It is needed to compete (parity), not to stand apart."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "vrio-2",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.8, p.16",
+   "inferred": true,
+   "stem": "Orbit Bikes is the only maker with a new battery chemistry. The patent expires soon, and rivals can license a similar one for a modest fee. How should the battery be classed?",
+   "choices": [
+    "Sustained advantage: the battery is valuable and rare, which is enough for an advantage that lasts.",
+    "Temporary advantage: valuable and rare, but rivals can license a similar one, so it is not costly to imitate.",
+    "Competitive parity: the battery is valuable but needed by every firm, so it only keeps Orbit level with rivals.",
+    "Competitive disadvantage: the patent expires soon, so the battery will cost Orbit more than it earns."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Valuable and rare gives only a temporary advantage. It must also be costly to imitate and well organised.",
+    "Right: rivals can license something similar, so the edge will fade.",
+    "Orbit is the only maker with this battery, so it is rare now. Parity means every rival already has it.",
+    "It is valuable and rare, so it is an advantage, even if a short one."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "vrio-3",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.10-16",
+   "inferred": false,
+   "stem": "A low-cost airline's activities (fast turns, one aircraft type, secondary airports, no assigned seats) can each be copied one by one. Why might the full set still be a lasting advantage?",
+   "choices": [
+    "Because the activities fit: copying part gives little, and copying all means giving up what the copier's other business needs.",
+    "Because each activity is individually rare, so a rival must find several scarce resources before it can copy one of them.",
+    "Because rivals cannot see how the activities work from outside, so the airline's methods stay hidden from copiers.",
+    "Because the airline's founders have a rare vision, so the activities reflect leadership that rivals cannot hire."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: fit among activities creates VRIO, and tradeoffs create barriers.",
+    "Many of the activities are common. The set matters, not each piece.",
+    "Activities can be observed from outside. The barrier is fit and tradeoffs, not secrecy.",
+    "A rare person may help, but the stem asks why the set of copyable activities lasts. The answer is fit and tradeoffs."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "vrio-4",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.19",
+   "inferred": true,
+   "stem": "A shop's advantage is its staff's expert knowledge of vintage watches. A new app lets buyers check authenticity from photos, with no expert needed. What does the app do to the shop's advantage?",
+   "choices": [
+    "It substitutes for the shop's knowledge, so the advantage may weaken even though the staff's expertise is still rare.",
+    "It shows the shop's knowledge was not really valuable, since software can now do what the experts did for buyers.",
+    "It leaves the advantage intact, because the staff's expertise is still rare, so the shop's edge holds.",
+    "It imitates the shop's knowledge, so the advantage fades because a rival now holds the same resource."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: a similar function from another resource can erode a VRIO source.",
+    "The knowledge was valuable. The change is that something else can now do the same job.",
+    "Rarity does not protect the advantage if the app does the same job for buyers.",
+    "The app does not copy the knowledge. It does the same job a different way, which is a substitute."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "vrio-5",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.12-13",
+   "inferred": false,
+   "stem": "Using the Southwest numbers (25 minutes saved per turn, 7 turns per plane per day, 468 aircraft, 750 minutes of daily use per aircraft, $60M per aircraft), what does the $6.6 billion figure represent?",
+   "choices": [
+    "The extra aircraft Southwest would need if its turns were as slow as the industry's. It shows what fast turns are worth.",
+    "The profit Southwest earns each year from fast turns, found by pricing the 81,900 minutes saved at $60M.",
+    "The cost of the 468 aircraft Southwest already flies, found by multiplying the fleet by $60M per aircraft.",
+    "The revenue Southwest would lose from late flights if its turns slowed to the industry's 45-minute average."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: 110 more aircraft x $60M = $6.6B. It prices the capability.",
+    "It is a capital need, not profit. 81,900 minutes become 110 aircraft, and 110 x $60M gives $6.6B.",
+    "That product is about $28B, not $6.6B. The figure comes from the 110 extra aircraft that slower turns would require.",
+    "Lost revenue is not part of the calculation."
+   ],
+   "cause": [
+    "",
+    "calculation",
+    "calculation",
+    "misread"
+   ]
+  },
+  {
+   "id": "vrio-6",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.8, p.16, p.19",
+   "inferred": true,
+   "stem": "Definition: 'VRIO: a resource is valuable if it creates value; rare if few rivals have it; costly to imitate if rivals cannot easily copy or substitute it; organised if the firm is set up to capture its value. Valuable only is competitive parity. Valuable and rare is a temporary advantage. All four is a sustained advantage.'\n\nBluewater Dental runs 8 clinics. Its capabilities: (a) electronic patient records (all clinics in the city have them); (b) licensed dentists (required by law); (c) a same-day crown machine bought from a vendor for $90,000 (any clinic can buy one); (d) a 15-year referral network with 12 local doctors and a training programme that gives its dentists a 4.8 rating. Two rivals opened nearby and could not match (d). Classify (a) to (d) and say which one deserves the next $100,000 of investment.",
+   "concepts": [
+    {
+     "label": "Records and licences = parity (needed to operate)",
+     "any": [
+      "parity",
+      "required",
+      "needed",
+      "must-have",
+      "must have",
+      "stay in business"
+     ]
+    },
+    {
+     "label": "Crown machine = temporary at most, because it is easily bought",
+     "any": [
+      "temporary",
+      "any clinic",
+      "easily",
+      "bought",
+      "copy"
+     ]
+    },
+    {
+     "label": "Referral network and training = sustained, valuable rare hard to copy",
+     "any": [
+      "sustained",
+      "referral",
+      "network",
+      "training",
+      "hard to copy",
+      "inimitable"
+     ]
+    },
+    {
+     "label": "Recommends investing in (d) with a reason",
+     "any": [
+      "invest",
+      "next $100",
+      "deserves",
+      "strengthen",
+      "protect"
+     ]
+    }
+   ],
+   "model": "(a) Electronic records and (b) licensed dentists are competitive parity: every clinic needs them to stay in business. They are valuable but not rare. (c) The crown machine may give a short advantage, but any clinic can buy one for $90,000, so it is at best temporary and soon parity. (d) The referral network and training programme are valuable (a 4.8 rating), rare, hard to copy (two rivals failed after 15 years of building) and organised in the firm. It is a sustained advantage. The next $100,000 should protect and extend (d), for example more training and referral partners, not the machine. The assumption is that the rating, not just price, drives patient choice.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Classifies (a) and (b) as parity with reason"
+    },
+    {
+     "pts": 2,
+     "text": "Classifies (c) as temporary/parity because copyable"
+    },
+    {
+     "pts": 2,
+     "text": "Classifies (d) as sustained with case evidence"
+    },
+    {
+     "pts": 2,
+     "text": "Recommends where the next $100,000 goes, tied to (d)"
+    }
+   ],
+   "fullMark": "A full-mark answer names what could erode (d), for example a substitute that gives the same referrals."
+  },
+  {
+   "id": "vrio-7",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.8, p.16",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what is the difference between competitive parity and competitive advantage? Give an example.",
+   "concepts": [
+    {
+     "label": "Parity = valuable but everyone has it / needed to compete",
+     "any": [
+      "parity",
+      "everyone",
+      "needed",
+      "must have",
+      "stay in business"
+     ]
+    },
+    {
+     "label": "Advantage needs rare",
+     "any": [
+      "rare"
+     ]
+    },
+    {
+     "label": "Lasting advantage needs hard to imitate and organised",
+     "any": [
+      "imitat",
+      "organi",
+      "copy",
+      "last",
+      "sustain"
+     ]
+    },
+    {
+     "label": "Gives an example",
+     "any": [
+      "example",
+      "for instance",
+      "such as",
+      "e.g"
+     ]
+    }
+   ],
+   "model": "Competitive parity means a capability is valuable but rivals have it too, or the firm needs it to stay in business. It keeps you level, not ahead. Advantage means the capability is also rare, so you do better than rivals for a while. It lasts only if it is hard to copy or substitute and the firm is organised to use it. Example: every bank needs deposit insurance and an app (parity). A service culture rivals tried and failed to copy is a lasting advantage.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Parity defined"
+    },
+    {
+     "pts": 1,
+     "text": "Rare gives advantage"
+    },
+    {
+     "pts": 1,
+     "text": "Inimitable/organised gives durability"
+    },
+    {
+     "pts": 1,
+     "text": "Concrete example"
+    }
+   ],
+   "fullMark": "Names the substitute test: could another resource do the same job?"
+  },
+  {
+   "id": "cdf-1",
+   "lesson": "cost-diff",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.29",
+   "inferred": true,
+   "stem": "Corner Cup raises its coffee price 25% after adding a marble counter and custom-printed cups. Foot traffic drops 30% and profit falls. What went wrong?",
+   "choices": [
+    "The marble counter slowed service, so foot traffic fell because queues grew and regular customers gave up waiting.",
+    "Stuck in the middle: Corner Cup tried to be both the cheapest and the most distinctive cafe in its area.",
+    "It should have chosen cost leadership: coffee is a commodity, so a differentiated cafe rarely holds a higher price.",
+    "The added cost and higher price did not raise willingness to pay enough, so the wedge shrank and buyers left."
+   ],
+   "answer": 3,
+   "feedback": [
+    "The case gives no sign of queues. Foot traffic fell after the price rose 25%, so the price outran what the features were worth.",
+    "Corner Cup raised its price 25%, so it was not trying to be cheapest. It differentiated without keeping cost and price in line with willingness to pay.",
+    "Differentiation can work if it is cost-aware. The problem is added cost and price outrunning willingness to pay.",
+    "Right: differentiators must be cost-aware, and a price rise removes buyers."
+   ],
+   "cause": [
+    "misread",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "cdf-2",
+   "lesson": "cost-diff",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.26",
+   "inferred": true,
+   "stem": "A discount grocer has few brands, low-rent sites and the lowest prices in town. Customers say they would leave if shelves were often empty or food spoiled. What does this show about cost leadership?",
+   "choices": [
+    "It is stuck in the middle, because a grocer with the lowest prices and a quality floor is trying two logics at once.",
+    "A cost leader must still meet buyers' minimum quality thresholds, because no one wants the lowest price at any quality.",
+    "A cost leader's customers choose on price first, so quality matters only once the price gap has narrowed.",
+    "The grocer should switch to differentiation, because customers who care about quality will pay a premium for it."
+   ],
+   "answer": 1,
+   "feedback": [
+    "It is not stuck. It chose a low-cost logic and still needs a minimum quality, which is not a second logic.",
+    "Right: lowest cost has limits set by what buyers accept.",
+    "These customers say they would leave over empty shelves or spoiled food, so a quality floor applies even at the lowest price.",
+    "The data show a quality floor, not a wish to pay more."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "cdf-3",
+   "lesson": "cost-diff",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.28",
+   "inferred": true,
+   "stem": "A factory doubles output. Unit cost falls because the plant, the head office and the software are spread over twice as many units. Which cost driver is this?",
+   "choices": [
+    "Economies of scope: the plant, head office and software are shared resources, and sharing them cuts unit cost.",
+    "Learning curve: output doubled, so workers gained experience and became faster, which lowered cost per unit.",
+    "Economies of scale: the plant, head office and software are fixed costs, now spread over twice as many units.",
+    "Process improvement: the factory redesigned its workflow, so each unit now needs less labour."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Scope means sharing resources across two or more products. Here one product's output doubled.",
+    "The learning curve is about cumulative output over time (experience). Here cost falls because fixed cost is spread.",
+    "Right: costs fall as fixed cost is spread over scale.",
+    "The stem names plant, head office and software, which are fixed costs. Nothing says the workflow changed."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "cdf-4",
+   "lesson": "cost-diff",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.21",
+   "inferred": true,
+   "stem": "AeroMug sells mid-priced travel mugs. It added costly designer collaborations and also cut prices to match discount rivals. Its unit cost did not change. Profit falls. What is the best diagnosis?",
+   "choices": [
+    "A successful focus strategy: designer collaborations aim at one segment while the price cuts reach another, wider segment.",
+    "It needs more designer collaborations, because extra differentiation will in time justify the lower prices on the mugs.",
+    "Stuck in the middle: it tried to raise willingness to pay and cut price at once, without a cost leader's cost position.",
+    "A cost leader: it cut prices to match discount rivals, so it now competes on the same logic as they do."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Focus aims at a narrow segment with unusual needs. This is a broad mid-priced product.",
+    "This adds more cost to a firm already squeezed by lower prices.",
+    "Right: no tradeoff was made, so it neither differentiates cleanly nor has the cost advantage.",
+    "Its unit cost did not fall, so it does not have a cost leader's position."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "misread"
+   ]
+  },
+  {
+   "id": "cdf-5",
+   "lesson": "cost-diff",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.32",
+   "inferred": true,
+   "stem": "Alpine Skis is small. Segment A: mass recreational skiers, price-sensitive, served at scale by giant Zenith. Segment B: backcountry guides with unusual needs who pay about twice the price; volume is small and Zenith's plants are not set up for hand-built skis. Which segment is a better focus for Alpine, and why?",
+   "choices": [
+    "Neither: a small firm cannot beat a larger rival on cost in either segment, so Alpine should look for a buyer.",
+    "Segment A: it is the bigger segment, so Alpine would get more volume to spread its fixed costs over.",
+    "Both segments: serving two groups spreads Alpine's risk and puts its skills to use in each one.",
+    "Segment B: a narrow segment with unusual needs, where narrowing scope creates a differentiation advantage."
+   ],
+   "answer": 3,
+   "feedback": [
+    "A bigger firm may be a poor fit for a niche. Zenith's plants are not set up for hand-built skis, so segment B is open.",
+    "Size alone is not the test. Alpine cannot match Zenith's scale in this segment.",
+    "Serving both blurs the position and meets Zenith head-on in segment A.",
+    "Right: this is the focus logic, and Zenith's setup fits it poorly."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "cdf-6",
+   "lesson": "cost-diff",
+   "area": "V",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.21, p.26, p.29, p.32",
+   "inferred": true,
+   "stem": "Definition: 'Cost leadership means delivering at the lowest cost through cost drivers, while meeting buyers' minimum thresholds. Differentiation means adding costs selectively to give buyers something unique, which only works if willingness to pay rises more than cost (a bigger wedge). A firm that tries both without a tradeoff is stuck in the middle.'\n\nFreshWay is a supermarket chain with prices 4% above discounters. It runs an in-store bakery and a loyalty programme, and it also price-matches the discounters on 300 staple items. Its margin has fallen for three years. Which logic is FreshWay following, where is it stuck, and what should it commit to? Answer in 8 points.",
+   "concepts": [
+    {
+     "label": "Says it is stuck in the middle / trying both logics",
+     "any": [
+      "stuck in the middle",
+      "both",
+      "middle of the road",
+      "mixed"
+     ]
+    },
+    {
+     "label": "Cost side: price-matching without discounter cost advantage cuts margin",
+     "any": [
+      "price-match",
+      "price match",
+      "margin",
+      "cost advantage"
+     ]
+    },
+    {
+     "label": "Differentiation side: bakery and loyalty add cost but not enough willingness to pay",
+     "any": [
+      "bakery",
+      "loyalty",
+      "willingness to pay",
+      "added cost",
+      "wedge"
+     ]
+    },
+    {
+     "label": "Commits to one logic with reasons",
+     "any": [
+      "commit",
+      "choose",
+      "focus",
+      "differentiat",
+      "cost leader"
+     ]
+    },
+    {
+     "label": "Names one thing that would change the choice",
+     "any": [
+      "evidence",
+      "if ",
+      "unless",
+      "survey",
+      "would change"
+     ]
+    }
+   ],
+   "model": "FreshWay is stuck in the middle. It charges more than discounters and spends on bakery and loyalty (differentiation), yet it matches their prices on 300 items (cost-leader behaviour) without a cost position to support it. Price-matching cuts margin, while the bakery and loyalty add cost that the 4% premium does not recover. The wedge is squeezed from both sides. I recommend committing to differentiation: drop the broad price-match, keep fresh food and the bakery, and price the premium so it recovers the added cost. The decision depends on shoppers being willing to pay for fresh food. If a survey showed most shoppers choose on staples price alone, I would change my mind and move to cost leadership.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Diagnoses stuck in the middle with case facts"
+    },
+    {
+     "pts": 2,
+     "text": "Explains why margin falls (both sides of the wedge)"
+    },
+    {
+     "pts": 2,
+     "text": "Commits to one logic with reasons"
+    },
+    {
+     "pts": 2,
+     "text": "States the assumption and what would change the choice"
+    }
+   ],
+   "fullMark": "A full-mark answer answers the strongest objection (losing price-sensitive shoppers if price-matching stops)."
+  },
+  {
+   "id": "cdf-7",
+   "lesson": "cost-diff",
+   "area": "V",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.24-33",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what are the three economic logics for building competitive advantage, and why can't a firm be good at both without a tradeoff?",
+   "concepts": [
+    {
+     "label": "Push down cost",
+     "any": [
+      "push down",
+      "lower cost",
+      "cost leader"
+     ]
+    },
+    {
+     "label": "Push up willingness to pay",
+     "any": [
+      "willingness to pay",
+      "differentiat",
+      "premium"
+     ]
+    },
+    {
+     "label": "Both at once / value innovation",
+     "any": [
+      "both",
+      "simultaneous",
+      "value innovation"
+     ]
+    },
+    {
+     "label": "Without a tradeoff the firm is stuck in the middle",
+     "any": [
+      "middle",
+      "mediocre",
+      "tradeoff",
+      "trade-off"
+     ]
+    }
+   ],
+   "model": "There are three logics. First, push down cost: low prices through scale, learning and scope. Second, push up willingness to pay: differentiate with features, brand or service, and add cost carefully. Third, do both, which is rare. In each case the aim is a bigger wedge (willingness to pay minus cost) than rivals. The two paths ask for different resources and activities. A firm that mixes them without a tradeoff ends up with the cost of a differentiator and the price of a cost leader: stuck in the middle, with a smaller wedge than either specialist.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Push down cost"
+    },
+    {
+     "pts": 1,
+     "text": "Push up willingness to pay"
+    },
+    {
+     "pts": 1,
+     "text": "Both / value innovation"
+    },
+    {
+     "pts": 1,
+     "text": "Explains stuck in the middle"
+    }
+   ],
+   "fullMark": "Links to the wedge and to a named example (Walmart, Southwest)."
+  },
+  {
+   "id": "ae-1",
+   "lesson": "airborne",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 5 Airborne Express.pdf p.11-20",
+   "inferred": true,
+   "stem": "A student explains why a small carrier survives next to a giant: 'The express market is growing.' Which explanation instead reasons about the specific rival?",
+   "choices": [
+    "The giant is built for urgent, irregular shipments, which is costly waste for regular shippers that the small carrier serves cheaper.",
+    "The express market is growing fast, so there is room for both a giant and a small carrier to earn a healthy profit.",
+    "Fuel is cheap at the moment, so the small carrier's cost disadvantage against the giant matters less than usual.",
+    "The small carrier's drivers know their routes better than the giant's staff, so they deliver faster to regular shippers."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: it names what the rival is optimised for and why that fits the small carrier's customers badly.",
+    "This is about the industry in general, not about the specific rival.",
+    "This is a general cost factor, not a reason tied to the rival's own choices.",
+    "This is a guess about staff skill, not about what the giant is built for. The case turns on cost structure and customer profile."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "ae-2",
+   "lesson": "airborne",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 5 Airborne Express.pdf p.24, p.32-36",
+   "inferred": true,
+   "stem": "Zenith Express planes are 65% full and could carry Lakeline's customers. But Zenith's core customers are growing 15% a year and need new hub capacity. Where is Zenith's next dollar most likely to go?",
+   "choices": [
+    "To Lakeline's customers, because the planes are 65% full and spare space earns extra money at little added cost.",
+    "To a price war against Lakeline, because winning its customers would also protect Zenith's market share.",
+    "To the core customers: they are growing 15% a year and earn Zenith a higher marginal profit.",
+    "Split between both in proportion to spare capacity, because empty seats are lost revenue."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Spare capacity is not the test. The test is marginal profit compared with the core, which is growing 15% a year.",
+    "A price war over a lower-profit segment wastes a dollar that earns more in the core.",
+    "Right: firms take higher marginal-profit opportunities first, so Lakeline's segment can stay safe.",
+    "Firms rank opportunities by marginal profit and fund the best first. They do not split by spare room."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "ae-3",
+   "lesson": "airborne",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 5 Airborne Express.pdf p.29-33",
+   "inferred": true,
+   "stem": "A small carrier's cost per parcel is higher than Zenith's marginal cost for the same parcel. A manager says: 'Zenith will cut price down to its marginal cost and win our customers.' Is that likely?",
+   "choices": [
+    "Yes: Zenith's marginal cost is below the small carrier's cost per parcel, so it can undercut and win these customers.",
+    "No: Zenith lacks the capacity to carry the small carrier's parcels, so it cannot respond to a price cut.",
+    "Not necessarily: this segment earns Zenith less marginal profit than its core, so the small carrier can price below it.",
+    "Yes: the small carrier's customers choose on price, so any gap below Zenith's price will move them."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Being able to undercut is not the test. Zenith acts on its most profitable use of resources, and this segment is not that.",
+    "Nothing in the stem says Zenith lacks room. The test is not capacity but whether this segment is Zenith's most profitable use of resources, and it is not.",
+    "Right: the rival does not have to fear a race to marginal cost.",
+    "Customers moving is not the issue. Zenith has to choose to cut, and this segment is not its best use of a dollar."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "ae-4",
+   "lesson": "airborne",
+   "area": "R",
+   "type": "mcq",
+   "level": 3,
+   "source": "Class 5 Airborne Express.pdf p.34-35",
+   "inferred": true,
+   "stem": "A small carrier priced just below Zenith because it assumed Zenith's core customers keep growing. New data show Zenith's core volume has stopped growing. What should the small carrier worry about?",
+   "choices": [
+    "Zenith may treat past fixed costs as sunk, cut investment, price near marginal cost and chase customers like the small carrier's.",
+    "Zenith will invest more heavily in its core, which will leave the small carrier's customers without any cheaper option to turn to.",
+    "Nothing: a rival with slower core growth has less to invest, so it is a weaker threat to the small carrier.",
+    "Zenith will exit the market, since a stalled core leaves its fixed costs unrecoverable and the segment unprofitable."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: when the core stops growing, marginal customers become the next-best opportunity. The assumption it depended on failed.",
+    "That happens when the core grows, which is the opposite of the new data.",
+    "Slower core growth changes Zenith's incentive, and the change works against the small carrier.",
+    "Nothing supports an exit. A rival with sunk costs goes after the next-best customers."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "ae-5",
+   "lesson": "airborne",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 5 Airborne Express.pdf p.28",
+   "inferred": true,
+   "stem": "A customer ships 10,000 packages a week from one Toronto address to one Vancouver address. Why is serving this customer inefficient for a firm built like FedEx?",
+   "choices": [
+    "The customer's volume is too small for FedEx's network, since a hub system needs far more packages a week before it can pay off.",
+    "FedEx's network is built for unpredictable shipments from anywhere to anywhere, so this customer pays for flexibility it does not use.",
+    "FedEx lacks the technology to track one repeated route between two addresses, so it would serve this customer poorly.",
+    "The route is too long, since FedEx's network handles short routes best and loses money on every package sent over a long distance."
+   ],
+   "answer": 1,
+   "feedback": [
+    "Ten thousand packages weekly is large. The problem is predictability, not volume.",
+    "Right: the model treats the shipment as if it could be 0 to 10,000 packages to 10,000 addresses.",
+    "Tracking one repeated route is easy for any carrier. The inefficiency is that FedEx's network is built and priced for unpredictable shipments, and this customer ships the same route every week.",
+    "Distance is not the issue. FedEx handles far routes."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "misread",
+    "misread"
+   ]
+  },
+  {
+   "id": "ae-6",
+   "lesson": "airborne",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "source": "Class 5 Airborne Express.pdf p.27-37",
+   "inferred": true,
+   "stem": "Definition: 'Marginal profit is the extra profit from one more customer or segment. A firm takes its highest marginal-profit opportunities first. A segment does not have to be unprofitable to be left alone; it only has to be less profitable than the firm's other opportunities.'\n\nSkyline Cargo is a small carrier that serves companies with regular, predictable weekly shipments between two big cities. It charges 15% less than Zenith Cargo, which is built for urgent, irregular, any-destination parcels. Skyline's CEO proposes expanding into Zenith's core: same-day urgent parcels to 40 new cities, funded by a $60M loan. Zenith's core volume is growing 12% a year. Should Skyline expand? Answer in 10 points: commit to a recommendation, answer the strongest objection, name the assumption it depends on, and say what evidence would change your mind.",
+   "concepts": [
+    {
+     "label": "Commits: do not expand into Zenith's core",
+     "any": [
+      "do not expand",
+      "should not",
+      "no,",
+      "stay",
+      "not expand",
+      "reject"
+     ]
+    },
+    {
+     "label": "Reason: Zenith's model is optimised for that core, Skyline would lack the capabilities and cost",
+     "any": [
+      "optimised",
+      "optimized",
+      "core",
+      "capabilit",
+      "fixed cost",
+      "hub"
+     ]
+    },
+    {
+     "label": "Reason: Zenith will defend its highest marginal profit segment while growing",
+     "any": [
+      "marginal profit",
+      "defend",
+      "growing",
+      "12%",
+      "retaliat",
+      "invest"
+     ]
+    },
+    {
+     "label": "Strongest objection answered (growth in urgent market)",
+     "any": [
+      "objection",
+      "growth",
+      "but",
+      "however",
+      "attractive"
+     ]
+    },
+    {
+     "label": "Assumption named (Zenith's core keeps growing; Skyline segment stays less attractive)",
+     "any": [
+      "assum",
+      "depends",
+      "as long as",
+      "if zenith",
+      "keeps growing"
+     ]
+    },
+    {
+     "label": "Evidence that would change the mind",
+     "any": [
+      "evidence",
+      "would change",
+      "if zenith",
+      "stops growing",
+      "stalls",
+      "data"
+     ]
+    }
+   ],
+   "model": "I recommend that Skyline does not expand into Zenith's core. Skyline is profitable because it is optimised for regular shipments between two cities and Zenith's model fits them badly. Same-day urgent parcels to 40 cities need hubs, spare capacity and training: heavy fixed cost that a $60M loan may not cover, and Zenith's core is growing 12% a year, so Zenith will keep investing and defend the segment where its marginal profit is highest. The strongest objection is that the urgent market is growing fast and Skyline could be left behind. But growth attracts the best-equipped rival, and Skyline gives up its niche advantage. My answer depends on Zenith's core staying strong. If Zenith's core growth stalled and it began chasing marginal customers, or if a test route showed Skyline could serve urgent parcels at a cost near Zenith's, I would revisit.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Clear commitment"
+    },
+    {
+     "pts": 2,
+     "text": "Reasons tied to case facts (optimised core, fixed cost, growth)"
+    },
+    {
+     "pts": 2,
+     "text": "Answers the strongest objection"
+    },
+    {
+     "pts": 2,
+     "text": "Names the assumption the choice depends on"
+    },
+    {
+     "pts": 2,
+     "text": "Names evidence that would change the mind"
+    }
+   ],
+   "fullMark": "A full-mark answer gives a cheaper next step (for example defend and deepen the niche, or pilot one urgent route) with a trigger."
+  },
+  {
+   "id": "ae-7",
+   "lesson": "airborne",
+   "area": "P",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 5 Airborne Express.pdf p.32-36",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: why does a segment not have to be unprofitable to deter a competitor?",
+   "concepts": [
+    {
+     "label": "Compare with the competitor's other opportunities",
+     "any": [
+      "other opportunit",
+      "best use",
+      "alternative"
+     ]
+    },
+    {
+     "label": "Firms take highest marginal profit first",
+     "any": [
+      "marginal profit",
+      "highest",
+      "first"
+     ]
+    },
+    {
+     "label": "Capacity is not the test",
+     "any": [
+      "capacity",
+      "could",
+      "able to"
+     ]
+    },
+    {
+     "label": "Result: niche player survives",
+     "any": [
+      "niche",
+      "survive",
+      "small",
+      "safe"
+     ]
+    }
+   ],
+   "model": "A big firm has many ways to use its next dollar. It will pick the opportunity with the highest marginal profit. A segment can be profitable yet still lower than the firm's other options, so the firm does not chase it. It can have spare capacity and still not enter, because the question is not 'can it?' but 'is it the best use?' That leaves room for a smaller firm in that segment, as AE next to FedEx, as long as the big firm's core keeps offering better returns.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Compares with other opportunities"
+    },
+    {
+     "pts": 1,
+     "text": "Highest marginal profit first"
+    },
+    {
+     "pts": 1,
+     "text": "Can vs best use"
+    },
+    {
+     "pts": 1,
+     "text": "Niche survives"
+    }
+   ],
+   "fullMark": "Adds the watch condition: if the rival's core stops growing, the incentive changes."
+  },
+  {
+   "id": "sw-1",
+   "lesson": "southwest",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 10 You can't be good at everything.pdf p.13-14",
+   "inferred": true,
+   "stem": "A report says: 'Prairie Air succeeds because its culture is fun and its staff are motivated.' What is the best critique?",
+   "choices": [
+    "Other airlines should copy the culture, since fun and motivation are what produced Prairie Air's success and customer loyalty.",
+    "The success is partly luck: a culture comes from a founder's personality, which a rival cannot plan or repeat.",
+    "Culture is the cause, but the report should name which values the firm has, such as fun, trust and humour.",
+    "Culture and morale are outcomes of choices. The report should name the choices (scope, hiring, workload) behind them."
+   ],
+   "answer": 3,
+   "feedback": [
+    "Copying the outcome without the choices is People Express's mistake.",
+    "The slides argue that culture follows from choices, so it can be traced and explained.",
+    "Listing values still treats culture as the cause. Culture is an outcome of scope, hiring and workload choices.",
+    "Right: distinguish strategic choices from outcomes."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "sw-2",
+   "lesson": "southwest",
+   "area": "I",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 10 You can't be good at everything.pdf p.23-27, p.31",
+   "inferred": true,
+   "stem": "SkyHop copies eight HR practices of a profitable carrier (selective hiring, profit sharing, empowerment). It flies long, congested routes with three aircraft types. Delays rise and staff quit. Which explanation fits the Southwest vs People Express logic best?",
+   "choices": [
+    "It copied too few practices: copying every HR practice of the profitable carrier would have secured its success.",
+    "Its staff lack motivation, so management should hire more selectively and raise the profit-sharing payout.",
+    "The practices only work under narrow scope; with wide scope they create diseconomies and overload staff.",
+    "The practices suit another kind of firm, so selective hiring and profit sharing do not carry over to an airline."
+   ],
+   "answer": 2,
+   "feedback": [
+    "People Express copied many practices and still failed. The problem was scope, not the count.",
+    "Motivation is an outcome of workload and conditions, not its cause.",
+    "Right: the human capital advantage is subject to diseconomies of scope.",
+    "The practices worked at the profitable carrier, which is an airline. The setting differs, not the practices."
+   ],
+   "cause": [
+    "misread",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "sw-3",
+   "lesson": "southwest",
+   "area": "E",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 10 You can't be good at everything.pdf p.31, p.9",
+   "inferred": true,
+   "stem": "A student argues: 'National Air earns less per employee than Prairie Air, so National Air is badly managed.' What is wrong?",
+   "choices": [
+    "National Air should copy Prairie Air's wages, since pay per employee is the main reason output per employee differs between airlines.",
+    "Output per employee is the wrong measure: profit per seat compares airlines fairly, so the student should switch measures.",
+    "Nothing is wrong: output per employee shows management quality, so the student's reading is correct.",
+    "It is not apples to apples. National Air flies long-haul and hubs with several aircraft types, so scope may explain the gap."
+   ],
+   "answer": 3,
+   "feedback": [
+    "Nothing in the case ties pay to the gap. The two carriers fly different scopes, so the comparison is not like for like.",
+    "The measure is not the main error. The comparison ignores scope, so any measure would mislead.",
+    "This ignores differences in scope. The gap may not come from management.",
+    "Right: compare firms on like scope, and treat scope as a choice."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "sw-4",
+   "lesson": "southwest",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 10 You can't be good at everything.pdf p.33-37",
+   "inferred": true,
+   "stem": "Prairie Air serves small cities with one aircraft type and quick turns. It can add a route to a congested hub airport with high fares and long delays. Which statement best reflects the slides' logic?",
+   "choices": [
+    "Enter, but pay staff the same: staff will adapt to harder conditions without extra pay, because they are used to the culture.",
+    "Enter, because Prairie Air's culture and morale will carry over to the congested hub.",
+    "Be wary: congestion and delays cut turns and morale system-wide, so the extra revenue may cost more than it earns.",
+    "Enter, because fares are high: higher revenue at the hub outweighs any cost of delays to the rest of the network."
+   ],
+   "answer": 2,
+   "feedback": [
+    "Staff working harder in worse conditions will quit or perform worse if not paid more.",
+    "Culture is an outcome of choices. It does not survive a wider scope that raises delays and workload.",
+    "Right: entering raises costs elsewhere because the advantage depends on restrictive scope.",
+    "Revenue is not profit, and delays harm turns, morale and the whole system."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "sw-5",
+   "lesson": "southwest",
+   "area": "R",
+   "type": "mcq",
+   "level": 3,
+   "source": "Class 10 You can't be good at everything.pdf p.37, p.44-46",
+   "inferred": true,
+   "stem": "You recommend that Prairie Air stay regional and narrow. Which evidence would most reasonably change your mind?",
+   "choices": [
+    "A new rival with a striking brand begins flying the regional routes Prairie Air already serves, and wins some of its customers.",
+    "Revenue per mile is higher on long routes, which shows that wider scope would earn more money for the airline overall.",
+    "A pilot long-haul route shows delays, turn times and staff turnover stay the same, so diseconomies of scope are small.",
+    "A staff survey shows most employees would enjoy flying to new destinations and would accept longer trips."
+   ],
+   "answer": 2,
+   "feedback": [
+    "A new rival's brand says nothing about the cost of wider scope.",
+    "Revenue alone does not show profit. The cost effects of wider scope are the question.",
+    "Right: this tests the assumption that wider scope harms the system.",
+    "Preferences are weak evidence compared with measured delays and turnover."
+   ],
+   "cause": [
+    "misread",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "sw-6",
+   "lesson": "southwest",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "source": "Class 10 You can't be good at everything.pdf p.30-46",
+   "inferred": true,
+   "stem": "Definition: 'There are diseconomies of scope when adding new activities requires many new costs, so even if diversification is profitable, it is not more profitable than specialisation. Profit opportunities are negatively correlated: what is more profitable for one firm is less profitable for the other.'\n\nPrairie Air flies 737s to 40 small cities in one region, turns planes in 22 minutes and pays above-average wages. Staff turnover is low and profit per seat is the best in its region. Its CEO says: 'National carriers are growing fast. We should add long-haul routes with wide-body aircraft and enter two congested hub airports.' Should Prairie Air do so? Answer in 10 points: commit to a recommendation, answer the strongest objection, name the assumption, and say what would change your mind.",
+   "concepts": [
+    {
+     "label": "Commits: stay narrow / do not add long-haul and hubs",
+     "any": [
+      "stay",
+      "do not",
+      "should not",
+      "no,",
+      "narrow",
+      "regional"
+     ]
+    },
+    {
+     "label": "Reason: scope drives the advantage (fast turns, fewer delays, morale)",
+     "any": [
+      "scope",
+      "turn",
+      "delay",
+      "morale",
+      "congest"
+     ]
+    },
+    {
+     "label": "Reason: diseconomies of scope / cannot be best at both",
+     "any": [
+      "diseconom",
+      "both",
+      "tradeoff",
+      "not better",
+      "negatively correlated"
+     ]
+    },
+    {
+     "label": "Strongest objection answered (growth)",
+     "any": [
+      "objection",
+      "growth",
+      "but",
+      "however",
+      "forgo",
+      "give up"
+     ]
+    },
+    {
+     "label": "Assumption named",
+     "any": [
+      "assum",
+      "depends",
+      "as long as",
+      "if "
+     ]
+    },
+    {
+     "label": "Evidence that would change the mind",
+     "any": [
+      "evidence",
+      "would change",
+      "pilot",
+      "test",
+      "data"
+     ]
+    }
+   ],
+   "model": "No. Prairie Air should stay regional. Its edge comes from scope: one aircraft type, small cities and less congestion mean fewer delays, 22-minute turns and room to pay and train staff well. Long-haul wide-body routes and congested hubs add delays, a second aircraft type and more tasks per employee, so the system that produces fast turns and low turnover is hit. That is diseconomies of scope: growth might be profitable, but not more profitable than staying specialised. The strongest objection is that national carriers keep growing and Prairie gives up that growth. I accept the tradeoff: a national carrier cannot use Prairie's advantage across all its revenue either. This depends on the assumption that wider scope would raise delays and hurt turns and staff retention. If a pilot long-haul route showed the same on-time rate, turn time and turnover, I would reconsider.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Clear commitment"
+    },
+    {
+     "pts": 2,
+     "text": "Reasons using scope, delays and diseconomies"
+    },
+    {
+     "pts": 2,
+     "text": "Answers the strongest objection (growth given up)"
+    },
+    {
+     "pts": 2,
+     "text": "Names the assumption"
+    },
+    {
+     "pts": 2,
+     "text": "Evidence that would change the mind"
+    }
+   ],
+   "fullMark": "A full-mark answer notes the alternative if growth is needed: invest in new capabilities as a separate unit rather than stretching the current system."
+  },
+  {
+   "id": "sw-7",
+   "lesson": "southwest",
+   "area": "I",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 10 You can't be good at everything.pdf p.10-15, p.27, p.37",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: why did People Express fail even though it copied many of Southwest's practices?",
+   "concepts": [
+    {
+     "label": "It copied practices, not scope",
+     "any": [
+      "scope",
+      "practices",
+      "copied"
+     ]
+    },
+    {
+     "label": "Wider scope: long-haul, 747s, congested routes",
+     "any": [
+      "long-haul",
+      "747",
+      "congest",
+      "hub"
+     ]
+    },
+    {
+     "label": "Result: delays, overload, unhappy staff left",
+     "any": [
+      "delay",
+      "overwork",
+      "unhappy",
+      "left",
+      "quit",
+      "service"
+     ]
+    },
+    {
+     "label": "Diseconomies of scope / no single dominant strategy",
+     "any": [
+      "diseconom",
+      "dominant",
+      "tradeoff",
+      "both"
+     ]
+    }
+   ],
+   "model": "People Express copied many of Southwest's HR practices, but not its narrow scope. Southwest flies short routes to small, less congested airports with one aircraft type. People Express added 747s, long-haul and busy hubs. Delays and heavier workloads followed, service fell, and staff became unhappy and left. Southwest's human capital advantage works only under restrictive scope, so it is subject to diseconomies of scope. There is no single best strategy: each fits a scope, and a firm cannot have both.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Copied practices, not scope"
+    },
+    {
+     "pts": 1,
+     "text": "Wider scope facts"
+    },
+    {
+     "pts": 1,
+     "text": "Result for service and staff"
+    },
+    {
+     "pts": 1,
+     "text": "Diseconomies of scope / choose"
+    }
+   ],
+   "fullMark": "Mentions that culture was an outcome of choices."
+  },
+  {
+   "id": "div-1",
+   "lesson": "diversification",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 10 Pre-Class slides.pdf p.11, p.17",
+   "inferred": true,
+   "stem": "Hearth Foods (frozen meals) considers buying Crisp Snacks. Both sell to the same supermarket buyers. A shared sales team would save $5M a year. Extra coordination would cost $1M a year. A director says: 'Both are food, so there are synergies.' What is the best test?",
+   "choices": [
+    "Does the shared activity save more than it costs to coordinate? Here $5M saved against $1M cost supports the purchase.",
+    "Is Crisp Snacks cheap for its profit? A low price paid makes the purchase worth doing, whether or not activities are shared.",
+    "Is Crisp Snacks profitable now? A profitable target means the combination will create value for Hearth.",
+    "Are both businesses in food? A shared industry label shows that synergies exist between the two product lines."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: scope economies must save more than coordination costs.",
+    "A low price may help, but it is not a test of synergy. The deal needs a shared activity that saves more than coordination costs.",
+    "The target's profit does not show that the combination creates value.",
+    "A shared industry label is not synergy. This is how illusory synergies start."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "div-2",
+   "lesson": "diversification",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 10 Pre-Class slides.pdf p.15-17",
+   "inferred": true,
+   "stem": "A CEO's pay rises with company size. The board is asked to approve buying an unrelated business with no shared activities, 'to reduce risk'. Which question should come first?",
+   "choices": [
+    "How large is the target? The bigger the unrelated business, the more risk it removes from the group.",
+    "Can the firm raise the money for the purchase? Financing decides whether the deal can go ahead at all.",
+    "Is the target profitable? A profitable business is a sound reason to buy it, even without shared activities.",
+    "Is the motive value creation, and does the firm do something better than competitors here, or is it size and ego?"
+   ],
+   "answer": 3,
+   "feedback": [
+    "Size is the bias, not the test. Pay linked to size is a reason to doubt the deal.",
+    "Financing does not test the logic of the purchase.",
+    "A profitable target is not a reason on its own. The case shows no synergy.",
+    "Right: wrong motives and illusory synergies are top reasons for failure."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "div-3",
+   "lesson": "diversification",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Class 10 Pre-Class slides.pdf p.20-23",
+   "inferred": true,
+   "stem": "Brew & Bean, a coffee chain, considers buying its roaster supplier. Roasting technology is changing fast and demand is uncertain. Which risk does the slide logic warn about most?",
+   "choices": [
+    "Being tied to obsolete technology and losing flexibility, with an internal supplier not disciplined by the market.",
+    "Having too little supply of beans, since a chain that owns its roaster cannot get enough beans in a downturn.",
+    "Paying too much for the roaster: buying a supplier costs more than its profits justify, so the chain overpays.",
+    "Losing the roaster's other customers: they may stop buying once Brew & Bean owns the roaster."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: these are named disadvantages of vertical integration. Alliances or long-term contracts may be better.",
+    "Backward integration secures inputs. The main warning is lost flexibility, not a supply gap.",
+    "Overpaying is a risk in any purchase. This stem stresses fast technology change and uncertain demand, which point to lost flexibility.",
+    "That may happen, but it is not what the stem stresses. Fast technology change and uncertain demand point to lost flexibility."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "misread",
+    "misread"
+   ]
+  },
+  {
+   "id": "div-4",
+   "lesson": "diversification",
+   "area": "R",
+   "type": "mcq",
+   "level": 3,
+   "source": "Class 10 Pre-Class slides.pdf p.11, p.24",
+   "inferred": true,
+   "stem": "You recommend selling a business unit that shares nothing with the others. Which evidence would most reasonably change your mind?",
+   "choices": [
+    "Evidence that the unit shares activities or cross-sells with the others, and saves more than the coordination cost.",
+    "Evidence that rival groups also own diversified portfolios, since firms like these tend to keep their business units.",
+    "Evidence that the unit is large, since a large unit makes a bigger contribution to the group's total revenue.",
+    "Evidence that the unit is profitable, since a profitable unit adds to group earnings and so makes the whole worth more."
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: that is the case where the whole adds up to more.",
+    "Others' choices are not evidence of this unit's value.",
+    "Size is not a synergy.",
+    "Being profitable alone does not show that the group is worth more than the parts."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "div-5",
+   "lesson": "diversification",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "source": "Class 10 Pre-Class slides.pdf p.11-17",
+   "inferred": true,
+   "stem": "Definition: 'A diversification creates corporate advantage in two ways: it pushes down cost by sharing activities (savings must exceed coordination costs) or it pushes up willingness to pay by cross-selling or bundling (extra value must exceed coordination costs).'\n\nSunhaven Resorts owns six beach resorts. It has $10M to invest and two options. Option A: buy AirShore, a regional airline, expected net gain $0.4M a year after coordination costs; Sunhaven has no airline experience. Option B: build a shared laundry and central purchasing for its six resorts, expected saving $1.8M a year at a coordination cost of $0.4M a year. Which option gets the next $10M? Answer in 8 points: choose, give reasons using the definition, name the strongest objection and the assumption.",
+   "concepts": [
+    {
+     "label": "Chooses Option B",
+     "any": [
+      "option b",
+      "laundry",
+      "central purchasing",
+      "shared"
+     ]
+    },
+    {
+     "label": "Net numbers: B = $1.4M a year vs A = $0.4M",
+     "any": [
+      "1.4",
+      "0.4",
+      "net"
+     ]
+    },
+    {
+     "label": "Reason: B shares activities across existing resorts (scope economies); A has no shared capability",
+     "any": [
+      "scope",
+      "share",
+      "shared",
+      "no experience",
+      "capabilit",
+      "relatedness"
+     ]
+    },
+    {
+     "label": "Strongest objection answered (airline might bring cross-sell)",
+     "any": [
+      "objection",
+      "cross-sell",
+      "cross sell",
+      "bundle",
+      "however",
+      "but"
+     ]
+    },
+    {
+     "label": "Assumption: savings are realised, coordination costs hold",
+     "any": [
+      "assum",
+      "depends",
+      "realis",
+      "realiz",
+      "if the saving"
+     ]
+    }
+   ],
+   "model": "I would invest in Option B. It pushes down cost by sharing activities across six resorts Sunhaven already runs: $1.8M a year saved against $0.4M of coordination cost is a net $1.4M a year, against $0.4M net for the airline. Sunhaven also has no airline capability, so Option A depends on synergy that does not exist yet. The strongest objection is that an airline could bring cross-selling of flights and stays, a value enhancer. But that value is already counted in the $0.4M estimate and rests on skills Sunhaven lacks. My answer depends on the laundry saving being delivered at the stated coordination cost. If a pilot showed savings below $0.4M a year, or if airline cross-selling data showed much higher value, I would reconsider.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Chooses B and states the net numbers"
+    },
+    {
+     "pts": 2,
+     "text": "Uses sharing activities / scope economies reasoning"
+    },
+    {
+     "pts": 2,
+     "text": "Answers the strongest objection"
+    },
+    {
+     "pts": 2,
+     "text": "Names the assumption and what would change the choice"
+    }
+   ],
+   "fullMark": "A full-mark answer notes the payback (about 7 years of net saving for $10M) as a limit to check against other uses."
+  },
+  {
+   "id": "div-6",
+   "lesson": "diversification",
+   "area": "V",
+   "type": "explain",
+   "level": 3,
+   "source": "Class 10 Pre-Class slides.pdf p.11, p.17",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed class: what is an 'illusory synergy', and how can you test whether a synergy is real?",
+   "concepts": [
+    {
+     "label": "Illusory synergy = claimed benefit with no real shared activity",
+     "any": [
+      "illusory",
+      "claimed",
+      "no real",
+      "imagined"
+     ]
+    },
+    {
+     "label": "Name the shared activity or skill",
+     "any": [
+      "shared",
+      "sharing",
+      "activity",
+      "capabilit"
+     ]
+    },
+    {
+     "label": "Compare saving or extra value with coordination costs",
+     "any": [
+      "coordination",
+      "cost",
+      "exceed",
+      "more than"
+     ]
+    },
+    {
+     "label": "Example",
+     "any": [
+      "quaker",
+      "snapple",
+      "example",
+      "for instance"
+     ]
+    }
+   ],
+   "model": "An illusory synergy is a benefit that managers claim when two businesses merge, but nothing real is shared. To test it, name the shared activity or capability (for example a joint sales team or purchasing), estimate the saving or extra willingness to pay it creates, and compare with the coordination costs. If savings or extra value do not exceed coordination cost, the synergy is not real. Quaker and Snapple is the slide's example.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Defines illusory synergy"
+    },
+    {
+     "pts": 1,
+     "text": "Names the shared activity"
+    },
+    {
+     "pts": 1,
+     "text": "Compares with coordination costs"
+    },
+    {
+     "pts": 1,
+     "text": "Gives an example"
+    }
+   ],
+   "fullMark": "Adds a bad motive such as size-linked pay."
+  }
+ ]
+}

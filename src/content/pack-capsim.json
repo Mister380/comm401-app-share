@@ -1,0 +1,1729 @@
+{
+ "lessons": [
+  {
+   "id": "capsim-segment-page",
+   "title": "Reading a segment analysis page: what does this segment want?",
+   "lecture": "Capsim Capstone Courier: Segment Analysis",
+   "areas": [
+    "P"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.4-6; CP136220_1_Round_0_2026.pdf p.5-9; Capstone_User_Guide_v4.pdf p.33",
+   "summary": "Read the Customer Buying Criteria box first: the four weights show which gap in your product costs the most.",
+   "explain": [
+    "Each segment page lists four buying criteria with weights: Price, Age, MTBF and Positioning. The weights add to 100%. Traditional: Age 47%, Price 23%, Positioning 21%, MTBF 9% (Courier p.5). High End: Positioning 43%, Age 29%, MTBF 19%, Price 9% (Courier p.7).",
+    "Demand follows the customer survey score. Your share of a month's demand is your score divided by the sum of all scores in the segment (guide p.23). The December score printed in the Courier is only an estimate of the whole year, because Age and Positioning change every month.",
+    "The Courier reports last year. Positioning and Price criteria change every year; Age and MTBF criteria never change (guide p.5). Read each page as a gap list: for each criterion, where is the product, where does the segment want it, and how heavy is that criterion?"
+   ],
+   "example": "Courier Round 0, Traditional segment: every Able-type product scores 18 and sells 961 thousand units. Able is priced $28 (range $20-$30), has MTBF 17,500 (range 14,000-19,000), age 3.1 (ideal 2) and sits 0.7 units from the ideal spot. An Acre-type product sits at 3.0/17.0, about 2.8 units away, scores 4 and sells 270.",
+   "useWhen": "The case gives segment data and a product table and asks how a product stands, or why it won or lost its segment.",
+   "trap": "Judging a product on one attribute only. Check every criterion and weigh each gap by the segment's importance, not by how large the gap looks.",
+   "emphasis": [
+    {
+     "text": "Customer survey scores for each product can be found in the Courier's Segment Analysis pages. These scores determine sales distribution.",
+     "source": "Capstone_User_Guide_v4.pdf p.6"
+    },
+    {
+     "text": "Positioning and Price criteria change every year. Age and MTBF criteria always remain the same.",
+     "source": "Capstone_User_Guide_v4.pdf p.5"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "capsim-position-age-mtbf",
+   "title": "Ideal spot, age and MTBF: how well does the product fit?",
+   "lecture": "Capsim Capstone Team Member Guide: R&D and Deep Dive",
+   "areas": [
+    "P"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.8-9; Capstone_User_Guide_v4.pdf p.21-23; CapSim Intro.pdf p.30",
+   "summary": "A product wins its segment by being near the ideal spot, the right age and at the top of the MTBF range, in proportion to the weights.",
+   "explain": [
+    "Positioning is a point on the perceptual map (Performance across, Size up). Each segment has an ideal spot, a fine-cut circle of radius 2.5 and a rough-cut circle of radius 4.0 (guide p.21). Scores fall fast toward the rough cut and drop about 99% near its edge (p.22).",
+    "Segments drift toward smaller and faster, 0.7 to 1.3 units a year depending on the simulation (guide p.8). The Capsim intro slide gives per-segment rates, for example Traditional +0.7 performance, -0.7 size (p.30). A product that stays put gets farther from the ideal spot every year.",
+    "Age: a repositioning halves the age at once (4 becomes 2), however far the move. Changing MTBF alone does not change age (guide p.9). Halving helps only if the segment wants a younger product than you have: Low End wants age 7, so halving a 4.6-year-old product moves it away.",
+    "MTBF: each segment sets a 5,000-hour range and wants the top. About 20% of the score is lost per 1,000 hours below the range; above the range customers do not care (guide p.23). Each 1,000 hours adds $0.30 of material cost (p.8)."
+   ],
+   "example": "High End wants age 0 and MTBF 20,000-25,000. Adam (Courier Round 0) has age 1.7 and MTBF 23,000. If R&D repositions Adam on 1 July of next year, its age that day is (1.7 + 0.5) / 2 = 1.1, and it ages again from the revision date.",
+   "useWhen": "A case asks which segment a product fits, whether to reposition, or how long a product stays competitive.",
+   "trap": "Assuming a reposition always improves age, or measuring distance to last year's ideal spot. The segment moves; a product left alone slides away from it.",
+   "emphasis": [
+    {
+     "text": "Changing the MTBF alone will not affect a product's age.",
+     "source": "Capstone_User_Guide_v4.pdf p.9"
+    },
+    {
+     "text": "It does not matter how far the product moves.",
+     "source": "Capstone_User_Guide_v4.pdf p.9"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "capsim-price-range",
+   "title": "Price range: how much margin can you take before demand goes?",
+   "lecture": "Capsim Capstone Team Member Guide: Marketing and Deep Dive",
+   "areas": [
+    "V",
+    "P"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.9-10; Capstone_User_Guide_v4.pdf p.22; Capstone_User_Guide_v4.pdf p.24; rates.md (Marketing)",
+   "summary": "Price is a trade between margin per unit and survey score; the weight of price in the segment decides how costly a rise is.",
+   "explain": [
+    "Every segment has a $10.00 price range, buyers prefer the bottom, and all ranges fall $0.50 each year (guide p.9). Price weight differs: 53% in Low End, 23% in Traditional, 9% in High End and Size (Courier p.5-9).",
+    "Outside the range, about 20% of the survey score is lost per $1.00, and $5.00 outside gives zero demand (guide p.22). Measure against this year's range, not last year's published one: the range has already fallen $0.50.",
+    "Price drives contribution per unit. Where buyers weigh price lightly (High End), a price near the top of the range loses little score and adds a lot of margin. Where they weigh it heavily (Low End), the same move costs share."
+   ],
+   "example": "Round 1 Traditional: Round 0 range was $20-$30, so Round 1 is $19.50-$29.50. The guide's trap: pricing $4.99 above last year's range ($34.99) gives zero, because it is $5.49 above this year's. The highest price that can still sell in a seller's market is $29.50 + $4.99 = $34.49.",
+   "useWhen": "A case asks whether to raise or cut a price, or why a product priced above the range lost sales.",
+   "trap": "Using last year's published range, or treating price as equally important everywhere. A rise that is cheap in High End (9%) can cost real share in Low End (53%).",
+   "emphasis": [
+    {
+     "text": "Price ranges in all segments drop $0.50 per year.",
+     "source": "Capstone_User_Guide_v4.pdf p.9"
+    },
+    {
+     "text": "At $5.00 outside the range, demand for the product is zero.",
+     "source": "Capstone_User_Guide_v4.pdf p.22"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "capsim-awareness-accessibility",
+   "title": "Awareness vs accessibility: product versus segment",
+   "lecture": "Capsim Capstone Team Member Guide: Marketing",
+   "areas": [
+    "V",
+    "P"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.10-11; Capstone_User_Guide_v4.pdf p.24; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)",
+   "summary": "Awareness belongs to the product and moves with it; Accessibility belongs to the segment and stays behind.",
+   "explain": [
+    "Awareness is the share of customers who know a product exists. It is built by the product's promotion budget and travels with the product. One third is forgotten each year: 60% at year end starts the next year at 40% (guide p.10). $1.5M adds 36 points; a second $1.5M adds under 14 more.",
+    "Accessibility is how easily customers can buy: sales people, support, delivery. It is built by sales budgets and belongs to the segment. A product that leaves a segment leaves that Accessibility behind and takes the new segment's (guide p.10-11). With zero budget it loses one third a year.",
+    "Think of them as before and after the sale: promotion gets customers to look; sales budget helps close the deal (guide p.11). One product in a segment gains nothing above $3.0M; two or more products gain nothing above $4.5M combined. About $1.4M of promotion and $3.5M combined sales budget maintain 100%."
+   ],
+   "example": "Andrews Round 4 cut the sales budgets of Adam, Aft and Agape. Accessibility fell: Adam 60% to 52%, Aft 39% to 33%, Agape 51% to 42%, while rivals sat at 80-100%. All three sold below forecast (Aft 395 against about 500).",
+   "useWhen": "A product fits its segment on paper but sells less than expected, or a case asks where a promotion or sales dollar should go, or what happens when a product changes segment.",
+   "trap": "Mixing the two. Awareness is the product's and moves with it; Accessibility is the segment's and stays. Spending to build Accessibility for a product still off the ideal spot buys reach for a weak offer.",
+   "emphasis": [
+    {
+     "text": "Unlike Awareness, Accessibility applies to the segment, not the product.",
+     "source": "Capstone_User_Guide_v4.pdf p.11"
+    },
+    {
+     "text": "Awareness belongs to the product and travels with it. Accessibility belongs to the segment and stays behind when a product leaves.",
+     "source": "Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "capsim-contribution-margin",
+   "title": "Contribution margin: which product earns its capacity?",
+   "lecture": "Capsim Capstone Team Member Guide: Marketing, Production and Reports",
+   "areas": [
+    "P"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.12; Capstone_User_Guide_v4.pdf p.26; Capstone_User_Guide_v4.pdf p.31; CP136220_1_Round_0_2026.pdf p.4",
+   "summary": "Compare products on contribution per unit and per unit of capacity actually used, not on percent alone.",
+   "explain": [
+    "Contribution margin = revenue minus variable costs (labor, material and inventory carrying cost). Fixed costs (depreciation, R&D, promotion, sales, admin) come after and give net margin (guide p.12). Inventory carrying cost is 12% (p.26).",
+    "Percent hides size. From the Courier (p.4), price times reported CM gives about $5.69 per unit for Acre and $12.69 for Adam. Acre sells 1,763 thousand units, Adam 366 thousand. Always ask about dollars per unit and total dollars.",
+    "A product earns its capacity when contribution per unit of capacity is high: contribution per unit times how many units each capacity unit really produces (utilisation). A high CM% on a line used at 46% earns less per unit of capacity than a thinner margin on a line at 130%."
+   ],
+   "example": "Courier Round 0: Acre CM 27.1% at $21.00, capacity 1,400, utilisation 130%. Adam CM 33.4% at $38.00, capacity 900, utilisation 46%. Per unit of capacity, Acre earns about $7.40 (5.69 x 1.30) and Adam about $5.84 (12.69 x 0.46), although Adam has the higher percentage.",
+   "useWhen": "A case asks which product to keep or grow, which line deserves capacity, or where the next dollar earns the most.",
+   "trap": "Ranking by CM% alone. Percent ignores volume, utilisation and whether the line is the real constraint.",
+   "emphasis": [
+    {
+     "text": "Subtracting variable costs from sales determines the contribution margin.",
+     "source": "Capstone_User_Guide_v4.pdf p.31"
+    },
+    {
+     "text": "Your company can use the income statement to diagnose problems on a product-by-product basis.",
+     "source": "Capstone_User_Guide_v4.pdf p.31"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "capsim-capacity-automation",
+   "title": "Capacity, automation and the calendar: what you can use this year",
+   "lecture": "Capsim Capstone Team Member Guide: Production",
+   "areas": [
+    "P",
+    "I"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.12-14; Capstone_User_Guide_v4.pdf p.31-32; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03); rates.md (Production)",
+   "summary": "Ask which line is the real constraint, and remember that capacity bought this year is usable next year.",
+   "explain": [
+    "First-shift capacity is units a line makes in a year on one eight-hour shift. A second shift gives up to twice that, at second-shift labor 50% higher (guide p.12). Utilisation above 100% means second shift: Acre runs at 130% in the Courier (p.4). New capacity costs $6.00 + $4.00 x automation per unit.",
+    "Calendar rule: capacity and automation bought this year take effect next year. A new product needs its line bought the year before its revision date (guide p.8, p.12, p.14). The Courier reports the year just finished, not the year you decide (Announcements).",
+    "Automation: each point cuts labor about 10% and costs $4.00 per unit of capacity, charged whether you go up or down (guide p.13-14). Selling capacity brings $0.65 per $1 of original cost: a gain if the line has depreciated below 65% (p.12; 15-year straight line, p.31).",
+    "Where the next dollar goes: first find the binding constraint. A line at 130% facing demand above what a second shift can make needs capacity. A line at 46% needs demand (product, Accessibility) or a capacity sale, not more plant."
+   ],
+   "example": "Andrews Round 4 sold idle lines: Adam 900 to 600, Aft 600 to 400, Agape 600 to 350, when factories were 40-60% used. The sale brought $21.1M of cash and a $5.0M gain, because old plant had depreciated below 65% of its original cost.",
+   "useWhen": "A case shows utilisation, capacity and demand and asks where money should go, or what is possible this year.",
+   "trap": "Treating capacity bought now as usable now, or buying plant for a product whose problem is demand. Second shift covers this year; the purchase helps next year.",
+   "emphasis": [
+    {
+     "text": "Increases in capacity require a full year to take effect – increase it this year, use it next year.",
+     "source": "Capstone_User_Guide_v4.pdf p.12"
+    },
+    {
+     "text": "Capacity bought this year is usable next year.",
+     "source": "Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "capsim-scorecard-turnaround",
+   "title": "Balanced scorecard and why a product wins or loses a segment",
+   "lecture": "Capsim Capstone Team Member Guide: Scoring; team rounds",
+   "areas": [
+    "R",
+    "F"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.19; Andrews Round 4 summary.pdf p.1; Andrews Round 5 plan.pdf p.1; Announcements.md (Final Exam Guidance, 2026-12-04)",
+   "summary": "Separate the sign (low sales) from the cause (accessibility, age, price, capacity), then commit with an objection, an assumption and a test.",
+   "explain": [
+    "The Balanced Scorecard has four perspectives: Financial (profitability, leverage, stock price), Internal Business Process (contribution margin, plant utilization, days of working capital), Customer (fit to buying criteria, awareness and accessibility) and Learning and Growth (employee productivity) (guide p.19).",
+    "Use it to separate cause from sign. A weak Customer score points to R&D or price fixes; a weak Internal Process score points to costs and pricing (guide p.19). Low units sold are a sign. A fall in Accessibility, an old product or a price outside the range is a cause.",
+    "To commit under uncertainty, name the move, the strongest objection, the assumption it depends on and the evidence that would change your mind. Andrews Round 5 compared options on expected and worst-case profit, not on one forecast, and kept the plan that survived the worst case."
+   ],
+   "example": "Andrews Round 4: pricing at the top of each range, selling idle plant and running down inventory moved profit from -$13.5M to -$1.5M and the scorecard from 22.6 to 39.7. It left Accessibility short on Adam, Aft and Agape, which was the cause of their sales shortfall.",
+   "useWhen": "A case asks why a product lost share, where money should go, or for a recommendation with its risks.",
+   "trap": "Stopping at the sign (units below forecast) or defending the plan with one forecast. Name the cause, then the worst case that would break the recommendation.",
+   "emphasis": [
+    {
+     "text": "Under the Customer perspective, a poor Buying Criteria score suggests the company should consider R&D projects to improve the product line or price adjustments.",
+     "source": "Capstone_User_Guide_v4.pdf p.19"
+    },
+    {
+     "text": "Go back over your Capsim rounds. Why did a product win or lose its segment? How did you decide where to put the money?",
+     "source": "Announcements.md (Final Exam Guidance, 2026-12-04)"
+    }
+   ],
+   "inferred": false
+  }
+ ],
+ "items": [
+  {
+   "id": "capsim-num-adam-cm-pct",
+   "lesson": "capsim-contribution-margin",
+   "area": "P",
+   "type": "num",
+   "level": 1,
+   "source": "CP136220_1_Round_0_2026.pdf p.4; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": false,
+   "stem": "Courier Round 0 (p.4): Adam sells at $38.00 with material cost $15.98 and labor cost $8.57 per unit. Take contribution margin = (price - material - labor) / price and ignore inventory carrying cost. What is Adam's contribution margin in percent? (The Courier prints 33.4%, which is a different measure, so do not use it here.)",
+   "answer": 35.3947,
+   "tol": 0.1,
+   "unit": "%",
+   "solution": [
+    "Variable cost per unit = 15.98 + 8.57 = 24.55",
+    "Contribution per unit = 38.00 - 24.55 = 13.45",
+    "13.45 / 38.00 = 35.4%"
+   ],
+   "formula": "(price - material - labor) / price",
+   "cause_hint": "Dividing by cost instead of by price, or copying the printed 33.4%, which is not computed from these two costs alone.",
+   "calc": "(38-15.98-8.57)/38*100"
+  },
+  {
+   "id": "capsim-num-acre-total-contribution",
+   "lesson": "capsim-contribution-margin",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "CP136220_1_Round_0_2026.pdf p.4; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": false,
+   "stem": "Courier Round 0 (p.4): Acre sold 1,763 thousand units at $21.00. Material cost is $7.81 and labor cost $7.12 per unit. Ignoring inventory carrying cost, what total contribution did Acre earn, in $000?",
+   "answer": 10701.41,
+   "tol": 2,
+   "unit": "$000",
+   "solution": [
+    "Contribution per unit = 21.00 - 7.81 - 7.12 = 6.07",
+    "Total = 1,763 thousand x $6.07 = 10,701 ($000)"
+   ],
+   "formula": "units x (price - material - labor)",
+   "cause_hint": "Forgetting that units are in thousands, so the answer is in $000, not dollars.",
+   "calc": "1763*(21-7.81-7.12)"
+  },
+  {
+   "id": "capsim-num-adam-contribution-per-capacity",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "CP136220_1_Round_0_2026.pdf p.4; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": false,
+   "stem": "Courier Round 0 (p.4): Adam's price is $38.00, its reported contribution margin is 33.4%, its line capacity is 900 thousand units and plant utilisation is 46%. Use contribution per unit = price x reported CM. How many dollars of contribution does each unit of first-shift capacity earn (contribution per unit x utilisation)?",
+   "answer": 5.8383,
+   "tol": 0.05,
+   "unit": "$ per unit of capacity",
+   "solution": [
+    "Contribution per unit = 38.00 x 0.334 = 12.69",
+    "Each unit of capacity makes 0.46 units",
+    "12.69 x 0.46 = 5.84"
+   ],
+   "formula": "price x CM x utilisation",
+   "cause_hint": "Ranking Adam by its 33.4% alone: the line is used at 46%, so each unit of capacity earns less than the percentage suggests.",
+   "calc": "38*0.334*0.46"
+  },
+  {
+   "id": "capsim-num-acre-contribution-per-capacity",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "CP136220_1_Round_0_2026.pdf p.4; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": false,
+   "stem": "Courier Round 0 (p.4): Acre's price is $21.00, reported contribution margin 27.1%, capacity 1,400 thousand units and utilisation 130% (second shift). Using contribution per unit = price x reported CM, how many dollars of contribution does each unit of first-shift capacity earn?",
+   "answer": 7.3983,
+   "tol": 0.05,
+   "unit": "$ per unit of capacity",
+   "solution": [
+    "Contribution per unit = 21.00 x 0.271 = 5.69",
+    "Each unit of capacity makes 1.30 units",
+    "5.69 x 1.30 = 7.40"
+   ],
+   "formula": "price x CM x utilisation",
+   "cause_hint": "Using utilisation below 100%, or forgetting that the reported CM already includes the dearer second-shift labor.",
+   "calc": "21*0.271*1.30"
+  },
+  {
+   "id": "capsim-num-acre-forecast",
+   "lesson": "capsim-segment-page",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.25; CP136220_1_Round_0_2026.pdf p.5-6",
+   "inferred": false,
+   "stem": "Forecast method from the guide: last year's sales x (1 + growth). Acre sold 1,493 thousand units in Low End (growth next year 11.7%) and 270 thousand in Traditional (growth 9.2%) in Round 0 (Courier p.5-6). Assuming the same share, what is Acre's starting forecast, in thousand units?",
+   "answer": 1962.521,
+   "tol": 1,
+   "unit": "thousand units",
+   "solution": [
+    "Low End: 1,493 x 1.117 = 1,667.7",
+    "Traditional: 270 x 1.092 = 294.8",
+    "Total = 1,962.5"
+   ],
+   "formula": "sum over segments of last year's units x (1 + segment growth)",
+   "cause_hint": "Applying one growth rate to total sales; each segment grows at its own rate.",
+   "calc": "1493*1.117+270*1.092"
+  },
+  {
+   "id": "capsim-num-acre-second-shift-units",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.12; Capstone_User_Guide_v4.pdf p.25; CP136220_1_Round_0_2026.pdf p.4",
+   "inferred": true,
+   "stem": "Acre's forecast is 1,962.5 thousand units (see the forecast item). Inventory on hand is 39 thousand units and first-shift capacity next round is 1,400 thousand. How many thousand units must be made on the second shift?",
+   "answer": 523.521,
+   "tol": 1,
+   "unit": "thousand units",
+   "solution": [
+    "Production needed = forecast - inventory = 1,962.5 - 39 = 1,923.5",
+    "First shift supplies 1,400",
+    "Second shift = 1,923.5 - 1,400 = 523.5"
+   ],
+   "formula": "forecast - inventory - first-shift capacity",
+   "cause_hint": "Forgetting to subtract opening inventory from the production needed.",
+   "calc": "1493*1.117+270*1.092-39-1400"
+  },
+  {
+   "id": "capsim-num-second-shift-premium",
+   "lesson": "capsim-capacity-automation",
+   "area": "I",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.12; rates.md (Production)",
+   "inferred": true,
+   "stem": "Acre makes 520 thousand units on the second shift. First-shift labor is $7.12 per unit and second-shift labor costs 50% more. How many $000 of extra labor does the second shift cost compared with making the same units on the first shift?",
+   "answer": 1851.2,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Extra labor per unit = 7.12 x 50% = 3.56",
+    "520 thousand x 3.56 = 1,851 ($000)"
+   ],
+   "formula": "units x labor per unit x 0.5",
+   "cause_hint": "Adding 50% to the whole labor bill instead of only the second-shift units' extra.",
+   "calc": "520*7.12*0.5"
+  },
+  {
+   "id": "capsim-num-new-capacity-cost",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 1,
+   "source": "Capstone_User_Guide_v4.pdf p.12; rates.md (Production)",
+   "inferred": false,
+   "stem": "Sales wants 300 thousand units of new first-shift capacity for a line that will run at automation 5. Capacity costs $6.00 plus $4.00 times the automation rating per unit. How many $000 does the purchase cost?",
+   "answer": 7800.0,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Cost per unit = 6.00 + 4.00 x 5 = 26.00",
+    "300 thousand x 26.00 = 7,800 ($000)"
+   ],
+   "formula": "units x (6 + 4 x automation)",
+   "cause_hint": "Charging only $6.00 per unit or only $4.00 x automation.",
+   "calc": "300*(6+4*5)"
+  },
+  {
+   "id": "capsim-num-automation-up",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.14; rates.md (Production)",
+   "inferred": false,
+   "stem": "Acre's line has capacity of 1,400 thousand units. Raising its automation from 5.0 to 6.0 costs $4.00 per unit of capacity for each point. How many $000 does this change cost?",
+   "answer": 5600.0,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Points of change = 1",
+    "Cost = 1,400 thousand x $4.00 x 1 = 5,600 ($000)"
+   ],
+   "formula": "capacity x 4 x |change in automation|",
+   "cause_hint": "Charging the whole $6.00 + $4.00 x automation instead of $4.00 per point of change.",
+   "calc": "1400*4*(6-5)"
+  },
+  {
+   "id": "capsim-num-automation-down",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.14; rates.md (Production)",
+   "inferred": false,
+   "stem": "A line has capacity 900 thousand units. The team lowers its automation from 6.0 to 4.0 to speed up R&D. How many $000 is it charged?",
+   "answer": 7200.0,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Change = 2 points, charged whether up or down",
+    "900 thousand x $4.00 x 2 = 7,200 ($000)"
+   ],
+   "formula": "capacity x 4 x |change|",
+   "cause_hint": "Direction of a change: reducing automation is also charged (retooling), it is not free or a refund.",
+   "calc": "900*4*(6-4)"
+  },
+  {
+   "id": "capsim-num-capacity-sale-gain",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.12; Capstone_User_Guide_v4.pdf p.31; rates.md (Production)",
+   "inferred": true,
+   "stem": "A line of 200 thousand units of capacity was bought for $18.00 per unit (automation 3). It has depreciated straight line over 15 years and is now 10 years old. Capacity sells for $0.65 per $1 of original investment. What is the gain on selling it, in $000?",
+   "answer": 1140.0,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Sale price per unit = 0.65 x 18 = 11.70",
+    "Book value per unit = 18 x (1 - 10/15) = 6.00",
+    "Gain = 200 x (11.70 - 6.00) = 1,140 ($000)"
+   ],
+   "formula": "units x (0.65 x original - book value)",
+   "cause_hint": "Applying 65% to the depreciated value instead of the original investment.",
+   "calc": "200*(0.65*18-18*(1-10/15))"
+  },
+  {
+   "id": "capsim-num-adam-utilisation-after-sale",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Andrews Round 4 summary.pdf p.1; CP136220_1_Round_0_2026.pdf p.4",
+   "inferred": true,
+   "stem": "Adam's line has capacity 900 thousand units and produced 414 thousand units in the year. The team sells 300 thousand units of capacity (Andrews Round 4, p.1). What is plant utilisation afterwards, in percent?",
+   "answer": 69.0,
+   "tol": 0.5,
+   "unit": "%",
+   "solution": [
+    "Capacity after sale = 600",
+    "Utilisation = production / first-shift capacity = 414 / 600 = 69%"
+   ],
+   "formula": "production / remaining capacity",
+   "cause_hint": "Dividing by the old capacity (46%) instead of the capacity left after the sale.",
+   "calc": "414/(900-300)*100"
+  },
+  {
+   "id": "capsim-num-capacity-to-sell-90",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Andrews Round 5 plan.pdf p.1; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": true,
+   "stem": "The scorecard rewards plant use of 90% or more (Andrews Round 5 plan, p.1). Adam's line makes 414 thousand units a year on 900 thousand units of capacity. How many thousand units of capacity can be sold so that the line is used at exactly 90%?",
+   "answer": 440.0,
+   "tol": 1,
+   "unit": "thousand units",
+   "solution": [
+    "Capacity needed at 90% = 414 / 0.9 = 460",
+    "Capacity to sell = 900 - 460 = 440"
+   ],
+   "formula": "capacity - production / target utilisation",
+   "cause_hint": "Selling down to 414, which gives 100%, or dividing by 0.9 the wrong way round.",
+   "calc": "900-414/0.9"
+  },
+  {
+   "id": "capsim-num-age-after-midyear-move",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.9",
+   "inferred": true,
+   "stem": "Adam is 1.7 years old at 31 December 2026. An R&D project completes on 1 July 2027 and repositions it. Age grows with time and is halved on the revision date. How old is Adam on 31 December 2027, in years?",
+   "answer": 1.6,
+   "tol": 0.01,
+   "unit": "years",
+   "solution": [
+    "Age on 1 July = 1.7 + 0.5 = 2.2",
+    "Reposition halves it: 1.1",
+    "Six more months of ageing: 1.1 + 0.5 = 1.6"
+   ],
+   "formula": "(age at revision) / 2 + time since revision",
+   "cause_hint": "Halving the 1.7 at the start of the year, or forgetting the half year of ageing afterwards.",
+   "calc": "(1.7+0.5)/2+0.5"
+  },
+  {
+   "id": "capsim-num-age-gap-direction",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.9; CP136220_1_Round_0_2026.pdf p.6",
+   "inferred": false,
+   "stem": "Low End buyers want a product aged 7 years (Courier p.6). Acre is 4.6 years old. Repositioning halves age. By how many years farther from the segment's ideal age does Acre end up?",
+   "answer": 2.3,
+   "tol": 0.01,
+   "unit": "years",
+   "solution": [
+    "Gap now = |4.6 - 7| = 2.4",
+    "Age after reposition = 2.3, gap = |2.3 - 7| = 4.7",
+    "Change = 4.7 - 2.4 = 2.3 years farther"
+   ],
+   "formula": "|age/2 - ideal| - |age - ideal|",
+   "cause_hint": "Direction of a change: assuming that a younger age is always better.",
+   "calc": "Math.abs(4.6/2-7)-Math.abs(4.6-7)"
+  },
+  {
+   "id": "capsim-num-drift-distance",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "num",
+   "level": 3,
+   "source": "CapSim Intro.pdf p.30; Capstone_User_Guide_v4.pdf p.8; CP136220_1_Round_0_2026.pdf p.5",
+   "inferred": false,
+   "stem": "Traditional's ideal spot is Performance 5.0 / Size 15.0 today (Courier p.5). Per the Capsim intro slide the ideal moves +0.7 in Performance and -0.7 in Size each year (Intro p.30). Able stays at 5.5 / 14.5. How far is Able from the ideal spot after 2 years, in map units (straight-line distance)?",
+   "answer": 1.2728,
+   "tol": 0.01,
+   "unit": "map units",
+   "solution": [
+    "Ideal in 2 years: Performance 5.0 + 1.4 = 6.4, Size 15.0 - 1.4 = 13.6",
+    "Differences: 6.4 - 5.5 = 0.9 and 13.6 - 14.5 = -0.9",
+    "Distance = sqrt(0.9^2 + 0.9^2) = 1.27 (it is 0.71 today)"
+   ],
+   "formula": "sqrt(dx^2 + dy^2)",
+   "cause_hint": "Measuring against today's ideal spot: the segment moves while the product stays put.",
+   "calc": "Math.hypot(5+0.7*2-5.5,15-0.7*2-14.5)"
+  },
+  {
+   "id": "capsim-num-years-leave-fine-cut",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "num",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.21; Capstone_User_Guide_v4.pdf p.8",
+   "inferred": true,
+   "stem": "Assume for this item that the fine-cut circle (radius 2.5) is centred on the ideal spot (guide p.21). A product sits 1.0 unit ahead of the ideal spot, in the direction the spot is moving. The ideal spot moves 0.7 units a year toward and past the product. After how many years does the product leave the fine cut if it is not moved?",
+   "answer": 5.0,
+   "tol": 0.05,
+   "unit": "years",
+   "solution": [
+    "The spot first reaches the product, then passes it",
+    "It must end up 2.5 units behind the product: total travel = 1.0 + 2.5 = 3.5",
+    "3.5 / 0.7 = 5.0 years"
+   ],
+   "formula": "(radius + lead) / drift per year",
+   "cause_hint": "Counting only the 1.0 lead, or only the 2.5 radius. Being ahead of the spot buys extra years.",
+   "calc": "(2.5+1.0)/0.7"
+  },
+  {
+   "id": "capsim-num-seller-market-price",
+   "lesson": "capsim-price-range",
+   "area": "V",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.24; rates.md (Marketing)",
+   "inferred": false,
+   "stem": "Round 0 Traditional price range was $20.00-$30.00. In Round 1 you expect a seller's market and want the highest price that still sells. Demand reaches zero at $5.00 above the current range, which has fallen $0.50, and you may go to $4.99 above it. What is the maximum price?",
+   "answer": 34.49,
+   "tol": 0.02,
+   "unit": "$",
+   "solution": [
+    "Round 1 range: $19.50-$29.50",
+    "Highest price just under $5.00 above the top: 29.50 + 4.99 = $34.49"
+   ],
+   "formula": "last year's top - 0.50 + 4.99",
+   "cause_hint": "Using last year's published range: $34.99 is zero demand.",
+   "calc": "30-0.5+4.99"
+  },
+  {
+   "id": "capsim-num-price-score-loss",
+   "lesson": "capsim-price-range",
+   "area": "V",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.9; Capstone_User_Guide_v4.pdf p.22; CP136220_1_Round_0_2026.pdf p.6",
+   "inferred": true,
+   "stem": "Low End range in Round 0 was $15.00-$25.00 (Courier p.6). In Round 1 Acre is priced at $26.50. About 20% of the survey score is lost per $1.00 above the range. What is the approximate loss, in percent of the score?",
+   "answer": 40.0,
+   "tol": 2,
+   "unit": "%",
+   "solution": [
+    "Round 1 range: $14.50-$24.50",
+    "Dollars above the top: 26.50 - 24.50 = 2.00",
+    "2 x 20% = about 40% of the score"
+   ],
+   "formula": "(price - this year's top) x 20%",
+   "cause_hint": "Measuring against last year's top ($25.00): that gives 30%.",
+   "calc": "(26.5-24.5)*20"
+  },
+  {
+   "id": "capsim-num-mtbf-score-loss",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.23; CP136220_1_Round_0_2026.pdf p.7",
+   "inferred": true,
+   "stem": "High End buyers want MTBF 20,000-25,000 hours (Courier p.7). A new product is built at 17,000 hours. About 20% of the survey score is lost per 1,000 hours below the range. What is the approximate loss, in percent?",
+   "answer": 60.0,
+   "tol": 3,
+   "unit": "%",
+   "solution": [
+    "Below the bottom of the range: 20,000 - 17,000 = 3,000 hours",
+    "3 x 20% = about 60%"
+   ],
+   "formula": "(bottom of range - MTBF) / 1,000 x 20%",
+   "cause_hint": "Measuring from the top of the range (25,000): the penalty starts only below the bottom.",
+   "calc": "(20000-17000)/1000*20"
+  },
+  {
+   "id": "capsim-num-mtbf-material-cost",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.8; rates.md (R&D)",
+   "inferred": false,
+   "stem": "Adam sells 366 thousand units. R&D raises its MTBF from 23,000 to 25,000 hours. Each 1,000 hours adds $0.30 of material cost per unit. How many $000 of extra material cost does this add at 366 thousand units?",
+   "answer": 219.6,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Extra per unit = 2 x $0.30 = $0.60",
+    "366 thousand x 0.60 = 219.6 ($000)"
+   ],
+   "formula": "(change in MTBF / 1,000) x 0.30 x units",
+   "cause_hint": "Charging $0.30 once instead of per 1,000 hours.",
+   "calc": "2*0.30*366"
+  },
+  {
+   "id": "capsim-num-awareness-start",
+   "lesson": "capsim-awareness-accessibility",
+   "area": "V",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.10; rates.md (Marketing)",
+   "inferred": false,
+   "stem": "A product ended last year with Awareness of 60%. A third of those who knew it forget it. This year's promotion budget is $1.5M, which adds 36 points. What is Awareness at the end of this year, in percent?",
+   "answer": 76.0,
+   "tol": 1,
+   "unit": "%",
+   "solution": [
+    "Starting awareness = 60 x (1 - 1/3) = 40",
+    "Add the promotion effect: 40 + 36 = 76%"
+   ],
+   "formula": "last x (2/3) + added",
+   "cause_hint": "Adding 36 to last year's ending 60%: the decay comes first.",
+   "calc": "60*(1-1/3)+36"
+  },
+  {
+   "id": "capsim-num-accessibility-decay",
+   "lesson": "capsim-awareness-accessibility",
+   "area": "V",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.10; Capstone_User_Guide_v4.pdf p.11; CP136220_1_Round_0_2026.pdf p.7",
+   "inferred": false,
+   "stem": "Adam's High End Accessibility is 48% (Courier p.7). Next year its sales budget is zero. A third of Accessibility is lost each year with zero sales budget. What is Accessibility after one year, in percent?",
+   "answer": 32.0,
+   "tol": 1,
+   "unit": "%",
+   "solution": [
+    "Loss = one third of 48 = 16",
+    "48 - 16 = 32%"
+   ],
+   "formula": "last x (2/3)",
+   "cause_hint": "Subtracting a third of a percentage point, or applying the loss to the product instead of the segment.",
+   "calc": "48*(1-1/3)"
+  },
+  {
+   "id": "capsim-num-share-from-scores",
+   "lesson": "capsim-segment-page",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.23; CP136220_1_Round_0_2026.pdf p.5; CP136220_1_Round_0_2026.pdf p.10",
+   "inferred": false,
+   "stem": "Courier Round 0 Traditional segment (p.5): seven Able-type products have a December survey score of 18 each and seven Acre-type products score 4 each. Use demand share = score / sum of scores. What share of the segment would one Able-type product get, in percent? (The Courier reports 11.2% over the whole year, because scores change monthly.)",
+   "answer": 11.6883,
+   "tol": 0.1,
+   "unit": "%",
+   "solution": [
+    "Sum of scores = 7 x 18 + 7 x 4 = 154",
+    "Share = 18 / 154 = 11.7%",
+    "Close to the 11.2% reported: December is only an estimate of the year"
+   ],
+   "formula": "score / sum of all scores",
+   "cause_hint": "Dividing by 18+4 (one rival pair) instead of the sum over all fourteen products.",
+   "calc": "18/(7*18+7*4)*100"
+  },
+  {
+   "id": "capsim-num-stockout-lost-contribution",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.11; Capstone_User_Guide_v4.pdf p.24; CP136220_1_Round_0_2026.pdf p.4",
+   "inferred": true,
+   "stem": "Acre faces demand of 2,000 thousand units. Production is 1,900 thousand and inventory on hand is 39 thousand. Contribution per unit is $6.07. How many $000 of contribution are lost to the stock-out?",
+   "answer": 370.27,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Units available = 1,900 + 39 = 1,939",
+    "Unmet demand = 2,000 - 1,939 = 61 thousand units",
+    "Lost contribution = 61 x 6.07 = 370 ($000)"
+   ],
+   "formula": "(demand - production - inventory) x contribution per unit",
+   "cause_hint": "Ignoring opening inventory, which also counts as units available.",
+   "calc": "(2000-1900-39)*(21-7.81-7.12)"
+  },
+  {
+   "id": "capsim-num-reposition-breakeven",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "num",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.8; CP136220_1_Round_0_2026.pdf p.4; rates.md (R&D)",
+   "inferred": true,
+   "stem": "Repositioning Aft is a 9-month R&D project. R&D costs $1,000,000 per year of project length. Aft's price is $33.00 with material $15.87 and labor $8.57 per unit. How many thousand extra units must the move sell, at that unit contribution, just to cover its cost?",
+   "answer": 87.6168,
+   "tol": 0.5,
+   "unit": "thousand units",
+   "solution": [
+    "Project cost = 0.75 x $1,000,000 = $750,000 = 750 ($000)",
+    "Contribution per unit = 33.00 - 15.87 - 8.57 = 8.56",
+    "Break-even = 750 / 8.56 = 87.6 thousand units"
+   ],
+   "formula": "R&D cost / contribution per unit",
+   "cause_hint": "Pricing the project by distance on the map instead of by time.",
+   "calc": "1000*0.75/(33-15.87-8.57)"
+  },
+  {
+   "id": "capsim-num-automation-payback",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "num",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.13; Capstone_User_Guide_v4.pdf p.14; rates.md (Production)",
+   "inferred": true,
+   "stem": "Raising Acre's automation by one point on 1,200 thousand units of capacity costs $4.00 per unit. Assume the point cuts labor by 10% of today's $7.12 per unit on 1,900 thousand units a year. How many years does the investment take to pay back?",
+   "answer": 3.5482,
+   "tol": 0.1,
+   "unit": "years",
+   "solution": [
+    "Cost = 4 x 1,200 = 4,800 ($000)",
+    "Yearly saving = 7.12 x 0.10 x 1,900 = 1,352.8 ($000)",
+    "Payback = 4,800 / 1,352.8 = 3.5 years"
+   ],
+   "formula": "cost / yearly saving",
+   "cause_hint": "Using the full capacity (1,200) instead of the units actually produced for the saving, or forgetting that it only starts next year.",
+   "calc": "4*1200/(7.12*0.10*1900)"
+  },
+  {
+   "id": "capsim-num-inventory-carrying",
+   "lesson": "capsim-contribution-margin",
+   "area": "P",
+   "type": "num",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.26; CP136220_1_Round_0_2026.pdf p.4",
+   "inferred": true,
+   "stem": "Able ended Round 0 with 189 thousand units unsold (Courier p.4). Each unit costs $11.59 of material and $7.49 of labor. The simulation charges 12% inventory carrying cost on the value of the stock. How many $000 does carrying this inventory cost?",
+   "answer": 432.7344,
+   "tol": 1,
+   "unit": "$000",
+   "solution": [
+    "Cost of one unit = 11.59 + 7.49 = 19.08",
+    "Value of stock = 189 x 19.08 = 3,606 ($000)",
+    "12% = 432.7 ($000)"
+   ],
+   "formula": "units x unit cost x 12%",
+   "cause_hint": "Valuing the stock at the selling price instead of at cost.",
+   "calc": "189*(11.59+7.49)*0.12"
+  },
+  {
+   "id": "capsim-mcq-aft-segment",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "CP136220_1_Round_0_2026.pdf p.7-8; Capstone_User_Guide_v4.pdf p.20-21",
+   "inferred": false,
+   "stem": "A sensor sits at Performance 9.4 / Size 15.5 with MTBF 25,000 hours, age 2.5 and price $33. Courier Round 0 ideal spots: High End 8.9/11.1 (MTBF 20,000-25,000, Positioning weight 43%); Performance 9.4/16.0 (MTBF 22,000-27,000, MTBF weight 43%). Which segment fits it better?",
+   "choices": [
+    "High End: its MTBF of 25,000 is at the top of the 20,000-25,000 range, so it is a strong fit on durability there",
+    "Performance: it is 0.5 units from the ideal spot and its MTBF sits inside the range, the heaviest criterion there",
+    "High End: its age of 2.5 is young, and age is the second heaviest criterion there at 29%, so it fits that segment better",
+    "Neither: at age 2.5 it is older than either segment's ideal, so it must be repositioned before it can compete in one"
+   ],
+   "answer": 1,
+   "feedback": [
+    "MTBF fit alone does not win: Positioning weighs 43% in High End and this product is about 4.4 units from that ideal spot.",
+    "Right: near the Performance ideal spot and inside its MTBF range, the heaviest criteria there (43% and 29%).",
+    "Age is 2.5 against an ideal of 0, and Positioning (43%) is about 4.4 units off, so the High End fit is poor.",
+    "Age is a light criterion in Performance (9%) and does not stop a product competing; position and MTBF already fit there."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "capsim-mcq-adam-segment",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "mcq",
+   "level": 1,
+   "source": "CP136220_1_Round_0_2026.pdf p.4; CP136220_1_Round_0_2026.pdf p.7",
+   "inferred": false,
+   "stem": "Adam is positioned at Performance 8.0 / Size 12.0 with MTBF 23,000 hours and age 1.7. Courier Round 0 ideal spots: High End 8.9/11.1, Performance 9.4/16.0, Size 4.0/10.6, Traditional 5.0/15.0. Which segment is Adam's primary segment?",
+   "choices": [
+    "Performance",
+    "Size",
+    "High End",
+    "Traditional"
+   ],
+   "answer": 2,
+   "feedback": [
+    "The Performance ideal spot is about 4.2 units away. Adam's MTBF of 23,000 fits that segment's range, but its position is far off, so it would score poorly there.",
+    "The Size ideal spot is about 4.2 units away (Performance 4.0 versus 8.0); Adam is much faster than Size buyers want.",
+    "Right: about 1.3 units from the High End ideal spot, MTBF inside 20,000-25,000, young age.",
+    "Traditional wants Performance 5.0 and Size 15.0, about 4.2 units from Adam, and an older, cheaper product."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-agape-segment",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "mcq",
+   "level": 1,
+   "source": "CP136220_1_Round_0_2026.pdf p.9; Capstone_User_Guide_v4.pdf p.6",
+   "inferred": false,
+   "stem": "Agape: Performance 4.0 / Size 11.0, MTBF 19,000, age 2.6, price $33. Which of these is the best statement of how it stands in the Size segment (ideal 4.0/10.6, age 1.5, MTBF 16,000-21,000, price $25-$35, weights 43/29/19/9)?",
+   "choices": [
+    "Strong on the heaviest criterion (positioning, 0.4 from the ideal spot); the main gap is age, the second heaviest",
+    "Strong on positioning, but the main gap is MTBF: 19,000 sits in the middle of the 16,000-21,000 range, not at the top",
+    "Weak on positioning: 11.0 is above the ideal Size of 10.6 and Size buyers want smaller products, so it would score poorly",
+    "Fine on every criterion: age 2.6 is within about a year of 1.5, so Size buyers would barely mark it down"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: Performance 4.0 and Size 11.0 are about 0.4 from the 4.0/10.6 ideal; age 2.6 vs 1.5 is the main gap.",
+    "MTBF 19,000 is inside the range and weighs 19%; age (29%) is the bigger gap, so MTBF is not the main one.",
+    "The gap is only 0.4 units, well inside the fine-cut circle of radius 2.5, so positioning is its strength.",
+    "Age weighs 29% in Size, the second heaviest criterion, so a gap of 1.1 years is a real cost."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-awareness-moves",
+   "lesson": "capsim-awareness-accessibility",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.10-11; CP136220_1_Round_0_2026.pdf p.5-6; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)",
+   "inferred": true,
+   "stem": "Acre moves from Low End (Accessibility 40%) to Traditional (Accessibility 54%). Its promotion budget built 52% Awareness. What does Acre have in its new segment, at the moment it arrives?",
+   "choices": [
+    "Awareness 52%, which travels with the product, and Accessibility 54%, which belongs to Traditional",
+    "Awareness resets to 0% and Accessibility is 54%, because promotion built in Low End does not count in a new segment",
+    "Awareness 52% and Accessibility 40%, because both are built by the product's own budgets and move with it",
+    "Awareness 52% and Accessibility 47%, the average of the two segments, because the product carries part of its old segment with it"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: Awareness belongs to the product and travels with it; Accessibility belongs to the segment and the product takes the new segment's.",
+    "Awareness is not left behind in Low End; it travels with the product. Only Accessibility changes.",
+    "Accessibility does not travel: it belongs to the segment, so Acre takes Traditional's 54%.",
+    "Accessibility is not blended: the product takes the new segment's 54% on arrival."
+   ],
+   "cause": [
+    "",
+    "concept",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-symptom-cause-aft",
+   "lesson": "capsim-scorecard-turnaround",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "source": "Andrews Round 4 summary.pdf p.1",
+   "inferred": false,
+   "stem": "Andrews Round 4: Aft sold 395 against a forecast of about 500. Its Accessibility fell from 39% to 33% after the sales budget was cut to $0.7M, while rivals sit at 80-100%. Which statement names the underlying cause, not the sign?",
+   "choices": [
+    "Aft's forecast of about 500 was missed by roughly 105 units because it sold only 395, which is why the round went badly",
+    "Aft's Accessibility fell because its sales budget was cut to $0.7M while rivals kept theirs high, leaving it far under them",
+    "Aft earns a lower contribution margin than Adam, so each unit brings in less money and sales fell short of forecast",
+    "Aft competes in a crowded segment, so demand was shared among more products and the shortfall is not due to anything Aft did"
+   ],
+   "answer": 1,
+   "feedback": [
+    "That is the sign: a gap between forecast and result, not why it happened.",
+    "Right: the cut in sales budget lowered the segment's Accessibility and left it far under rivals.",
+    "A margin comparison with another product explains profit per unit, not why 105 units were not sold.",
+    "Its own Accessibility fell after its sales budget was cut to $0.7M: the shortfall traces to its own decision."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "capsim-mcq-next-dollar-acre",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "mcq",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.12; CP136220_1_Round_0_2026.pdf p.4; Capstone_User_Guide_v4.pdf p.24",
+   "inferred": true,
+   "stem": "Courier Round 0: Acre earns a 27.1% margin and runs at 130% utilisation on 1,400 thousand units of capacity. Adam earns 33.4% at 46% on 900. Suppose Acre's demand is forecast at 3,100 thousand units. Where should the next dollar of capacity go?",
+   "choices": [
+    "Adam, because its 33.4% contribution margin is higher, so each dollar of capacity there earns more per unit than on Acre",
+    "Acre, because forecast demand of 3,100 exceeds even a full second shift (2 x 1,400 = 2,800) on its line",
+    "Neither: a second shift lifts Acre's line to 2,800 thousand units, which is enough to cover its forecast demand",
+    "Split it between them, because Acre's 130% shows a stretched line and Adam's 33.4% margin shows the better earner"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Ranks by margin alone. Adam's line is only 46% used, so more capacity there adds nothing it can use.",
+    "Right: Acre's line is the binding constraint; 3,100 is more than 2,800 even at full second shift.",
+    "A second shift stops at 2 x 1,400 = 2,800, which is below the 3,100 forecast.",
+    "Spending on Adam's line is spending on idle capacity (46% used); capacity helps only where the line is binding."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "calculation",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-next-dollar-no-capacity",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "mcq",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.12; CP136220_1_Round_0_2026.pdf p.4; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)",
+   "inferred": true,
+   "stem": "Acre's forecast is 1,963 thousand units, first-shift capacity is 1,400 and inventory is 39. Buying 300 thousand more units of capacity costs $7.8M and would let about 300 thousand units move off the second shift (labor 50% dearer, $7.12 base). What is the sound reading?",
+   "choices": [
+    "Buy, because moving 300 thousand units off the 50% dearer second shift saves more than the $7.8M cost within this year alone",
+    "Do not buy for this year's demand: 2 x 1,400 = 2,800 already covers 1,963, and new capacity could not be used before next year anyway",
+    "Buy, because making 1,963 thousand units on 1,400 of capacity runs the line at about 140%, so it is short of capacity this year",
+    "Buy, because inventory is only 39 thousand units, so the line has no stock to cover demand and needs more capacity"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The premium is about $3.56 a unit, roughly $1.1M a year on 300 thousand units, far below $7.8M; and capacity bought this year cannot be used until next year.",
+    "Right: the second shift covers this year's demand, and capacity bought this year is usable only next year.",
+    "About 140% only means the second shift is in use; it is not a shortage until demand passes 200% (2,800).",
+    "The second shift (2,800) covers 1,963 whatever the stock level; thin inventory does not make new capacity usable this year."
+   ],
+   "cause": [
+    "calculation",
+    "",
+    "concept",
+    "misread"
+   ]
+  },
+  {
+   "id": "capsim-mcq-capacity-calendar",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.12; Capstone_User_Guide_v4.pdf p.14; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)",
+   "inferred": false,
+   "stem": "On 1 January the team enters 400 thousand units of new capacity on a line because demand will rise 25% this year. When can that capacity make units?",
+   "choices": [
+    "Immediately, from 1 January, so the 25% rise in demand can be met by the new capacity",
+    "From 1 July, mid-year, because capacity decisions take effect halfway through the year like R&D revisions",
+    "From next year; increases take a full year to take effect, so this year's extra demand needs a second shift",
+    "Only when automation is raised in the same round, because new capacity cannot run on its old automation level"
+   ],
+   "answer": 2,
+   "feedback": [
+    "Capacity entered this year does not come on line this year.",
+    "Mid-year timing applies to R&D revisions, not to capacity.",
+    "Right: increases take a full year to take effect, so this year's rise is met by second shift (up to double).",
+    "Automation is a separate decision with the same one-year delay; it is not required."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-new-product-line",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.8; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": false,
+   "stem": "A team invents a new High End product with a revision date of 1 July 2027. It buys the capacity and automation for the line in its 2027 decisions. What happens?",
+   "choices": [
+    "It produces from 1 July 2027, because capacity bought in the 2027 decisions is ready by the revision date",
+    "It cannot be produced in 2027: the line should have been bought the year before the revision date, in the 2026 decisions",
+    "It produces from 1 July 2027 on a second shift, because extra demand can be covered by doubling the new line",
+    "It produces on an existing line's spare capacity from 1 July 2027, since the new product can use any idle line"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Capacity bought in 2027 takes effect in 2028.",
+    "Right: the guide says an assembly line not bought the year prior cannot make the new product.",
+    "A second shift doubles a line that exists; there is no line for this product in 2027, so there is nothing to double.",
+    "Each product has its own line; a new product cannot be moved onto another product's line."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-price-weight",
+   "lesson": "capsim-price-range",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "CP136220_1_Round_0_2026.pdf p.5-8; Capstone_User_Guide_v4.pdf p.9",
+   "inferred": false,
+   "stem": "Courier Round 0 price weights: Low End 53%, Traditional 23%, Performance 19%, High End 9%. A firm raises price by $2 inside the range. In which segment does that lose the least survey score from price?",
+   "choices": [
+    "Low End",
+    "Traditional",
+    "Performance",
+    "High End"
+   ],
+   "answer": 3,
+   "feedback": [
+    "Price is the heaviest criterion there (53%); a rise costs the most.",
+    "Price is 23% in Traditional: a moderate cost.",
+    "Price is 19% in Performance: lighter, but not the lightest.",
+    "Right: price counts only 9% there, so the rise costs little score and adds margin."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "concept",
+    ""
+   ]
+  },
+  {
+   "id": "capsim-mcq-growth-units",
+   "lesson": "capsim-segment-page",
+   "area": "P",
+   "type": "mcq",
+   "level": 2,
+   "source": "CP136220_1_Round_0_2026.pdf p.5-8; Capstone_User_Guide_v4.pdf p.25",
+   "inferred": false,
+   "stem": "Courier Round 0 (units in thousands): Low End demand 10,454, growth 11.7%; Traditional 8,618, 9.2%; High End 2,979, 16.2%; Performance 2,234, 19.8%. Which segment adds the most units next year?",
+   "choices": [
+    "Performance: it has the highest growth rate at 19.8%, so it adds the most units next year",
+    "High End: 16.2% growth on a base of 2,979 is the best balance of rate and size, so it adds the most units",
+    "Low End: 11.7% growth on the biggest base (10,454) adds about 1,223 thousand units, the largest increase",
+    "Traditional: 9.2% growth on a base of 8,618 is the best combination of a large base and steady growth"
+   ],
+   "answer": 2,
+   "feedback": [
+    "Base versus rate: 19.8% of 2,234 is only about 442 thousand units.",
+    "16.2% of 2,979 is about 483 thousand units: less than Low End.",
+    "Right: 10,454 x 0.117 is about 1,223 thousand units, more than Traditional (793), High End (483) or Performance (442).",
+    "9.2% of 8,618 is about 793 thousand units, below Low End."
+   ],
+   "cause": [
+    "concept",
+    "calculation",
+    "",
+    "calculation"
+   ]
+  },
+  {
+   "id": "capsim-mcq-age-direction",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "mcq",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.9; CP136220_1_Round_0_2026.pdf p.5-9",
+   "inferred": false,
+   "stem": "Repositioning halves a product's age. Courier Round 0: Able 3.1 (Traditional ideal age 2), Acre 4.6 (Low End ideal 7), Adam 1.7 (High End ideal 0), Agape 2.6 (Size ideal 1.5). For which product does halving age move it farther from the ideal?",
+   "choices": [
+    "Able",
+    "Acre",
+    "Adam",
+    "Agape"
+   ],
+   "answer": 1,
+   "feedback": [
+    "3.1 becomes 1.55, which is closer to 2.",
+    "Right: 4.6 becomes 2.3, farther from 7 (gap 2.4 becomes 4.7).",
+    "1.7 becomes 0.85, closer to 0.",
+    "2.6 becomes 1.3, closer to 1.5."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-awareness-vs-accessibility",
+   "lesson": "capsim-awareness-accessibility",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.10-11",
+   "inferred": false,
+   "stem": "A product has 90% Awareness and the right position, price and MTBF, yet Accessibility is 35% while rivals have 80%. Which lever is most likely to raise its demand?",
+   "choices": [
+    "A bigger promotion budget, because more Awareness spending reaches the customers who are not yet buying",
+    "A bigger sales budget, because Accessibility (35% against rivals' 80%) is the gap and sales spend builds it",
+    "A lower price, because a cheaper product wins more of the customers who are already looking at it",
+    "More automation, because a lower unit cost lets the team cut price and lift volume against rivals"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Awareness is already 90%; a further promotion dollar reaches mostly people who already know the product.",
+    "Right: Accessibility (35% against rivals' 80%) is the gap, and the sales budget is the lever that builds it once customers already know the product.",
+    "Price is not the identified gap: the stem says position, price and MTBF are right, and a cut costs margin.",
+    "Automation cuts labor cost; it does not close an Accessibility gap of 35% against 80%."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-utilisation-130",
+   "lesson": "capsim-capacity-automation",
+   "area": "I",
+   "type": "mcq",
+   "level": 1,
+   "source": "CP136220_1_Round_0_2026.pdf p.4; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": true,
+   "stem": "Courier Round 0: Acre's plant utilisation is 130%, with about 23% of its units made on a second shift. What does 130% mean?",
+   "choices": [
+    "The line produced 30% more than its first-shift capacity, with the extra units made on a second shift",
+    "The line was idle 30% of the time, so 30% of its first-shift capacity went unused over the year",
+    "Inventory is 30% of annual production, so 30% of what the line made is unsold stock at year end",
+    "The line is past 100%, so it cannot meet demand and some sales are being lost"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: output was 1.3 times first-shift capacity (130 units made for every 100 units of capacity); the extra 30 of every 130 units (about 23%) came from a second shift, where labor costs 50% more.",
+    "Idle time would show utilisation below 100%, not above it.",
+    "Utilisation compares production with capacity, not stock with production.",
+    "A second shift allows up to 200%; 130% is not a shortage by itself."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-sell-capacity-gain",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "mcq",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.12; Capstone_User_Guide_v4.pdf p.31; Andrews Round 4 summary.pdf p.1",
+   "inferred": true,
+   "stem": "Two idle lines of equal size and equal original cost can be sold at 65% of original investment. Line A is 12 years into 15-year straight-line depreciation; Line B is 2 years in. Which sale books a gain?",
+   "choices": [
+    "Line B: it has more working life left, so it is worth more to a buyer and a sale at 65% books a gain",
+    "Line A: it is 12 of 15 years depreciated, so book value is 3/15 = 20% of cost, below the 65% sale price",
+    "Both: each line is partly depreciated, so each is carried below the 65% sale price",
+    "Neither: selling an idle line for 65% of its original cost is below cost, so it books a write-off"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Line B's book value is 13/15 = 87% of cost, above the 65% sale price: a write-off, not a gain.",
+    "Right: book value 20% against proceeds of 65% gives a gain.",
+    "Only a line depreciated below 65% of cost gives a gain; Line B is carried at about 87%.",
+    "Gain or write-off compares price with book value, not with original cost; Line A is carried at 20%."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-mcq-actual-vs-potential",
+   "lesson": "capsim-segment-page",
+   "area": "P",
+   "type": "mcq",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.25; Capstone_User_Guide_v4.pdf p.33",
+   "inferred": false,
+   "stem": "Segment Analysis, Actual vs Potential Market Share: Able's actual bar is 14% and its potential bar is 11%. How should this be read when forecasting next year?",
+   "choices": [
+    "Able under-produced and missed sales, because its actual share fell short of what its survey score could have won",
+    "Rivals stocked out and Able picked up their sales, a windfall from their under-production; do not count on a repeat",
+    "Able's survey score rose during the year, lifting its actual share above the potential bar it started from",
+    "Able's product is stronger than its score shows, so 14% is a better guide to next year's share than the 11% potential"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Reversed: potential above actual would mean under-production; here actual (14%) is above potential (11%).",
+    "Right: actual above potential means competitors under-produced and stocked out.",
+    "The score drives the potential bar, which is the lower of the two here.",
+    "The extra 3 points are a windfall from rivals' stockouts, not a stronger product, so they may not repeat."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ]
+  },
+  {
+   "id": "capsim-short-segments-worth",
+   "lesson": "capsim-segment-page",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "source": "CP136220_1_Round_0_2026.pdf p.4-7; Capstone_User_Guide_v4.pdf p.12",
+   "inferred": true,
+   "stem": "Definition: a segment is worth being in when its demand, growth and the margin a product can earn there are large enough, given the capacity or money needed to serve it. Courier Round 0 (units in thousands): Low End demand 10,454, growth 11.7%, price weight 53%; Acre earns 27.1% on $21.00 and its line runs at 130%. High End demand 2,979, growth 16.2%, price weight 9%; Adam earns 33.4% on $38.00 and its line runs at 46%. Andrews's share in each segment is one seventh. Which of the two segments is more worth being in next year? Give a conclusion and at least two reasons from these figures. (8 points)",
+   "concepts": [
+    {
+     "label": "Commits to one segment",
+     "any": [
+      "high end",
+      "low end"
+     ]
+    },
+    {
+     "label": "Compares units added next year (about 1,223 vs 483)",
+     "any": [
+      "1,223",
+      "1223",
+      "483",
+      "growth"
+     ]
+    },
+    {
+     "label": "Compares contribution per unit (about $5.69 vs $12.69)",
+     "any": [
+      "5.69",
+      "12.69",
+      "per unit",
+      "margin"
+     ]
+    },
+    {
+     "label": "Uses price weight (53% vs 9%)",
+     "any": [
+      "price weight",
+      "53%",
+      "9%",
+      "price"
+     ]
+    },
+    {
+     "label": "Uses utilisation or capacity needed (130% vs 46%)",
+     "any": [
+      "130%",
+      "46%",
+      "utilis",
+      "capacity",
+      "second shift"
+     ]
+    }
+   ],
+   "model": "High End is more worth being in. Low End adds more units (10,454 x 11.7% is about 1,223 thousand, against 483 for High End), but Acre earns only about $5.69 a unit. Adam earns about $12.69. At a one-seventh share, next year's extra contribution is similar: about $1.0M in Low End and $0.9M in High End. The difference is what it takes to get it. Low End buyers weigh price at 53%, so Andrews competes on price against identical rivals, and Acre's line already runs at 130%, so more units cost second-shift labor or new plant. Price weighs 9% in High End, so a price near the top of the range costs little score, and Adam's line runs at 46%, so extra units need no new capital.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "A clear conclusion"
+    },
+    {
+     "pts": 2,
+     "text": "Units added or growth compared with numbers"
+    },
+    {
+     "pts": 2,
+     "text": "Contribution per unit compared with numbers"
+    },
+    {
+     "pts": 1,
+     "text": "Price weight used correctly"
+    },
+    {
+     "pts": 2,
+     "text": "Capacity or utilisation used as a cost of serving the segment"
+    }
+   ],
+   "fullMark": "Shows that the contribution pools are almost equal and that the choice turns on capital needed and on price sensitivity. Accepts Low End if it argues the capacity and price-war cost explicitly.",
+   "points": 8
+  },
+  {
+   "id": "capsim-short-adam-criteria",
+   "lesson": "capsim-position-age-mtbf",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "source": "CP136220_1_Round_0_2026.pdf p.4; CP136220_1_Round_0_2026.pdf p.7; Capstone_User_Guide_v4.pdf p.8-9; Capstone_User_Guide_v4.pdf p.23",
+   "inferred": true,
+   "stem": "Definition: a product stands well against its segment when it is close to the ideal spot, at the ideal age, at the top of the MTBF range and priced near the bottom of the range, weighted by the segment's importance weights. High End buyers (Courier Round 0): Positioning 43% (ideal Performance 8.9 / Size 11.1), Age 29% (ideal 0 years), MTBF 19% (20,000-25,000 hours), Price 9% ($30-$40). Adam: Performance 8.0 / Size 12.0, age 1.7, MTBF 23,000, price $38. How does Adam stand against what High End buyers want, and what is its most costly gap? (8 points)",
+   "concepts": [
+    {
+     "label": "Positioning: about 1.3 from the ideal spot, heavy weight",
+     "any": [
+      "positioning",
+      "8.9",
+      "11.1",
+      "ideal spot",
+      "1.3"
+     ]
+    },
+    {
+     "label": "Age 1.7 vs 0, weight 29%",
+     "any": [
+      "age",
+      "1.7",
+      "29%"
+     ]
+    },
+    {
+     "label": "MTBF 23,000 inside the range, 2,000 below the top",
+     "any": [
+      "mtbf",
+      "23,000",
+      "inside",
+      "top of"
+     ]
+    },
+    {
+     "label": "Price weight only 9%; price near the top costs little",
+     "any": [
+      "price",
+      "9%",
+      "$38",
+      "top of the range"
+     ]
+    },
+    {
+     "label": "Names the most costly gap and what fixes it (reposition)",
+     "any": [
+      "reposition",
+      "halv",
+      "biggest gap",
+      "most costly",
+      "largest gap"
+     ]
+    }
+   ],
+   "model": "Adam stands reasonably but not fully against High End buyers. Positioning (43%) is the heaviest criterion: Adam is about 1.3 units from the ideal spot, behind it in Performance and above it in Size, and the spot drifts further each year. Age (29%) is the biggest gap: 1.7 years against an ideal of 0. MTBF (19%) is inside the 20,000-25,000 range and 2,000 hours below the top, a small loss. Price (9%) is $38, near the top of the range, but price counts least, so it costs little score. The most costly gap is therefore positioning plus age together, and one reposition fixes both: it moves Adam toward the ideal spot and halves its age to about 0.85.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Positioning gap with numbers and weight"
+    },
+    {
+     "pts": 2,
+     "text": "Age gap with numbers and weight"
+    },
+    {
+     "pts": 1,
+     "text": "MTBF assessed correctly (inside range)"
+    },
+    {
+     "pts": 1,
+     "text": "Price assessed using its low weight"
+    },
+    {
+     "pts": 2,
+     "text": "Identifies the most costly gap and the move that closes it"
+    }
+   ],
+   "fullMark": "Weighs each gap by its importance instead of listing them, and notes that a reposition halves age whatever the distance, so it closes two gaps at once.",
+   "points": 8
+  },
+  {
+   "id": "capsim-short-next-dollar-capacity",
+   "lesson": "capsim-capacity-automation",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "source": "Capstone_User_Guide_v4.pdf p.12; CP136220_1_Round_0_2026.pdf p.4; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)",
+   "inferred": true,
+   "stem": "Definition: the binding constraint is the resource that limits what the firm can sell this year. Courier Round 0 and a forecast: Acre (Low End) first-shift capacity 1,400 thousand units, utilisation 130%, forecast 1,963 thousand, 39 thousand in inventory. Adam capacity 900, utilisation 46%. Able capacity 1,800, utilisation 67%. A second shift gives up to twice first-shift capacity, with labor 50% dearer. New capacity bought now is usable next year. Where should the next dollar of capacity go, and what would you do with the idle lines? (8 points)",
+   "concepts": [
+    {
+     "label": "Concludes no new capacity for Acre this year",
+     "any": [
+      "no new capacity",
+      "not buy",
+      "do not buy",
+      "don't buy",
+      "hold",
+      "second shift covers"
+     ]
+    },
+    {
+     "label": "Second shift limit 2 x 1,400 = 2,800 exceeds 1,963",
+     "any": [
+      "2,800",
+      "2800",
+      "twice",
+      "second shift"
+     ]
+    },
+    {
+     "label": "Capacity bought now is usable next year",
+     "any": [
+      "next year",
+      "full year",
+      "next round"
+     ]
+    },
+    {
+     "label": "Idle lines at 46% and 67%: sell or leave",
+     "any": [
+      "sell",
+      "idle",
+      "46%",
+      "67%",
+      "65%"
+     ]
+    },
+    {
+     "label": "Names what the dollar should buy instead (demand, product, Accessibility)",
+     "any": [
+      "accessib",
+      "reposition",
+      "sales budget",
+      "demand",
+      "r&d"
+     ]
+    }
+   ],
+   "model": "The next dollar should not go to new capacity this year. Acre's line is at 130%, but a second shift can make up to 2,800 thousand units, and the forecast is 1,963 thousand less 39 thousand in inventory, so about 524 thousand units come from the second shift. That costs a 50% labor premium, about $3.56 a unit, or roughly $1.9M. That is well below the price of new plant, and capacity bought now is usable only next year. Adam (46%) and Able (67%) are idle: selling capacity returns 65% of the original cost, and gives a gain where the line has depreciated below 65%. The saved money is better spent on demand: repositioning Adam or its Accessibility. Revisit capacity next round if the forecast approaches 2,800.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Concludes against new Acre capacity with the 2x second-shift limit"
+    },
+    {
+     "pts": 2,
+     "text": "Year lag: capacity bought now works next year"
+    },
+    {
+     "pts": 2,
+     "text": "Idle lines: sell at 65% of original cost, or explains why"
+    },
+    {
+     "pts": 2,
+     "text": "Redirects the dollar to a demand-side lever and names a trigger to revisit"
+    }
+   ],
+   "fullMark": "Quantifies the second-shift premium (about $1.9M) against the $7.8M price of 300 thousand units of new capacity, and states the forecast level at which the answer flips.",
+   "points": 8
+  },
+  {
+   "id": "capsim-short-symptom-cause-accessibility",
+   "lesson": "capsim-scorecard-turnaround",
+   "area": "F",
+   "type": "short",
+   "level": 3,
+   "source": "Andrews Round 4 summary.pdf p.1; Andrews Round 5 plan.pdf p.1; Capstone_User_Guide_v4.pdf p.10-11",
+   "inferred": true,
+   "stem": "Andrews Round 4. Forecasts and results: Aft sold 395 against about 500; Adam and Agape also sold below forecast. Sales budgets were cut to Adam $1.0M, Aft and Agape $0.7M. Accessibility fell: Adam 60% to 52%, Aft 39% to 33%, Agape 51% to 42%, while rivals sit at 80-100%. Able's customer score was 39 against Baker's 76 at the same spot. Aft has not been repositioned since 2029. Definition: a symptom is what you observe; the cause is what makes it happen. Separate the symptoms from the causes of Adam, Aft and Agape's shortfall, and say what you would change first. (7 points)",
+   "concepts": [
+    {
+     "label": "Names units below forecast as the symptom",
+     "any": [
+      "symptom",
+      "below forecast",
+      "395",
+      "shortfall"
+     ]
+    },
+    {
+     "label": "Names the Accessibility fall as a cause",
+     "any": [
+      "accessib"
+     ]
+    },
+    {
+     "label": "Links it to the sales budget cut and to rivals at 80-100%",
+     "any": [
+      "sales budget",
+      "cut",
+      "80",
+      "rivals"
+     ]
+    },
+    {
+     "label": "Names a second cause (old position or age, Aft not moved)",
+     "any": [
+      "reposition",
+      "not moved",
+      "position",
+      "age",
+      "2029"
+     ]
+    },
+    {
+     "label": "Says what to change first, with a reason",
+     "any": [
+      "first",
+      "raise",
+      "restore",
+      "reposition before"
+     ]
+    }
+   ],
+   "model": "The symptom is units below forecast: Aft 395 against about 500, with Adam and Agape also under. The main cause is Accessibility. Cutting sales budgets to $0.7M-$1.0M dropped it by 8 to 9 points on each product, to 33-52%, while rivals sit at 80-100%, so fewer customers could buy at all. A second cause is product fit: Aft has not moved since 2029, so it sits further from a drifting ideal spot with an older age. A low customer score such as Able's 39 against Baker's 76 at the same spot also points to Accessibility, not price or positioning. I would first restore the sales budget on the product that is already on its ideal spot, and move Aft before spending to build its Accessibility.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Separates the symptom from the causes"
+    },
+    {
+     "pts": 2,
+     "text": "Accessibility fall tied to the budget cut and to rivals"
+    },
+    {
+     "pts": 2,
+     "text": "Second cause: position or age (Aft), or Able's score at the same spot"
+    },
+    {
+     "pts": 2,
+     "text": "A first change with a reason and a sequence"
+    }
+   ],
+   "fullMark": "Orders the two fixes: product first when it is off the ideal spot, Accessibility second, because Accessibility bought for an off-spot product is wasted.",
+   "points": 7
+  },
+  {
+   "id": "capsim-explain-aware-access",
+   "lesson": "capsim-awareness-accessibility",
+   "area": "V",
+   "type": "explain",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.10-11; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed the class: what is the difference between Awareness and Accessibility in Capsim, who owns each one, and what happens to each when a product moves to another segment or its budget goes to zero?",
+   "concepts": [
+    {
+     "label": "Awareness belongs to the product",
+     "any": [
+      "product",
+      "travels",
+      "moves with"
+     ]
+    },
+    {
+     "label": "Accessibility belongs to the segment and stays behind",
+     "any": [
+      "segment",
+      "stays",
+      "left behind",
+      "leaves"
+     ]
+    },
+    {
+     "label": "Promotion builds Awareness; sales budget builds Accessibility",
+     "any": [
+      "promotion",
+      "sales budget"
+     ]
+    },
+    {
+     "label": "Before and after the sale",
+     "any": [
+      "before",
+      "after",
+      "look",
+      "close"
+     ]
+    },
+    {
+     "label": "Both lose one third a year without budget",
+     "any": [
+      "third",
+      "1/3",
+      "33%"
+     ]
+    }
+   ],
+   "model": "Awareness is how many customers know a product exists. It comes from the product's promotion budget and belongs to the product, so it travels with it if it moves segments. Accessibility is how easily customers can buy: salespeople, support, delivery. It comes from sales budgets and belongs to the segment. A product that leaves a segment leaves that Accessibility behind and takes up the new segment's. Think of Awareness as before the sale, getting customers to look, and Accessibility as closing the deal. With no budget each loses one third a year: 60% Awareness starts the next year at 40%.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Ownership: product vs segment"
+    },
+    {
+     "pts": 1,
+     "text": "What builds each (promotion vs sales budget)"
+    },
+    {
+     "pts": 1,
+     "text": "What happens when a product changes segment"
+    },
+    {
+     "pts": 1,
+     "text": "Before and after the sale"
+    },
+    {
+     "pts": 1,
+     "text": "One third decay"
+    }
+   ],
+   "fullMark": "Gives the 60% to 40% decay example and says a promotion dollar past 100% Awareness is wasted."
+  },
+  {
+   "id": "capsim-explain-capacity-calendar",
+   "lesson": "capsim-capacity-automation",
+   "area": "I",
+   "type": "explain",
+   "level": 2,
+   "source": "Capstone_User_Guide_v4.pdf p.8; Capstone_User_Guide_v4.pdf p.12; Capstone_User_Guide_v4.pdf p.14; Announcements.md (Capsim Practice Questions and Tips, 2026-10-03)",
+   "inferred": false,
+   "stem": "Explain in your own words, as to a classmate who missed the class: why capacity bought this year cannot be used this year, what the firm does in the meantime when demand is high, and why the line with the highest contribution margin does not automatically get the next dollar of capacity.",
+   "concepts": [
+    {
+     "label": "Capacity bought this year is usable next year",
+     "any": [
+      "next year",
+      "full year",
+      "one year"
+     ]
+    },
+    {
+     "label": "Second shift up to twice first-shift capacity, labor 50% dearer",
+     "any": [
+      "second shift",
+      "twice",
+      "50%"
+     ]
+    },
+    {
+     "label": "Utilisation shows which line is binding",
+     "any": [
+      "utilis",
+      "utiliz",
+      "binding",
+      "constraint",
+      "130%"
+     ]
+    },
+    {
+     "label": "Contribution margin % ignores volume and utilisation",
+     "any": [
+      "percent",
+      "%",
+      "volume",
+      "units",
+      "per unit"
+     ]
+    },
+    {
+     "label": "New product line bought the year before revision",
+     "any": [
+      "year before",
+      "prior",
+      "new product"
+     ]
+    }
+   ],
+   "model": "Capacity and automation changes take a full year to take effect: buy this year, use next year. A new product's line must be bought the year before its revision date. In the meantime a line can run a second shift, up to twice its first-shift capacity, but second-shift labor costs 50% more. So this year's extra demand is met by second shift, and the purchase is justified only by demand beyond that. Contribution margin in percent does not decide the next dollar. A line at 46% utilisation has idle capacity, however good its margin, while a thinner-margin line at 130% is the constraint. Compare contribution per unit of capacity, and check whether second shift can cover next year's forecast.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Year lag stated and applied"
+    },
+    {
+     "pts": 1,
+     "text": "Second shift and its labor premium"
+    },
+    {
+     "pts": 2,
+     "text": "Why CM% alone is wrong; utilisation or the binding constraint"
+    },
+    {
+     "pts": 1,
+     "text": "New product line the year before"
+    }
+   ],
+   "fullMark": "Shows with numbers that second shift (2 x capacity) covers a forecast, so the real test is forecast vs 2 x first-shift capacity."
+  }
+ ]
+}

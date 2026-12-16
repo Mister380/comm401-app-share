@@ -1,0 +1,1024 @@
+{
+ "exam": {
+  "date": "2026-12-19",
+  "time": "19:00",
+  "minutes": 120,
+  "timeNote": "Standard sitting: Saturday 19 Dec 2026, 7-9 PM, Bartlett Gym, 2 hours (announcement, 4 Dec). If your sitting differs, set your own date, start time and length in Settings."
+ },
+ "areas": [
+  {
+   "id": "F",
+   "short": "Framing",
+   "name": "Framing the decision",
+   "points": 14,
+   "desc": "What has to be decided, by whom, and by when; separating the underlying cause of a firm's trouble from the signs of it.",
+   "why": "Likely the opening question of at least one or two cases: every case analysis starts with the decision and its cause."
+  },
+  {
+   "id": "E",
+   "short": "External",
+   "name": "The external environment",
+   "points": 13,
+   "desc": "Reasoning about the specific competitors you are given rather than about the industry in general.",
+   "why": "One question in about one case in three; the cases give named competitors in exhibits."
+  },
+  {
+   "id": "I",
+   "short": "Internal",
+   "name": "The internal environment",
+   "points": 14,
+   "desc": "Telling a genuine source of advantage apart from a capability a firm must have just to stay in business; what a real internal constraint rules out.",
+   "why": "One question in about one case in three; often paired with the external question."
+  },
+  {
+   "id": "V",
+   "short": "Value",
+   "name": "Value created and value captured",
+   "points": 13,
+   "desc": "How a firm's offer creates value, who ends up with that value, and what keeps customers.",
+   "why": "One question in about one case in three; the real-company case (reported results) suits it."
+  },
+  {
+   "id": "P",
+   "short": "Portfolio",
+   "name": "Portfolio and resource allocation",
+   "points": 18,
+   "desc": "Which segments are worth being in, how a product stands against what its segment wants, where the next dollar of capacity or budget should go.",
+   "why": "Guaranteed: the Capsim case gives segment data and product results, which this area uses directly; likely one or two questions."
+  },
+  {
+   "id": "R",
+   "short": "Recommend",
+   "name": "Recommending under uncertainty",
+   "points": 28,
+   "desc": "Committing to a course of action, answering the strongest objection, naming the assumption it depends on, saying what evidence would change your mind.",
+   "why": "Each case's analysis builds to a decision, so a recommendation question is likely in each of the three cases (3 x about 9-10 points)."
+  }
+ ],
+ "emphasis": [
+  {
+   "text": "\"This is not a memory test.\" Framework definitions are given in the question; you earn nothing for knowing one and lose nothing for forgetting one. The exam is about application.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "Three short cases, nine questions, 100 points; three questions per case, 10 to 14 points each; no multiple choice.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "One case is built from Capsim: segment data and product results of the kind you used all semester. One case is a real company with real results and a constructed decision. You need no outside knowledge.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "Points are printed beside every question: budget your time at roughly one minute per point. Show your work where applicable.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "The questions follow the structure of the individual case analysis, parts of which you did in the in-class assignments.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "The cases are written so that more than one framework could be used; part of what is tested is choosing the one that fits.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "Practice applying frameworks, not reciting them: run the whole sequence on a company you know in twenty minutes (decision, cause, two or three alternatives, a choice, what would change your mind). Do it twice.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "Practise reading financials for an argument: what story do the financials tell?",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "Go back over your Capsim rounds: why did a product win or lose its segment? How did you decide where to put the money?",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "Be able to write conclusions and defend each in two sentences. Do not memorize a template answer.",
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04)"
+  },
+  {
+   "text": "eHarmony in-class assignment: \"practice for the kinds of questions you will get in your exam\"; no outside research; every alternative supported by the case or the handout.",
+   "source": "D2L Assignments.md, eHarmony 2026 in-class assignment"
+  }
+ ],
+ "strategy": [
+  {
+   "h": "First minutes",
+   "points": [
+    {
+     "text": "Read the three cases and all nine questions before writing. Note the points beside each question.",
+     "source": ""
+    },
+    {
+     "text": "Points are printed beside every question; use them to budget your time (roughly one minute per point at the standard 2 hours).",
+     "source": "Announcements.md, Final Exam Guidance"
+    },
+    {
+     "text": "Underline in each question the decision word (which, why, where, should) and every competitor or product named.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "h": "Order",
+   "points": [
+    {
+     "text": "Answer each case's questions in order: they follow the case-analysis sequence (decision, environment, value, portfolio, recommendation), so earlier answers feed the last one.",
+     "source": ""
+    },
+    {
+     "text": "Across cases, start with the case whose exhibits you read fastest (often Capsim, since you used that data all term). Banking a case early lowers pressure.",
+     "source": ""
+    },
+    {
+     "text": "Stop each question at its time budget. A two-sentence conclusion with one defended reason earns more than a perfect answer to half the exam.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "h": "How a full-mark answer is built",
+   "points": [
+    {
+     "text": "Conclusion first, then defend it in two sentences.",
+     "source": "Announcements.md, Final Exam Guidance (\"write conclusions and defend each in two sentences\")"
+    },
+    {
+     "text": "Use the definition the question gives you, applied to the case's facts. Reciting it earns nothing.",
+     "source": "Announcements.md, Final Exam Guidance"
+    },
+    {
+     "text": "Reason about the specific competitors you are given, not the industry in general.",
+     "source": "Announcements.md, Final Exam Guidance"
+    },
+    {
+     "text": "Cite exhibit numbers and show your work (a margin, a gap to the ideal position, a capacity figure).",
+     "source": "Announcements.md, Final Exam Guidance (\"Show your work where applicable\")"
+    },
+    {
+     "text": "For a recommendation: commit to one action, answer the strongest objection, name the assumption it depends on, and say what evidence would change your mind.",
+     "source": "Announcements.md, Final Exam Guidance"
+    },
+    {
+     "text": "Pick the framework that fits the situation and say in one clause why it fits; don't stack frameworks.",
+     "source": "Announcements.md, Final Exam Guidance"
+    },
+    {
+     "text": "Separate the cause of the trouble from its signs (falling share, losses) before you recommend.",
+     "source": "Announcements.md, Final Exam Guidance"
+    }
+   ]
+  },
+  {
+   "h": "On the day",
+   "points": [
+    {
+     "text": "Permitted: a calculator; blue or black pen, or dark pencil.",
+     "source": "Announcements.md, Final Exam Guidance"
+    },
+    {
+     "text": "The paper is scanned and marked through Crowdmark: write inside the answer space and keep handwriting dark and legible.",
+     "source": "Announcements.md, Final Exam Guidance (Crowdmark); handwriting advice inferred"
+    },
+    {
+     "text": "No GenAI and no devices in the exam.",
+     "source": "Comm 401 syllabus F26.pdf p.6"
+    }
+   ]
+  }
+ ],
+ "practiceSources": [
+  {
+   "text": "No past final exam or sample final was available. The mocks in this app are written to the announced format (inferred).",
+   "source": "course files"
+  },
+  {
+   "text": "eHarmony in-class assignment (the prof called it exam practice); built from the slides (OCR), not from the handout.",
+   "source": "D2L Assignments.md; Class 7 Implementing Strategic Change eHarmony.pdf"
+  },
+  {
+   "text": "Hoka & On in-class assignment: three questions (core value vs incumbents; source and sustainability of advantage; what the rise reveals about competitive advantage).",
+   "source": "COMM401 - Hoka & ON In-Class Assignment - 2.pdf p.1-4"
+  },
+  {
+   "text": "Dollarama VRIO in-class analysis: the handout was not available; the slides' Temu version of the question is in the VRIO lesson.",
+   "source": "D2L Assignments.md; Class 5 Airborne Express.pdf p.39-40"
+  },
+  {
+   "text": "Capsim midterm practice questions (7, announced 3 Oct): the questions themselves are not in the saved announcement text.",
+   "source": "Announcements.md, Capsim Practice Questions and Tips (2026-10-03)"
+  },
+  {
+   "text": "Capsim rounds of one team (Andrews Round 4 summary, Round 5 plan): used for the 'why did a product win or lose' items.",
+   "source": "Capsim folder"
+  },
+  {
+   "text": "In-class assignments (eHarmony, Disney, Walmart Brazil, Hoka & On), question structure: diagnose, alternatives with what is given up, weighted matrix, strongest objection, assumption, evidence, team swap.",
+   "source": "In-class assignments"
+  }
+ ],
+ "gaps": [
+  "Nonmarket strategy (week 10): the lecture slides were never posted on D2L (checked 2026-12-12). The 'nonmarket' lesson uses the assigned text (Ch 3.2, Ch 10) and the D2L business review (Ch 9), not the lecture.",
+  "Design thinking (week 9): no slides on D2L. The 'design-thinking' lesson states what the syllabus says; the method itself is inferred.",
+  "Team Games (in-class, week 7): no handout on D2L; not covered.",
+  "Case texts: the three HBS cases (eHarmony, Walt Disney, Walmart) are in the paid coursepack and the Porter HBR articles are behind the library login. Lessons use the slides' account of each case. The exam needs no outside knowledge of any company.",
+  "Textbook: only the sections tied to gaps were read (Ch 3.2 PESTEL, Ch 10 governance and ethics). Other chapters overlap the slides.",
+  "No per-area point weights in any file: the expected points per area are inferred.",
+  "Your own exam time: check it, then set it in Settings."
+ ],
+ "lessons": [
+  {
+   "id": "frame-decision",
+   "title": "Framing the decision: what, who, by when, and cause vs signs",
+   "lecture": "Exam playbook",
+   "areas": [
+    "F"
+   ],
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04); Class 3 What is Strategy.pdf p.31-36; Class 7 Implementing Strategic Change eHarmony.pdf p.5-6",
+   "summary": "The opening question of a case: state the decision, who makes it and by when, and the underlying cause of the trouble, not its signs.",
+   "explain": [
+    "A decision has three parts: what must be chosen (a real fork, not a goal like 'grow'), who has the authority to choose, and the deadline that forces the choice.",
+    "Signs are what you can see in the numbers: falling share, losses, lower stock price. The cause is the mechanism that produces them: a lost tradeoff, a product drifting away from what its segment wants, a rival with a lower cost structure.",
+    "Test for a cause: if you fixed it, would the signs go away? If fixing it changes nothing, it is another sign.",
+    "The slides warn that strategic choices are hard to recognise: firms equate threat with falling profit, but even revenue and profit growth can be strategically ambiguous (Blockbuster earned more from DVDs while pure-play rivals were building better models)."
+   ],
+   "example": "Blockbuster: the sign was later losses; the cause was that DVD and the Internet created new tradeoffs between customer segments, so a hybrid 'all features for all customers everywhere' was optimised for no one (Class 3 slides).",
+   "useWhen": "The question asks 'what is the problem', 'what must be decided', 'what is driving', or gives you a list of bad results.",
+   "trap": "Restating the bad numbers as the problem ('the problem is falling market share'). That is a sign. Name the mechanism.",
+   "emphasis": [
+    {
+     "text": "Recognize when a strategic choice needs to be made: not regular, not clearly marked as decision points; a conscious decision needs to be made.",
+     "source": "Class 3 What is Strategy.pdf p.7"
+    },
+    {
+     "text": "Strategic choices can be hard to recognize: firms equate threat with negative profitability; even revenue and profitability growth can be strategically ambiguous.",
+     "source": "Class 3 What is Strategy.pdf p.31-32"
+    },
+    {
+     "text": "Barriers in execution: key decision makers fail to see a need for change.",
+     "source": "Class 7 Implementing Strategic Change eHarmony.pdf p.6"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "value-capture",
+   "title": "Value created vs value captured: the wedge",
+   "lecture": "Exam playbook",
+   "areas": [
+    "V"
+   ],
+   "source": "Class 1 Introduction to Strategy.pdf p.14-19; Class 3 What is Strategy.pdf p.4; Announcements.md, Final Exam Guidance",
+   "summary": "Explain how the offer creates value for customers, who ends up with that value (customer, firm, supplier, rival), and what keeps customers coming back.",
+   "explain": [
+    "A product customers want is necessary but not sufficient. The business must drive a wedge between revenue and costs, and a wider wedge than competitors.",
+    "Value created = what customers are willing to pay minus what it costs to deliver. Value captured by the firm = price minus cost. The rest goes to customers (willingness to pay minus price) or to suppliers and channel partners with power.",
+    "A firm captures more when rivals cannot offer the same thing as cheaply: differentiated capabilities, not just differentiated features. 'If your business does not make this product, customers cannot expect competitors to do it.'",
+    "What keeps customers: switching costs, a fit the rivals can't copy without a tradeoff, brand where it matters. A price cut keeps customers only while you are the cheapest."
+   ],
+   "example": "Hoka and On sell at full price while incumbents discount: On's gross margin is 60.6% against Nike's 42.7% (Hoka & On in-class assignment). Their offer creates value runners can feel, and they capture it through price.",
+   "useWhen": "The case gives prices, margins, a channel or supplier with power, or asks 'who benefits', 'is this profitable', 'why do customers stay'.",
+   "trap": "Equating 'customers love it' with 'the firm makes money'. Show the margin, and say who else takes a share (retailer, supplier, rival price war).",
+   "emphasis": [
+    {
+     "text": "Having a product that customers want is necessary, but not sufficient for having a profitable business.",
+     "source": "Class 1 Introduction to Strategy.pdf p.14"
+    },
+    {
+     "text": "Two key questions: whether your business can drive a wedge between revenues and costs, and whether it can drive a wider wedge than competitors.",
+     "source": "Class 1 Introduction to Strategy.pdf p.15"
+    },
+    {
+     "text": "Business model: the underlying logic of how the firm creates and captures value; value proposition and target market.",
+     "source": "Class 3 What is Strategy.pdf p.4"
+    }
+   ],
+   "inferred": false
+  },
+  {
+   "id": "recommend",
+   "title": "Recommending under uncertainty: commit, objection, assumption, evidence",
+   "lecture": "Exam playbook",
+   "areas": [
+    "R"
+   ],
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04); COMM 401 Case Competition Rubric (1).pdf p.1",
+   "summary": "Commit to one course of action, answer the strongest objection, name the assumption it depends on, and say what evidence would change your mind.",
+   "explain": [
+    "Commit: one action, stated first, with who does what and roughly when. 'It depends' with no choice scores low.",
+    "Alternatives: show you weighed two or three real options from the case, and why the chosen one beats them on the case's own facts.",
+    "Strongest objection: the best argument against your choice, stated fairly, then your answer to it. Pick the objection a sceptical manager in the case would raise, not a weak one.",
+    "Assumption and evidence: name the one belief your choice rests on (e.g. 'the rival will not match the price within a year') and the observable evidence that would make you change course (e.g. 'if the rival's capacity rises above X')."
+   ],
+   "example": "Case competition rubric, Outstanding recommendations: specific, supported by data, directly address the core problem, with risks and implementation credibly addressed.",
+   "useWhen": "Usually the last question of each case: 'What should X do?', 'Recommend...', 'Would you approve...?'",
+   "trap": "Listing pros and cons without choosing, or choosing without the objection, assumption and evidence that the announcement names.",
+   "emphasis": [
+    {
+     "text": "Recommending under uncertainty: committing to a course of action, answering the strongest objection to it, naming the assumption it depends on, and saying what evidence would change your mind.",
+     "source": "Announcements.md, Final Exam Guidance"
+    },
+    {
+     "text": "Recommendations: feasible given the firm's resources and within its control; clear rationale supported by data; key risks and implementation steps and timing.",
+     "source": "COMM 401 Case Competition Rubric (1).pdf p.1"
+    }
+   ],
+   "inferred": false
+  }
+ ],
+ "items": [
+  {
+   "id": "fr-01",
+   "lesson": "frame-decision",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A regional bakery chain's revenue fell 12% in two years. Exhibits show: a discount grocer opened in-store bakeries in its 9 biggest towns, selling bread at 30% less; the chain's customer satisfaction is unchanged; its costs per loaf are flat. What is the underlying cause of the trouble?",
+   "choices": [
+    "Sales volume is shrinking, because revenue is down 12% in two years and the chain is selling less bread",
+    "A low-cost rival entered its 9 biggest towns with cheaper bread, so price-sensitive buyers left",
+    "Customer satisfaction has slipped, so unhappy customers are leaving for the grocer's in-store bakeries",
+    "Costs per loaf have climbed over the two years, squeezing profit and forcing the chain to sell less"
+   ],
+   "answer": 1,
+   "feedback": [
+    "That is the sign you were asked to explain: it says what happened, not why.",
+    "Right: the mechanism is a new low-cost rival in its core markets; fix that exposure and the revenue sign changes.",
+    "The exhibit says satisfaction is unchanged, so it cannot be what moved revenue.",
+    "The exhibit says costs per loaf are flat: a flat cost cannot explain a change in revenue."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "misread"
+   ],
+   "source": "Announcements.md, Final Exam Guidance",
+   "inferred": true
+  },
+  {
+   "id": "fr-02",
+   "lesson": "frame-decision",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "The board of a mid-size software firm must decide before its March 1 budget meeting whether to keep funding an on-premise product line. Which is the best framing of the decision?",
+   "choices": [
+    "The board must decide, by March 1, how to raise profitability in the software business",
+    "The CEO must decide, by March 1, whether to keep or cut the on-premise line",
+    "The board must decide, by March 1, whether to keep funding the on-premise line or redirect that budget",
+    "The board must use Five Forces before March 1 to judge rivalry and buyer power in the software industry"
+   ],
+   "answer": 2,
+   "feedback": [
+    "A goal, not a fork: nothing is chosen, so there is no option to pick between, even with the right decision maker and date.",
+    "Wrong decision maker: the stem says the board decides, not the CEO.",
+    "Right: what (fund or redirect), who (the board), by when (March 1).",
+    "A tool, not a decision. Frame the decision first, then pick the tool that fits it."
+   ],
+   "cause": [
+    "concept",
+    "misread",
+    "",
+    "concept"
+   ],
+   "source": "Announcements.md, Final Exam Guidance",
+   "inferred": true
+  },
+  {
+   "id": "fr-03",
+   "lesson": "frame-decision",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A movie-rental chain's profits rose for three years after it added rent-by-mail to its stores. Meanwhile pure online and kiosk rivals grew fast. What do the slides say this pattern means?",
+   "choices": [
+    "Rising profit shows the rent-by-mail move worked, so the chain can keep investing in the hybrid while rivals are still small",
+    "Rising profit can hide a strategic problem: new tradeoffs may make focused rivals more profitable than a hybrid",
+    "The chain should copy each rival's channel as fast as it can, because matching every offer keeps a hybrid ahead of focused rivals",
+    "Profit growth shows the hybrid is optimised for all customers, since it serves store and mail buyers at once"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Three years of rising profit can hide a threat; the slides warn against treating a threat as something that shows only in falling profit.",
+    "Right: the Blockbuster lesson. Pure-play businesses could be even more profitable, which shows in your own numbers only after rivals succeed.",
+    "Matching every rival is the 'all features for all customers everywhere' trap: a hybrid serves no one best once tradeoffs appear.",
+    "A hybrid that serves everyone is optimised for no one when tradeoffs appear; rising profit does not show otherwise."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Class 3 What is Strategy.pdf p.31-36",
+   "inferred": false
+  },
+  {
+   "id": "fr-04",
+   "lesson": "frame-decision",
+   "area": "F",
+   "type": "mcq",
+   "level": 2,
+   "stem": "In Capsim, your Low End product lost 6 points of segment share in one round. Its price is mid-range, its age is 7.5 years (ideal 7), and a rival automated to 9.0 and cut price by $2. Which statement separates cause from sign correctly?",
+   "choices": [
+    "Sign: lost share. Cause: the rival's lower price, made possible by its lower cost after automation",
+    "Sign: lost share. Cause: product age of 7.5 against an ideal of 7, since buyers left a product older than they want",
+    "Sign: lost share. Cause: the segment's demand shrank, since a 6-point drop in share means fewer buyers are in the segment",
+    "Sign: lost share. Cause: weak promotion and sales spending, since share falls when awareness lags rivals' budgets"
+   ],
+   "answer": 0,
+   "feedback": [
+    "Right: the share loss is what you see; the rival's cost-driven price cut, in a price-driven segment, produces it.",
+    "Age 7.5 against an ideal of 7 is a gap of only 0.5 years; the stem's rival price cut is the mechanism that moves buyers.",
+    "Share is a ratio against rivals: it fell because a rival took buyers, and the stem says the rival cut price by $2.",
+    "The stem gives no budget facts, but it gives a rival that automated to 9.0 and cut price by $2: that is the stated mechanism."
+   ],
+   "cause": [
+    "",
+    "misread",
+    "concept",
+    "concept"
+   ],
+   "source": "Capstone_User_Guide_v4.pdf p.7-8; Announcements.md, Final Exam Guidance",
+   "inferred": true
+  },
+  {
+   "id": "fr-05",
+   "lesson": "frame-decision",
+   "area": "F",
+   "type": "short",
+   "level": 3,
+   "points": 8,
+   "stem": "Cascade Outfitters, a mid-price outdoor clothing retailer, saw same-store sales fall 9% last year while its online sales grew 40%. Store rents rose 15%. Two rivals closed half their stores and moved to online-first sales with free returns. The founder wants to open 10 new stores next year to 'win back customers'. The board meets in six weeks to approve or reject the store plan.\n\nQuestion (8 points): Frame the decision Cascade faces: what must be decided, by whom, and by when. Then separate the underlying cause of its trouble from the signs of it.",
+   "concepts": [
+    {
+     "label": "Names the decision as a real choice (approve or reject the 10-store plan / where to invest)",
+     "any": [
+      "approve",
+      "reject",
+      "10 new stores",
+      "ten new stores",
+      "store plan"
+     ]
+    },
+    {
+     "label": "Names the decision maker (the board)",
+     "any": [
+      "board"
+     ]
+    },
+    {
+     "label": "Names the deadline (six weeks)",
+     "any": [
+      "six weeks",
+      "6 weeks"
+     ]
+    },
+    {
+     "label": "Identifies signs (falling same-store sales, rising rents)",
+     "any": [
+      "same-store",
+      "sales fell",
+      "9%",
+      "symptom",
+      "sign"
+     ]
+    },
+    {
+     "label": "Identifies a cause: customers shifting to online buying, rivals' online-first model with lower fixed cost",
+     "any": [
+      "online",
+      "shift",
+      "fixed cost",
+      "free returns",
+      "channel"
+     ]
+    }
+   ],
+   "model": "Decision: the board must decide, at its meeting in six weeks, whether to approve the founder's plan to open 10 stores or put that money into the online channel. The signs are a 9% fall in same-store sales and store costs up 15%. The cause is a shift in how customers buy: online sales grew 40% and two rivals moved online-first with free returns, which lowers their fixed costs and gives buyers a convenient substitute. More stores would add fixed cost to the channel customers are leaving, so they treat a sign (lost store visits) rather than the cause.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Decision stated as a choice between real options"
+    },
+    {
+     "pts": 1,
+     "text": "Decision maker and deadline both named"
+    },
+    {
+     "pts": 2,
+     "text": "Signs identified with case numbers"
+    },
+    {
+     "pts": 2,
+     "text": "Cause identified as a mechanism, with evidence (online +40%, rivals' move)"
+    },
+    {
+     "pts": 1,
+     "text": "Explains why the founder's plan treats a sign, not the cause"
+    }
+   ],
+   "fullMark": "Shows the test 'fixing the cause would remove the signs', and links the cause to cost structure (stores = fixed cost) rather than just 'online is popular'.",
+   "source": "Announcements.md, Final Exam Guidance; Class 3 What is Strategy.pdf p.13",
+   "inferred": true
+  },
+  {
+   "id": "fr-06",
+   "lesson": "frame-decision",
+   "area": "F",
+   "type": "explain",
+   "level": 2,
+   "stem": "Explain in your own words, as to a classmate who missed the class: how do you tell the underlying cause of a firm's trouble from the signs of it? Use one example.",
+   "concepts": [
+    {
+     "label": "Signs are observable results (share, revenue, profit)",
+     "any": [
+      "sign",
+      "symptom",
+      "result",
+      "revenue",
+      "share"
+     ]
+    },
+    {
+     "label": "Cause is a mechanism that produces them",
+     "any": [
+      "cause",
+      "mechanism",
+      "because",
+      "drives"
+     ]
+    },
+    {
+     "label": "Test: fixing the cause removes the signs",
+     "any": [
+      "fix",
+      "go away",
+      "would remove",
+      "test"
+     ]
+    },
+    {
+     "label": "An example with a mechanism",
+     "any": [
+      "blockbuster",
+      "capsim",
+      "rival",
+      "for example",
+      "e.g"
+     ]
+    }
+   ],
+   "model": "Signs are what you see in the results: falling sales, lost share, losses. The cause is the mechanism that produces them, like a rival with a lower cost structure entering your best market, or a product drifting away from what its segment wants. My test: if I fixed it, would the signs go away? If not, I've found another sign. Example: Blockbuster's later losses were a sign; the cause was that DVDs and the Internet created new tradeoffs, so its everything-for-everyone hybrid lost to focused rivals.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Defines signs as observable results"
+    },
+    {
+     "pts": 1,
+     "text": "Defines cause as a mechanism"
+    },
+    {
+     "pts": 1,
+     "text": "Gives the fix test"
+    },
+    {
+     "pts": 1,
+     "text": "Example with a real mechanism"
+    }
+   ],
+   "fullMark": "Notes that rising profits can still hide a strategic cause (Blockbuster).",
+   "source": "Class 3 What is Strategy.pdf p.31-36",
+   "inferred": false
+  },
+  {
+   "id": "va-01",
+   "lesson": "value-capture",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A meal-kit startup's customers rate it 4.8/5 and say they would pay more. It sells kits at $10 that cost $11 to make and deliver; a grocery chain sells a similar kit for $9. Which statement is right?",
+   "choices": [
+    "It captures value today, because customers rate it 4.8/5 and would pay more than the $10 it charges",
+    "It may create value for customers but captures none: price is below cost, and a $9 rival caps how high it can price",
+    "It captures value through its rating, because a 4.8/5 score builds a brand that keeps customers buying at $10",
+    "Value captured grows as orders grow, because each additional kit sold at $10 adds to what the firm captures"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Willingness to pay above $10 is value created, not captured: price minus cost is -$1, so the firm captures none.",
+    "Right: willingness to pay may exceed $10, but price minus cost is -$1, and the $9 rival limits raising price.",
+    "A brand that keeps customers does not fix the margin: at $10 against a cost of $11, each kit loses money however loyal the buyer.",
+    "Each extra kit sold at $10 against a cost of $11 loses $1 more: volume makes the loss bigger."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "calculation"
+   ],
+   "source": "Class 1 Introduction to Strategy.pdf p.14-16",
+   "inferred": true
+  },
+  {
+   "id": "va-02",
+   "lesson": "value-capture",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "On's gross margin is 60.6% while Nike's is 42.7%, and Nike's revenue fell 9.8% on discounting (Hoka & On in-class assignment). What does this most directly tell you?",
+   "choices": [
+    "On earns more gross profit in dollars than Nike, because a margin of 60.6% against 42.7% means more profit overall",
+    "On captures more of the value it creates per sale: customers pay full price for it while the incumbent discounts",
+    "Nike's product costs are lower than On's, since a 42.7% margin shows it can afford to discount",
+    "Gross margin shows net profit, so On keeps 60.6% of each sale after all costs against Nike's 42.7%"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Margin is a ratio, not size: a higher percentage on a smaller business can still be fewer dollars.",
+    "Right: a higher gross margin with full-price selling means more value captured per unit.",
+    "Gross margin mixes price and cost; a margin lowered by discounting says nothing about lower product cost.",
+    "Gross margin is before marketing and admin costs; it is not net profit."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "COMM401 - Hoka & ON In-Class Assignment - 2.pdf p.4; p.11",
+   "inferred": false
+  },
+  {
+   "id": "va-03",
+   "lesson": "value-capture",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A firm adds 24-hour service, premium locations and highly trained staff. Revenue rises 20% and costs rise 25%. According to the Class 1 slides, what is the problem?",
+   "choices": [
+    "Nothing is wrong: revenue rose 20%, and revenue growth is how a successful strategy shows itself",
+    "It drove revenue up only by incurring even more cost; strategy needs revenue rising faster than costs, not just rising",
+    "Customers do not value 24-hour service and premium locations, so the extra features lifted costs without lifting revenue",
+    "The firm is growing too fast: a 20% rise in revenue is more than it can serve, so it should slow expansion until costs fall back"
+   ],
+   "answer": 1,
+   "feedback": [
+    "Revenue growth alone is not the test; the stem's costs rose 25%, so the wedge between revenue and cost shrank.",
+    "Right: 'we can always drive up revenues by incurring more costs'; the key is a strategy that drives revenue up faster than costs.",
+    "Revenue did rise 20%: the extra features did lift revenue, just more slowly than the 25% cost rise.",
+    "The problem is the ratio of revenue growth to cost growth, not the speed of growth; slowing down does not change that 25% exceeds 20%."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "misread",
+    "concept"
+   ],
+   "source": "Class 1 Introduction to Strategy.pdf p.16-17",
+   "inferred": false
+  },
+  {
+   "id": "va-04",
+   "lesson": "value-capture",
+   "area": "V",
+   "type": "mcq",
+   "level": 2,
+   "stem": "A boutique gym and a big chain both offer group classes. The boutique keeps 80% of members after a year; the chain keeps 45%. Exhibits show the boutique's coaches track each member's progress and members train in fixed small groups. What most likely keeps the boutique's customers?",
+   "choices": [
+    "Lower prices, because members stay where group classes cost them less than at the big chain",
+    "Switching costs and fit: personal progress records and a fixed group a member would lose by leaving",
+    "Its larger size, because a bigger network of classes and locations gives members more reasons to stay",
+    "Better equipment, because members tend to stay with the gym whose facilities they enjoy using most"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The stem gives no price advantage for the boutique; its exhibits point to progress records and fixed groups.",
+    "Right: what a member loses by leaving (records, relationships) is a switching cost the chain does not create.",
+    "The boutique is the smaller gym, and size is not what the exhibits point to.",
+    "No exhibit mentions equipment; the stated facts are progress tracking and fixed small groups."
+   ],
+   "cause": [
+    "misread",
+    "",
+    "misread",
+    "misread"
+   ],
+   "source": "Class 2 External Analysis.pdf p.8-11 (switching costs); Announcements.md, Final Exam Guidance",
+   "inferred": true
+  },
+  {
+   "id": "va-05",
+   "lesson": "value-capture",
+   "area": "V",
+   "type": "explain",
+   "level": 2,
+   "stem": "Explain in your own words the difference between value created and value captured, and what decides who gets the value.",
+   "concepts": [
+    {
+     "label": "Value created = willingness to pay minus cost",
+     "any": [
+      "willingness to pay",
+      "willing to pay",
+      "minus cost",
+      "created"
+     ]
+    },
+    {
+     "label": "Value captured by the firm = price minus cost (margin)",
+     "any": [
+      "price minus",
+      "margin",
+      "captured"
+     ]
+    },
+    {
+     "label": "Customers keep the rest; suppliers/channels with power take some",
+     "any": [
+      "customer",
+      "supplier",
+      "retailer",
+      "power"
+     ]
+    },
+    {
+     "label": "Rivals cap price: capture needs what rivals can't copy cheaply",
+     "any": [
+      "rival",
+      "competitor",
+      "copy",
+      "imitate",
+      "wider wedge"
+     ]
+    }
+   ],
+   "model": "Value created is the gap between what customers are willing to pay and what it costs to make and deliver the offer. The firm captures price minus cost; customers keep willingness to pay minus price; suppliers or channels with bargaining power can take part of the firm's share. How much the firm keeps depends on rivals: if they can offer the same thing as cheaply, price falls to cost. So a firm captures more when its offer rests on capabilities rivals can't copy without a cost penalty: a wider wedge than competitors.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Defines value created"
+    },
+    {
+     "pts": 1,
+     "text": "Defines value captured as margin"
+    },
+    {
+     "pts": 1,
+     "text": "Names who else takes value (customers, suppliers, channels)"
+    },
+    {
+     "pts": 1,
+     "text": "Links capture to what rivals cannot copy"
+    }
+   ],
+   "fullMark": "Uses the slides' wording 'wider wedge than competitors' and gives a case number (e.g. On's 60.6% gross margin).",
+   "source": "Class 1 Introduction to Strategy.pdf p.15-19",
+   "inferred": false
+  },
+  {
+   "id": "re-01",
+   "lesson": "recommend",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Which answer ending scores highest on a 'what should the firm do?' question, given the exam guidance?",
+   "choices": [
+    "'There are pros and cons and it depends on many factors, so the firm should weigh the trade-offs and watch how the market develops before it takes a position.'",
+    "'Launch the budget line nationally this year. Strongest objection: cannibalising the core line; answer: it targets new buyers. Assumes rivals hold prices.'",
+    "'Launch the budget line in two test regions by Q2. Strongest objection: cannibalising the core line; answer: the test regions have no core stores. Assumes rivals hold prices; if they cut over 10%, stop.'",
+    "'Do more research before deciding: commission a customer survey and a pricing study on the budget line, then return once the data is complete and the picture is clearer to everyone.'"
+   ],
+   "answer": 2,
+   "feedback": [
+    "No commitment: the guidance asks you to commit to a course of action.",
+    "Commits, names an objection and an assumption, but gives no evidence that would change the decision, and a national launch leaves no test of the objection.",
+    "Right: commit, strongest objection answered, assumption named, evidence that would change your mind.",
+    "Deferring is not committing; if you want data, make it part of a committed plan with a decision point."
+   ],
+   "cause": [
+    "concept",
+    "concept",
+    "",
+    "concept"
+   ],
+   "source": "Announcements.md, Final Exam Guidance",
+   "inferred": true
+  },
+  {
+   "id": "re-02",
+   "lesson": "recommend",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "You recommend that a regional airline drop its business-class cabin to compete on low fares. Which is the strongest objection to answer?",
+   "choices": [
+    "Crews who serve business class may need retraining and some may leave, so service quality on low-fare flights may dip at first",
+    "Business travellers bring a large share of profit, and losing them may cut profit more than the low-fare growth adds",
+    "The cabin branding and livery may need updating, because the new low-fare image will not match the old look of the fleet",
+    "Aircraft seating may need reconfiguring, because removing the cabin means refitting planes before low-fare service starts"
+   ],
+   "answer": 1,
+   "feedback": [
+    "A real issue but a transition cost; the strongest objection attacks the economics of the choice.",
+    "Right: it goes to the heart of the recommendation (profit mix), so answering it makes the case.",
+    "Real but a one-off cost: it does not threaten the logic of the recommendation.",
+    "A one-off implementation task: real, but it does not test whether the recommendation makes money."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Announcements.md, Final Exam Guidance; Class 10 You can't be good at everything.pdf",
+   "inferred": true
+  },
+  {
+   "id": "re-03",
+   "lesson": "recommend",
+   "area": "R",
+   "type": "mcq",
+   "level": 2,
+   "stem": "Your recommendation: 'Expand capacity for our High End product, because demand will keep growing 15% a year.' What is the assumption, and what evidence would change your mind?",
+   "choices": [
+    "Assumption: capacity can be added whenever it is needed. Evidence: the cost of capacity per unit rises sharply next round",
+    "Assumption: segment demand keeps growing about 15% and we hold share. Evidence: slower segment growth next round, or share falling below plan",
+    "Assumption: the High End product is better than its rivals' products. Evidence: a better customer survey result next round",
+    "Assumption: the High End price stays where it is today. Evidence: a fall in the segment's average price in the coming rounds"
+   ],
+   "answer": 1,
+   "feedback": [
+    "The recommendation rests on demand growth, not on capacity cost; this names a belief it does not depend on.",
+    "Right: name the belief the choice depends on and an observable signal that would reverse it.",
+    "Not tied to the reason given: the recommendation is justified by 15% growth, so the assumption must be about growth.",
+    "Price is not what the recommendation rests on; the reason given is demand growth of 15% a year."
+   ],
+   "cause": [
+    "concept",
+    "",
+    "concept",
+    "concept"
+   ],
+   "source": "Announcements.md, Final Exam Guidance; Capstone_User_Guide_v4.pdf p.7",
+   "inferred": true
+  },
+  {
+   "id": "re-04",
+   "lesson": "recommend",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "stem": "Harbor Coffee (fictional) runs 40 cafés in mid-size cities. Its sales per café are flat; a national chain is opening drive-throughs nearby with prices 15% lower. Harbor's gross margin is 62%; 70% of its customers are regulars who sit and work for over an hour. Options on the table: (a) match the chain's prices; (b) add drive-throughs; (c) lean into the 'third place': longer hours, workspace memberships, quiet zones.\n\nQuestion (10 points): Recommend one option. Answer the strongest objection, name the assumption your recommendation depends on, and say what evidence would change your mind.",
+   "concepts": [
+    {
+     "label": "Commits to one option clearly",
+     "any": [
+      "recommend",
+      "harbor should",
+      "option c",
+      "option (c)",
+      "third place"
+     ]
+    },
+    {
+     "label": "Uses case facts (62% margin, 70% regulars, 15% lower price)",
+     "any": [
+      "62",
+      "70%",
+      "regulars",
+      "15%"
+     ]
+    },
+    {
+     "label": "States and answers the strongest objection",
+     "any": [
+      "objection",
+      "critic",
+      "however",
+      "counter"
+     ]
+    },
+    {
+     "label": "Names the assumption",
+     "any": [
+      "assum",
+      "depends on"
+     ]
+    },
+    {
+     "label": "Names evidence that would change the decision",
+     "any": [
+      "would change",
+      "if we see",
+      "evidence",
+      "signal",
+      "if membership",
+      "if sales"
+     ]
+    },
+    {
+     "label": "Explains why the other options lose",
+     "any": [
+      "match",
+      "price war",
+      "drive-through",
+      "drive through",
+      "tradeoff"
+     ]
+    }
+   ],
+   "model": "Harbor should choose (c) and build the 'third place': workspace memberships, longer hours and quiet zones, piloted in 5 cafés this quarter. Its customers are mostly regulars who stay over an hour (70%), so its value is the space, not speed. Matching the chain's price would start a price war against a lower-cost rival and cut its 62% margin; drive-throughs would copy the chain's model, where the chain has scale. Strongest objection: memberships may not cover the cost of longer hours. Answer: the pilot measures exactly that before rollout. Assumption: regulars value space enough to pay for it. Evidence that would change my mind: if pilot cafés sign fewer than about 1 in 10 regulars to memberships, or if regular visits fall after the drive-throughs open, switch to protecting margin with fewer, better-located cafés.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Commits to one option with a concrete first step"
+    },
+    {
+     "pts": 2,
+     "text": "Reasons from case facts (regulars, margin, rival's price)"
+    },
+    {
+     "pts": 2,
+     "text": "States the strongest objection fairly and answers it"
+    },
+    {
+     "pts": 2,
+     "text": "Names the key assumption"
+    },
+    {
+     "pts": 2,
+     "text": "Names observable evidence that would change the decision"
+    }
+   ],
+   "fullMark": "Explains why the rejected options lose (tradeoff with the rival's scale model, price war) and gives a threshold for the evidence.",
+   "source": "Announcements.md, Final Exam Guidance; Class 1 Introduction to Strategy.pdf p.24-26",
+   "inferred": true
+  },
+  {
+   "id": "re-05",
+   "lesson": "recommend",
+   "area": "R",
+   "type": "explain",
+   "level": 2,
+   "stem": "Explain in your own words the four parts of a strong recommendation on this exam, and why each one earns marks.",
+   "concepts": [
+    {
+     "label": "Commit to one action",
+     "any": [
+      "commit",
+      "one action",
+      "choose",
+      "decide"
+     ]
+    },
+    {
+     "label": "Answer the strongest objection",
+     "any": [
+      "objection",
+      "against"
+     ]
+    },
+    {
+     "label": "Name the assumption",
+     "any": [
+      "assum"
+     ]
+    },
+    {
+     "label": "Evidence that would change your mind",
+     "any": [
+      "evidence",
+      "change my mind",
+      "change your mind",
+      "signal"
+     ]
+    }
+   ],
+   "model": "First, commit: one action, with who and when, because the exam tests judgment, not a list of options. Second, answer the strongest objection, which shows you weighed the alternatives and can defend the choice. Third, name the assumption the choice depends on, because every recommendation under uncertainty rests on a belief about demand, rivals or costs. Fourth, say what evidence would change your mind, which turns the assumption into something a manager can watch.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Commit"
+    },
+    {
+     "pts": 1,
+     "text": "Strongest objection"
+    },
+    {
+     "pts": 1,
+     "text": "Assumption"
+    },
+    {
+     "pts": 1,
+     "text": "Evidence that changes the decision"
+    }
+   ],
+   "fullMark": "Adds that the objection must be the strongest one, not an easy one, and that evidence should be observable with a threshold.",
+   "source": "Announcements.md, Final Exam Guidance",
+   "inferred": false
+  }
+ ]
+}

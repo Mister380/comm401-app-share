@@ -1,0 +1,958 @@
+{
+ "lessons": [],
+ "items": [
+  {
+   "id": "rt-f-1",
+   "lesson": "frame-decision",
+   "area": "F",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Announcements.md, Final Exam Guidance (2026-12-04) (framing the decision; cause vs signs); Class 7 Implementing Strategic Change eHarmony.pdf p.12-14 (reading financials: sign vs cause)",
+   "stem": "Brightline Dental is a chain of 22 clinics in Ontario owned by an investor group. Revenue per clinic fell in 2025. The CEO, Nia Hart, says patients are 'not hearing from us' and asks the board to approve a $2 million advertising campaign to bring in new patients. The board meets on 20 February and will not meet again until June. The chief dentist, Omar Reyes, says the slide began when senior dentists left for a rival group that offers a higher share of fees. Their replacements are mostly new graduates, and patients now see a different dentist at nearly every visit. Brightline pays dentists a percentage of the fees they bill.\n\nFigures (per clinic, 2024 | 2025): total visits 9,000 | 8,100; revenue per visit $150 | $152; visits by first-time patients 1,900 | 1,850; share of existing patients who return within 12 months 68% | 52%; dentist turnover 8% | 27%; chair utilisation 78% | 71%.\n\n(a) State the decision to be made, by whom and by when. (b) Show how much of the change in revenue per clinic comes from the number of visits and how much from revenue per visit. (c) Separate the underlying cause of the trouble from the signs of it, and judge whether the $2 million campaign addresses the cause. Show your work. (10 points)",
+   "concepts": [
+    {
+     "label": "decision, who, when",
+     "any": [
+      "board",
+      "20 february",
+      "approve",
+      "reject",
+      "redirect",
+      "campaign"
+     ]
+    },
+    {
+     "label": "decomposition",
+     "any": [
+      "135,000",
+      "16,200",
+      "118,800",
+      "volume",
+      "price"
+     ]
+    },
+    {
+     "label": "existing patients vs first-time",
+     "any": [
+      "850",
+      "existing",
+      "returning",
+      "first-time",
+      "recall"
+     ]
+    },
+    {
+     "label": "cause",
+     "any": [
+      "dentist",
+      "turnover",
+      "continuity",
+      "return",
+      "retention"
+     ]
+    },
+    {
+     "label": "signs",
+     "any": [
+      "utilisation",
+      "utilization",
+      "revenue",
+      "sign"
+     ]
+    }
+   ],
+   "model": "The decision: on 20 February the board must approve, reject or redirect Hart's $2M campaign. Revenue per clinic fell from $1,350,000 (9,000 x $150) to $1,231,200 (8,100 x $152), down $118,800 (8.8%). Visits: -900 x $150 = -$135,000. Revenue per visit: +$2 x 8,100 = +$16,200. So this is a volume problem. Of the 900 lost visits, 850 come from existing patients (7,100 to 6,250) and only 50 from first-time patients. The cause is lost continuity: dentist turnover rose from 8% to 27% and the return rate fell from 68% to 52%. Revenue and utilisation are signs. The campaign targets first-time patients, who barely moved, so it spends $2M on about 6% of the problem. Redirect the money to retaining dentists and assigning patients to one dentist.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Frames the decision: approve, reject or redirect the $2M campaign; the board decides; by 20 February."
+    },
+    {
+     "pts": 3,
+     "text": "Decomposition correct: volume -$135,000, revenue per visit +$16,200, net -$118,800 (-8.8%); it is a volume problem."
+    },
+    {
+     "pts": 2,
+     "text": "Locates the lost visits in the figures: 850 of 900 come from existing patients (7,100 to 6,250), only 50 from first-time patients."
+    },
+    {
+     "pts": 2,
+     "text": "Names the cause (dentist turnover causing lost continuity and a falling return rate) and labels revenue and utilisation as signs."
+    },
+    {
+     "pts": 1,
+     "text": "Judges that the campaign targets the wrong group and proposes a retention alternative."
+    }
+   ],
+   "fullMark": "A full-mark answer shows that 850 of the 900 lost visits are existing patients and uses that number to reject the campaign, rather than just saying turnover is the cause."
+  },
+  {
+   "id": "rt-f-2",
+   "lesson": "root-cause-5whys",
+   "area": "F",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.17 (5 Whys: from a sign to the cause); Announcements.md, Final Exam Guidance (2026-12-04)",
+   "stem": "Kestrel Learning runs an online marketplace where adult students book one-to-one language lessons with freelance tutors. In 2025 it doubled marketing spend to $8 million and grew students from 25,000 to 40,000. Revenue rose, but one in five new students now cancels within a month. The CFO, Priya Shah, wants another $3 million of marketing in 2026 because 'churn is a quality-of-student problem: we need to attract better students'. The head of operations, Ben Cho, says students leave because they cannot find a time slot with a tutor. Tutors are freelancers who set their own hours. Recruiting and vetting one new tutor costs $400. Management must send its 2026 budget to the board by 1 March.\n\nFigures (2024 | 2025): students 25,000 | 40,000; active tutors 1,500 | 1,600; students who book a lesson within 7 days of joining 81% | 54%; first-month cancellation 12% | 21%; marketing spend $4.0M | $8.0M.\n\nChoose a method of your own to get from the sign of trouble to its cause. State the cause, test Shah's explanation against the figures, and say what the 2026 budget should do. Show your work, including how many tutors are needed to restore the 2024 tutors-per-student ratio and what that costs. (10 points)",
+   "concepts": [
+    {
+     "label": "causal chain",
+     "any": [
+      "why",
+      "slot",
+      "book",
+      "supply",
+      "tutor",
+      "chain"
+     ]
+    },
+    {
+     "label": "ratio",
+     "any": [
+      "6.0",
+      "6 per 100",
+      "16.7",
+      "25 students",
+      "per tutor",
+      "ratio"
+     ]
+    },
+    {
+     "label": "tutors needed",
+     "any": [
+      "2,400",
+      "800",
+      "320,000"
+     ]
+    },
+    {
+     "label": "tests CFO story",
+     "any": [
+      "quality",
+      "book within 7 days",
+      "54%",
+      "acquisition"
+     ]
+    },
+    {
+     "label": "budget decision",
+     "any": [
+      "recruit",
+      "hold",
+      "marketing",
+      "sequence"
+     ]
+    }
+   ],
+   "model": "Cause: tutor supply did not grow with students, so new students cannot book. Chain: cancellations rose 12% to 21% because bookings within 7 days fell 81% to 54%, because students per tutor rose from 25,000/1,500 = 16.7 to 40,000/1,600 = 25 (tutors per 100 students 6.0 to 4.0). Students grew 60% and tutors 6.7%. Shah's story is not supported: the problem appears at booking, after the sign-up. More marketing adds students into the same shortage. To restore 6 tutors per 100 at 40,000 students needs 2,400 tutors, so +800 x $400 = $320,000. Budget: fund tutor recruiting first, and hold the $3M of marketing until 7-day booking recovers.",
+   "rubric": [
+    {
+     "pts": 3,
+     "text": "Traces a causal chain of at least three links with figures (cancellation, then booking rate, then tutor shortage, then growth mismatch) rather than stopping at churn."
+    },
+    {
+     "pts": 3,
+     "text": "Calculates the ratio (6.0 to 4.0 per 100, or 16.7 to 25 students per tutor), the 2,400 tutors needed, +800, and $320,000."
+    },
+    {
+     "pts": 2,
+     "text": "Tests Shah's quality-of-student explanation against the figures and says why the evidence points to supply (problem shows at booking, after sign-up)."
+    },
+    {
+     "pts": 2,
+     "text": "Budget follows from the cause: recruit tutors first and hold or gate the $3M marketing on booking recovery."
+    }
+   ],
+   "fullMark": "A full-mark answer notes that 60% student growth against 7% tutor growth explains why the doubled marketing spend made churn worse, and sequences the budget on that."
+  },
+  {
+   "id": "rt-e-1",
+   "lesson": "five-forces",
+   "area": "E",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 2 External Analysis.pdf p.8-17 (Five Forces)",
+   "stem": "Northgate Modular builds prefabricated classrooms in a factory and ships them to school sites. Its board must decide by 30 April whether to spend $18 million on a second plant. Four provincial school boards buy 71% of the industry's output through sealed tenders. They can also choose conventional on-site construction. Steel framing is 35% of a modular builder's cost. Two mills supply 85% of the region's steel, and one has announced an 8% price rise from 1 January. Five firms compete, and the industry's plants run at 62% utilisation. Three entrants appeared in the last three years, each leasing a small plant. Northgate has a 20% share.\n\nFigures per square metre: average winning modular price $2,700; operating cost $2,592 (margin 4.0%); conventional construction $3,100.\n\nFive Forces judges how profitable an industry can be from the bargaining power of buyers and of suppliers, the threat of new entrants, the threat of substitutes and the intensity of rivalry. Use it to judge whether this industry will support a second plant. Show what the steel increase does to a typical firm's margin if it cannot pass the increase on, and judge whether it can. (10 points)",
+   "concepts": [
+    {
+     "label": "margin calc",
+     "any": [
+      "907",
+      "72.6",
+      "1.3",
+      "35.4",
+      "margin"
+     ]
+    },
+    {
+     "label": "buyer power",
+     "any": [
+      "71%",
+      "tender",
+      "four",
+      "boards",
+      "buyer"
+     ]
+    },
+    {
+     "label": "supplier power",
+     "any": [
+      "85%",
+      "two mills",
+      "steel",
+      "supplier"
+     ]
+    },
+    {
+     "label": "rivalry/entry",
+     "any": [
+      "62%",
+      "idle",
+      "capacity",
+      "entrant",
+      "leas"
+     ]
+    },
+    {
+     "label": "substitute headroom",
+     "any": [
+      "3,100",
+      "400",
+      "conventional",
+      "substitute"
+     ]
+    }
+   ],
+   "model": "No: the industry will not support a second plant now. Steel is 35% x $2,592 = $907.2 per m2; +8% = $72.6, so cost rises to $2,664.6 and margin falls from 4.0% to $35.4/$2,700 = 1.3%. Passing it on is only partly possible. The substitute leaves $400 of headroom ($3,100 vs $2,700), but four boards buying 71% by tender, 38% idle capacity and easy leased-plant entry mean rivals will undercut. Buyers, suppliers (two mills, 85%) and rivalry are strong; only substitutes are weak. A second plant adds more idle capacity to a 1.3%-margin industry. Defer it and secure a steel contract first.",
+   "rubric": [
+    {
+     "pts": 3,
+     "text": "Margin calculation correct: steel $907.2 per m2, +$72.6, margin about 1.3% (from 4.0%)."
+    },
+    {
+     "pts": 2,
+     "text": "Buyer and supplier power read from the figures (four boards 71% by tender; two mills 85% of steel), not asserted."
+    },
+    {
+     "pts": 2,
+     "text": "Pass-through judged using the $400 substitute headroom against buyer concentration, idle capacity and rivals' ability to undercut."
+    },
+    {
+     "pts": 1,
+     "text": "Entry and rivalry evidence used (62% utilisation, three leased-plant entrants)."
+    },
+    {
+     "pts": 2,
+     "text": "Conclusion on the $18M plant follows from the forces, with a next step."
+    }
+   ],
+   "fullMark": "A full-mark answer sees that the $400 substitute headroom exists but that tender buying and idle capacity stop Northgate from capturing it."
+  },
+  {
+   "id": "rt-e-2",
+   "lesson": "competitor",
+   "area": "E",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 2 External Analysis.pdf p.18-19 (competitor analysis); Class 6 Competitive Dynamics.pdf p.29-42",
+   "stem": "LedgerLeaf sells cloud bookkeeping software to small firms in Canada. Its CEO, Mia Tran, wants to cut list prices 15% to take share from OmniBooks, the market leader. OmniBooks's CEO has said publicly that it 'will never cede a point of share', and in 2022 it matched a rival's 10% price cut within a month. A third firm, TinyTally, sells only to sole proprietors, a segment where OmniBooks is weak. Tran must decide at the 15 June board meeting whether to cut, hold or move in another way. The market is $2.0 billion.\n\nFigures: LedgerLeaf revenue $200M, operating margin 9%, variable cost 30% of revenue, cash $40M. OmniBooks revenue $900M, operating margin 22%, variable cost 25% of revenue, cash $400M. TinyTally revenue $30M, growing 80% a year, cash $6M.\n\nChoose the framework that fits and use it to predict how OmniBooks will respond to a cut. Then judge Tran's proposal. Show your work: the volume increase LedgerLeaf needs after the cut just to keep its contribution (revenue less variable cost), and LedgerLeaf's operating profit if OmniBooks matches and volumes do not change. (10 points)",
+   "concepts": [
+    {
+     "label": "competitor lens",
+     "any": [
+      "goal",
+      "assumption",
+      "capabilit",
+      "rival",
+      "response",
+      "competitor"
+     ]
+    },
+    {
+     "label": "omnibooks response",
+     "any": [
+      "match",
+      "45%",
+      "never cede",
+      "2022",
+      "400"
+     ]
+    },
+    {
+     "label": "volume needed",
+     "any": [
+      "27.3",
+      "0.70",
+      "0.55",
+      "1.27"
+     ]
+    },
+    {
+     "label": "matched outcome",
+     "any": [
+      "-12",
+      "12m",
+      "18m",
+      "30m"
+     ]
+    },
+    {
+     "label": "alternative",
+     "any": [
+      "tinytally",
+      "sole proprietor",
+      "segment",
+      "hold"
+     ]
+    }
+   ],
+   "model": "Don't cut across the board. A competitor view fits: OmniBooks's goal is defending its 45% share, its record is matching within a month, and it can afford to (matching leaves it about $63M profit, with $400M cash). LedgerLeaf's contribution is 70% of revenue ($140M). After a 15% cut it earns 55 cents per old revenue dollar (0.85 - 0.30), so it needs 0.70/0.55 = +27.3% volume to stand still. If OmniBooks matches and volume is flat, revenue falls $30M, so profit goes from +$18M to -$12M against $40M cash. LedgerLeaf would lose a price war. Hold list price and test a move OmniBooks is weak against, such as sole proprietors, noting TinyTally's thin $6M cash.",
+   "rubric": [
+    {
+     "pts": 3,
+     "text": "Applies a competitor lens to OmniBooks specifically: stated goal, 2022 matching record, capability to match ($400M cash, 22% margin)."
+    },
+    {
+     "pts": 2,
+     "text": "Volume needed correct: 0.70/0.55, about +27.3%."
+    },
+    {
+     "pts": 2,
+     "text": "Matched-cut outcome correct: profit falls $30M, from +$18M to -$12M, against $40M cash."
+    },
+    {
+     "pts": 1,
+     "text": "Concludes the cut cannot win the price war because the rival can match and LedgerLeaf is weaker."
+    },
+    {
+     "pts": 2,
+     "text": "Offers an alternative move that fits the rivals (hold, or a segment OmniBooks is weak in) and notes a limit, such as TinyTally."
+    }
+   ],
+   "fullMark": "A full-mark answer connects the arithmetic to OmniBooks's own stated goal and cash, so the matching response is predicted rather than assumed."
+  },
+  {
+   "id": "rt-i-1",
+   "lesson": "vrio",
+   "area": "I",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.6-16 (VRIO)",
+   "stem": "Halden Dairy makes yogurt and sells it to 1,100 supermarkets in Quebec and Ontario. Its board will decide by 30 June how to spend a $3 million capability budget, and management lists three 'strengths'. First, food-safety certification: all nine regional rivals hold it, and without it Halden could not ship; it costs $2.0 million a year. Second, Strain K, a live culture developed over 15 years. In blind tests 62% prefer Halden's yogurt, 24% prefer the nearest rival and 14% have no preference. Two rivals tried to copy it and failed. The recipe knowledge sits with one scientist who retires in 18 months and has written nothing down. Third, next-day delivery to stores: five of the nine rivals offer it, and any firm can hire carriers that do it.\n\nFigures: Halden sells 14 million tubs a year at $2.10; the rival average price is $1.80; unit cost is $1.20 for Halden and rivals alike; the Strain K programme costs $1.5M a year.\n\nVRIO asks whether a resource is Valuable, Rare, Costly to imitate, and exploited by the Organization. For each of the three, say whether it is a source of lasting advantage, a temporary advantage, or only something Halden must have to stay in the game. Show what the taste premium is worth, and say where the $3 million should go. (10 points)",
+   "concepts": [
+    {
+     "label": "certification must-have",
+     "any": [
+      "certification",
+      "all nine",
+      "must",
+      "parity",
+      "necessary"
+     ]
+    },
+    {
+     "label": "delivery parity",
+     "any": [
+      "five of nine",
+      "carriers",
+      "parity",
+      "imitat"
+     ]
+    },
+    {
+     "label": "strain k VRIO",
+     "any": [
+      "rare",
+      "imitat",
+      "failed",
+      "62%",
+      "valuable"
+     ]
+    },
+    {
+     "label": "organization gap",
+     "any": [
+      "one scientist",
+      "undocumented",
+      "retire",
+      "organiz",
+      "organis"
+     ]
+    },
+    {
+     "label": "premium",
+     "any": [
+      "0.30",
+      "4.2",
+      "2.7",
+      "14 million"
+     ]
+    }
+   ],
+   "model": "Certification is necessary to compete, not an advantage: all nine rivals hold it. Delivery is parity: five of nine match it and carriers can be hired. Strain K is valuable (62% vs 24% preference), rare and costly to imitate (two rivals failed), so it is a lasting advantage if Halden is organised to exploit it, and it is not yet: the knowledge sits with one undocumented, retiring scientist. Premium: $0.30 x 14M = $4.2M a year (margin $0.90 vs $0.60 a tub), against a $1.5M programme, so $2.7M net. Put the $3M into securing Strain K: document the method, bank the culture, train successors. Spending on certification or delivery protects nothing rivals lack.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Certification classed as a must-have or parity, with the 'all nine rivals hold it' evidence."
+    },
+    {
+     "pts": 1,
+     "text": "Delivery classed as parity or temporary, using five of nine and purchasable carriers."
+    },
+    {
+     "pts": 2,
+     "text": "Strain K assessed on Valuable, Rare and Costly to imitate with the case evidence (62% vs 24%, two failed copies)."
+    },
+    {
+     "pts": 2,
+     "text": "Spots the Organization gap: the knowledge is with one retiring, undocumented scientist, so the advantage is not secure."
+    },
+    {
+     "pts": 1,
+     "text": "Premium calculated correctly: $0.30 x 14M = $4.2M a year, about $2.7M net of the programme."
+    },
+    {
+     "pts": 2,
+     "text": "Allocation of the $3M follows from the analysis (secure Strain K, not the parity items)."
+    }
+   ],
+   "fullMark": "A full-mark answer sees that the best resource is also the one most at risk, and directs the whole budget to the Organization gap."
+  },
+  {
+   "id": "rt-i-2",
+   "lesson": "cost-diff",
+   "area": "I",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 4 Internal Analysis_ Cost and Differentiation Strategies.pdf p.26-33 (cost leadership, differentiation, fit)",
+   "stem": "Summit Print is a Calgary commercial printer producing brochures and catalogues for mid-size firms. It runs four plants with mixed equipment and promises 'good quality at a fair price'. QuickPress runs one highly automated plant, takes standard formats only and delivers in five days. Atelier prints short runs on specialty paper with design help and a two-day turnaround. Summit's CEO, Greg Adams, will ask the board on 10 November to approve one of two $12 million projects. Option A is an automation upgrade that cuts Summit's cost by $0.012 per page. Option B is a design studio that would add $0.010 per page to cost; a pilot found that 12 of 40 customers would pay $0.115 per page for it.\n\nFigures per page (Summit | QuickPress | Atelier): price $0.090 | $0.062 | $0.140; unit cost $0.075 | $0.045 | $0.095; market share 2023 38% | 20% | 12%; market share 2025 31% | 29% | 13%.\n\nUsing whichever framework you judge best, assess Summit's position and decide which option fits. Show each firm's margin as a percentage of price, and Summit's profit per page at QuickPress's price before and after Option A. (10 points)",
+   "concepts": [
+    {
+     "label": "margins",
+     "any": [
+      "16.7",
+      "27.4",
+      "32.1",
+      "margin"
+     ]
+    },
+    {
+     "label": "stuck in the middle",
+     "any": [
+      "middle",
+      "neither",
+      "stuck",
+      "mixed"
+     ]
+    },
+    {
+     "label": "price test",
+     "any": [
+      "-0.013",
+      "0.013",
+      "-0.001",
+      "0.063"
+     ]
+    },
+    {
+     "label": "cost gap",
+     "any": [
+      "0.045",
+      "0.018",
+      "can cut",
+      "0.050"
+     ]
+    },
+    {
+     "label": "differentiation choice",
+     "any": [
+      "design",
+      "12 of 40",
+      "30%",
+      "option b"
+     ]
+    }
+   ],
+   "model": "Summit is stuck in the middle. Margins on price: Summit 0.015/0.090 = 16.7%, QuickPress 0.017/0.062 = 27.4%, Atelier 0.045/0.140 = 32.1%. Summit lost 7 points of share while QuickPress gained 9. At QuickPress's price Summit loses $0.075 - $0.062 = $0.013 a page; after Option A (cost $0.063) it still loses $0.001, while QuickPress at a $0.045 cost can cut to $0.050 and stay profitable. Automation cannot win a cost fight against a specialist. Choose Option B: the pilot shows 30% will pay $0.115 on a $0.085 cost ($0.030 margin). It will not rescue everyone, so Summit must accept shrinking to the customers it can serve with design.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Margins as % of price correct for all three firms (16.7%, 27.4%, 32.1%)."
+    },
+    {
+     "pts": 2,
+     "text": "Diagnoses Summit as stuck in the middle (neither cost leader nor differentiated), supported by margins and share trends."
+    },
+    {
+     "pts": 2,
+     "text": "Price test correct: -$0.013 per page now and -$0.001 after Option A."
+    },
+    {
+     "pts": 2,
+     "text": "Rejects Option A with the reason that QuickPress's cost advantage persists and it can cut price further."
+    },
+    {
+     "pts": 2,
+     "text": "Chooses Option B with pilot evidence (12 of 40 pay $0.115) and names the trade-off or limit of the 30% result."
+    }
+   ],
+   "fullMark": "A full-mark answer shows that even a successful automation project leaves Summit above QuickPress's price, so Option A cannot reach the position it aims at."
+  },
+  {
+   "id": "rt-v-1",
+   "lesson": "value-stick",
+   "area": "V",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 11 Blue Ocean Strategy Trader Joe's.pdf p.27-32 (value stick)",
+   "stem": "Aldergate Telehealth connects patients with physicians for 15-minute video visits. A patient pays $60 a visit. Surveys show the most the average patient would pay for an Aldergate visit is $90. Aldergate's total cost per visit is $48 (including $38 paid to the physician), and the physicians and other suppliers together would accept $30 for what they provide. NowDoc, a rival, charges $52 and has 9% national share; its slower service means patients would pay at most $75 for a NowDoc visit. Aldergate guarantees a wait under ten minutes. In a test city, Aldergate raised its price to $68 and visits fell 22%. The CEO must decide by 1 March whether to roll the $68 price out nationally.\n\nThe value stick: value created is customers' willingness to pay minus suppliers' opportunity cost. Customers capture willingness to pay minus price; the firm captures price minus cost; suppliers capture cost minus their opportunity cost.\n\n(a) Show how much value is created per visit at $60 and who captures it. (b) Judge the proposal to charge $68, using the test result and NowDoc's figures. Show your work. (10 points)",
+   "concepts": [
+    {
+     "label": "value split",
+     "any": [
+      "60",
+      "30",
+      "12",
+      "18",
+      "stick"
+     ]
+    },
+    {
+     "label": "pilot profit",
+     "any": [
+      "1,560",
+      "1,200",
+      "15.6",
+      "30%",
+      "+30"
+     ]
+    },
+    {
+     "label": "nowdoc surplus",
+     "any": [
+      "23",
+      "67",
+      "75",
+      "52",
+      "switch"
+     ]
+    },
+    {
+     "label": "retention",
+     "any": [
+      "surplus",
+      "retain",
+      "customers",
+      "keep",
+      "wait"
+     ]
+    }
+   ],
+   "model": "(a) Value created = $90 - $30 = $60. Customers capture $90 - $60 = $30, Aldergate $60 - $48 = $12, suppliers $48 - $30 = $18. Total $60. (b) At $68 the customer keeps $22. NowDoc offers $75 - $52 = $23, so any price above $67 makes NowDoc the better deal. $68 is just past the switching point, which fits the 22% drop. Profit per 100 old visits: 78 x $20 = $1,560 vs 100 x $12 = $1,200, up 30%, so the rise pays in the short run. But the visits lost are the ones NowDoc keeps. Don't roll out $68. Test about $64-66 (customer surplus $24-26, still above NowDoc's $23) and spend on the wait guarantee.",
+   "rubric": [
+    {
+     "pts": 3,
+     "text": "Value split correct: created $60; customers $30, Aldergate $12, suppliers $18."
+    },
+    {
+     "pts": 2,
+     "text": "Pilot profit comparison correct: $1,560 vs $1,200 per 100 old visits (+30%)."
+    },
+    {
+     "pts": 2,
+     "text": "Uses NowDoc's customer surplus ($23) to find the switching point at about $67 and links it to the 22% fall."
+    },
+    {
+     "pts": 2,
+     "text": "Judgement: recommends against $68 national roll-out or a smaller tested rise, and explains the short-run gain vs retention."
+    },
+    {
+     "pts": 1,
+     "text": "Notes that value is lost when customers leave or that the wait guarantee is what retains customers."
+    }
+   ],
+   "fullMark": "A full-mark answer sees that the price rise raises profit yet pushes customer surplus below the rival's, so it ties the pilot's 22% loss to the $67 switching point."
+  },
+  {
+   "id": "rt-v-2",
+   "lesson": "business-model",
+   "area": "V",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 3 What is Strategy.pdf p.4, p.26-27 (business model and the wedge); Class 1 Introduction to Strategy.pdf p.14-19",
+   "stem": "Quillfeather Studios sells an app that teaches adults piano. It has 50,000 subscribers paying $12 a month; gross margin is 70% of revenue, and acquiring a subscriber costs $60 in marketing. Monthly churn is 6%. A rival offers a free tier. The CEO, Lena Park, has $2 million to commit by the end of Q1 and is choosing between two projects. Project A is a larger content library, which management estimates would cut churn from 6% to 5%. Project B is a network of live tutors. In a pilot, 300 subscribers took a $40 tutor tier with a variable cost of $26 a month, and their monthly churn was 3.5%. The 300 were volunteers who had written to support asking for tutoring.\n\nFigures: price $12 a month; gross margin 70%; acquisition cost $60; churn 6% (pilot tier: price $40, variable cost $26, churn 3.5%; Project A churn 5%). Lifetime value (LTV) = monthly gross margin per subscriber divided by monthly churn.\n\nChoose the lens you think best fits the choice (lifetime value against acquisition cost, or another) and use it to compare the two projects. Show the LTV and the LTV-to-acquisition-cost ratio for the current business and for each project, and say how far the pilot can be trusted. (10 points)",
+   "concepts": [
+    {
+     "label": "current LTV",
+     "any": [
+      "8.40",
+      "140",
+      "2.3",
+      "16.7"
+     ]
+    },
+    {
+     "label": "project A",
+     "any": [
+      "168",
+      "5%",
+      "28",
+      "1.4"
+     ]
+    },
+    {
+     "label": "project B",
+     "any": [
+      "400",
+      "6.7",
+      "14",
+      "28.6",
+      "3.5%"
+     ]
+    },
+    {
+     "label": "pilot bias",
+     "any": [
+      "volunteer",
+      "selection",
+      "300",
+      "biased",
+      "random"
+     ]
+    },
+    {
+     "label": "choice",
+     "any": [
+      "tutor",
+      "staged",
+      "test",
+      "recommend"
+     ]
+    }
+   ],
+   "model": "Current: margin $12 x 70% = $8.40; lifetime 1/0.06 = 16.7 months; LTV $140; LTV/CAC 140/60 = 2.3. Project A: churn 5% gives LTV 8.40/0.05 = $168 (2.8), +$28 per subscriber; across 50,000 subscribers that is $1.4M, less than the $2M cost. Project B: margin $40 - $26 = $14; lifetime 1/0.035 = 28.6 months; LTV $400 (6.7). The pilot cannot be trusted at face value: 300 volunteers who asked for tutoring are keen customers, so churn will be higher in the base. Even at 5% churn, B's LTV is $14/0.05 = $280, above A's $168. Choose B, but stage it with a randomly invited group before spending the full $2M.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Current LTV correct ($8.40 margin, $140, LTV/CAC 2.3)."
+    },
+    {
+     "pts": 2,
+     "text": "Project A: LTV $168 (+$28 per subscriber) and the comparison of the roughly $1.4M gain with the $2M cost."
+    },
+    {
+     "pts": 2,
+     "text": "Project B: margin $14, LTV $400, ratio 6.7."
+    },
+    {
+     "pts": 2,
+     "text": "Pilot reliability: names self-selection (volunteers, n = 300) and stress-tests B with a worse churn rate (e.g. 5% gives $280)."
+    },
+    {
+     "pts": 2,
+     "text": "Recommendation is committed and staged, with a lens choice that fits."
+    }
+   ],
+   "fullMark": "A full-mark answer stress-tests the pilot rather than just naming the bias, showing B still beats A even at a pessimistic churn rate."
+  },
+  {
+   "id": "rt-p-1",
+   "lesson": "diversification-value",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.5-9 (value of businesses inside the firm; allocation)",
+   "stem": "Lakeshore Hospitality owns three businesses in Muskoka: a conference hotel, a ski lodge and a wellness spa. The owners have $8 million to invest and a 10% cost of capital, and will decide at their 1 October meeting. The spa is 96% full and turns guests away at weekends; its market is growing 14% a year, but Lakeshore's share is 0.4 times that of the largest spa rival. The conference hotel leads its flat market (share 1.4 times its nearest rival). The ski lodge faces milder winters and a market growing 1%. Two proposals: add 40% capacity to the spa for $8 million (new revenue would earn a 15% operating margin), or refurbish the conference hotel for $8 million, which management expects to add $0.9 million of operating profit a year.\n\nFigures ($M, latest year): conference hotel revenue 60, operating profit 7.5, capital employed 60, market growth 2%, relative share 1.4; ski lodge revenue 45, operating profit 2.25, capital 30, growth 1%, relative share 0.6; spa revenue 18, operating profit 2.7, capital 13.5, growth 14%, relative share 0.4.\n\nChoose the lens that fits (for example growth and share, or return on capital) and judge which segments are worth being in and where the $8 million should go. Show the return on each segment and on each proposal. Name one risk of your choice. (10 points)",
+   "concepts": [
+    {
+     "label": "segment returns",
+     "any": [
+      "12.5",
+      "20",
+      "7.5",
+      "return on capital"
+     ]
+    },
+    {
+     "label": "incremental returns",
+     "any": [
+      "13.5",
+      "11.25",
+      "1.08",
+      "7.2"
+     ]
+    },
+    {
+     "label": "market evidence",
+     "any": [
+      "14%",
+      "96%",
+      "growth",
+      "capacity",
+      "relative share"
+     ]
+    },
+    {
+     "label": "ski decision",
+     "any": [
+      "ski",
+      "cost of capital",
+      "10%",
+      "sell",
+      "harvest"
+     ]
+    },
+    {
+     "label": "risk",
+     "any": [
+      "0.4",
+      "low share",
+      "margin",
+      "risk"
+     ]
+    }
+   ],
+   "model": "Put the $8M into the spa. Lens: return on capital against the 10% cost of capital, because this is a choice of where new money earns most; growth and share then explain which return will hold. Return on capital: conference 7.5/60 = 12.5%, spa 2.7/13.5 = 20%, ski 2.25/30 = 7.5%, below the 10% cost of capital. New money: the spa expansion adds 40% x $18M = $7.2M revenue x 15% = $1.08M, or 13.5% on $8M; the refurbishment earns $0.9M/$8M = 11.25%. Both clear 10%, but the spa is the only growing market (14%) and is capacity-limited (96% full). The conference hotel leads a flat market: run it for cash. The ski lodge earns less than its cost of capital in a 1% market: harvest or sell, and fund nothing. Risk: new capital earns 13.5%, well below the spa's 20% today, because $8M buys only 40% more capacity; with a 0.4 share, the spa may not fill it.",
+   "rubric": [
+    {
+     "pts": 1,
+     "text": "Lens chosen with a reason that fits a capital-allocation choice (naming it alone earns 0)."
+    },
+    {
+     "pts": 2,
+     "text": "Segment returns 12.5%, 20%, 7.5%, with the ski lodge below 10%."
+    },
+    {
+     "pts": 2,
+     "text": "Proposal returns 13.5% and 11.25%."
+    },
+    {
+     "pts": 2,
+     "text": "Puts the $8M where the student's own returns are highest above 10%. A choice that contradicts the student's own returns earns 0 unless the student gives a stated risk with a number."
+    },
+    {
+     "pts": 1,
+     "text": "Links market evidence to the choice (growth and turn-away for the spa); listing facts alone earns 0."
+    },
+    {
+     "pts": 1,
+     "text": "Ski lodge decision tied to 7.5% < 10%."
+    },
+    {
+     "pts": 1,
+     "text": "A correct risk (e.g. 13.5% on new capital < 20% today; 0.4 share)."
+    }
+   ],
+   "fullMark": "A full-mark answer separates the average return on each segment from the incremental return on the new money, and uses market growth and capacity to explain why the spa gets the funds despite a small gap in return."
+  },
+  {
+   "id": "rt-p-2",
+   "lesson": "vertical-integration",
+   "area": "P",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 9 Diversification & Vertical Integration.pdf p.7, p.22 (make or buy; alternatives to integration)",
+   "stem": "Orchard Juice sells bottled juice in Atlantic Canada and uses 30 million glass bottles a year, bought from GlassCo at $0.42 each. Juice sales are falling 5% a year. Bottles are standard, and two other regional glassmakers could supply Orchard. The board will decide on 15 September between three options. Option 1: keep buying at $0.42. Option 2: sign a five-year contract with GlassCo at a fixed $0.38 per bottle, with no minimum volume. Option 3: build Orchard's own bottle plant for $9 million, with a variable cost of $0.26 a bottle, cash fixed costs of $2.4 million a year and capacity of 40 million bottles.\n\nVertical integration means owning a step of the supply chain instead of buying it. It pays only if the saving beats the cost and risk of owning that step, and a contract can capture part of the saving without the capital.\n\nShow the annual bottle cost of each option at 30 million bottles, the volume below which Option 3 costs more than Option 2, and when falling sales will bring Orchard to that volume. Then recommend an option. (10 points)",
+   "concepts": [
+    {
+     "label": "annual costs",
+     "any": [
+      "12.6",
+      "11.4",
+      "10.2"
+     ]
+    },
+    {
+     "label": "breakeven",
+     "any": [
+      "20 million",
+      "20m",
+      "15 million",
+      "0.12",
+      "2.4"
+     ]
+    },
+    {
+     "label": "decline",
+     "any": [
+      "0.95",
+      "year 8",
+      "19.9",
+      "8 years",
+      "falling"
+     ]
+    },
+    {
+     "label": "payback",
+     "any": [
+      "3.75",
+      "7.5",
+      "1.2",
+      "9 million"
+     ]
+    },
+    {
+     "label": "judgement",
+     "any": [
+      "contract",
+      "standard",
+      "hold-up",
+      "capital",
+      "risk"
+     ]
+    }
+   ],
+   "model": "Choose the contract (Option 2). Annual cost at 30M bottles: Option 1 $0.42 x 30M = $12.6M; Option 2 $0.38 x 30M = $11.4M; Option 3 $0.26 x 30M + $2.4M = $10.2M. Option 3 saves only $1.2M a year over the contract, a 7.5-year payback on $9M. It costs more than the contract below V where 0.26V + 2.4 = 0.38V, so V = 20M bottles (15M against Option 1). Sales fall 5% a year: 30 x 0.95^8 = 19.9M, so volume crosses 20M in about year 8, and the savings along the way sum to only about $5M against $9M of capital. The bottle is standard with other suppliers available, so there is no hold-up risk that integration solves.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Annual costs correct: $12.6M, $11.4M, $10.2M."
+    },
+    {
+     "pts": 2,
+     "text": "Breakeven volume correct: 20 million against the contract (0.12V = 2.4), or 15 million against spot buying."
+    },
+    {
+     "pts": 2,
+     "text": "Uses the 5% annual decline to show volume reaches about 20M in roughly eight years (30 x 0.95^8 = 19.9M)."
+    },
+    {
+     "pts": 2,
+     "text": "Payback or cumulative-saving argument against Option 3 ($1.2M a year against $9M; $5M cumulative)."
+    },
+    {
+     "pts": 2,
+     "text": "Recommendation justified by case facts (standard bottle, alternative suppliers, shrinking volume, capital at risk)."
+    }
+   ],
+   "fullMark": "A full-mark answer combines breakeven volume with the decline in sales, so the integration saving is shown to vanish before the capital is recovered."
+  },
+  {
+   "id": "rt-r-2",
+   "lesson": "competitive-end-game",
+   "area": "R",
+   "type": "short",
+   "level": 3,
+   "points": 10,
+   "retest": true,
+   "inferred": true,
+   "source": "Class 6 Competitive Dynamics.pdf p.29-42 (responding to a new entrant); Announcements.md, Final Exam Guidance (2026-12-04)",
+   "stem": "Ironline Fitness runs six gyms in Winnipeg with 18,000 members paying $55 a month; variable cost per member is $12. FlexBox, a no-frills chain, will open two sites in the city next spring at $25 a month. CEO Aaron Cole proposes a 'Lite' tier at $25 (variable cost $9) for all six gyms from 1 March. The CFO wants to hold the $55 price and invest in classes. A member survey found that 22% say they would trade down to a $25 tier if offered. The same survey found that 1% of members, all of them among the 22% who would trade down, would leave for FlexBox if no cheaper tier were offered. The six gyms have room for 6,000 more members before they become crowded; members who trade down do not use any extra room.\n\nFigures: contribution per standard member $55 - $12 = $43 a month; contribution per Lite member $25 - $9 = $16 a month.\n\nRecommend what Ironline should do. Show what Lite does to monthly contribution at the survey's 22% trade-down rate, assuming Lite fills all 6,000 spare places with new members, and the trade-down rate at which Lite breaks even. Then give: your commitment, the strongest objection and your answer to it, the one assumption your recommendation depends on, and the evidence that would change your mind. (10 points)",
+   "concepts": [
+    {
+     "label": "loss per downgrader",
+     "any": [
+      "27",
+      "43",
+      "16"
+     ]
+    },
+    {
+     "label": "22% loss",
+     "any": [
+      "106,920",
+      "3,960",
+      "106"
+     ]
+    },
+    {
+     "label": "lite gain/net",
+     "any": [
+      "96,000",
+      "10,920",
+      "6,000"
+     ]
+    },
+    {
+     "label": "breakeven rate",
+     "any": [
+      "19.75",
+      "19.8",
+      "20%",
+      "486,000",
+      "21.3",
+      "21%",
+      "7,740",
+      "3,180"
+     ]
+    },
+    {
+     "label": "objection/evidence",
+     "any": [
+      "flexbox",
+      "objection",
+      "pilot",
+      "assum",
+      "evidence"
+     ]
+    }
+   ],
+   "model": "Don't launch Lite across all six gyms; hold $55 and pilot a fenced Lite at one gym. Each member who trades down costs $43 - $16 = $27 a month. At 22%: 3,960 members x $27 = $106,920 lost. Filling all 6,000 spare places adds 6,000 x $16 = $96,000, a net loss of $10,920 a month. Lite keeps the 180 members who would leave for FlexBox at $16 instead of losing $43, which recovers 180 x $43 = $7,740 and leaves a net loss of $3,180 a month, so hold. Break-even trade-down rate = (96,000 + 7,740) / (18,000 x 27) = about 21.3%, just below the 22% survey, so a one-gym pilot is worth running. Objection: FlexBox will take members anyway. Answer: only if they price-switch, and Lite hands $25 to those who would not have left; a pilot tests this cheaply. Assumption: trade-down stays near the stated 22% and Lite fills the gym. I would change my mind if a one-gym pilot shows trade-down below about 21%, or if monthly cancellations to FlexBox exceed what Lite recovers.",
+   "rubric": [
+    {
+     "pts": 2,
+     "text": "Loss from trade-downs correct: $27 per member, 3,960 members, $106,920 a month."
+    },
+    {
+     "pts": 1,
+     "text": "Gain and net correct: 6,000 x $16 = $96,000, net -$10,920 a month before counting defections."
+    },
+    {
+     "pts": 1,
+     "text": "Counts the members Lite keeps from FlexBox (about $7,740) and shows the net is still negative (about -$3,180)."
+    },
+    {
+     "pts": 1,
+     "text": "Break-even trade-down rate about 21.3% with the 180 kept (19.75% before defections), compared with 22%."
+    },
+    {
+     "pts": 1,
+     "text": "Commits to a clear course (hold, fenced pilot, or launch) consistent with the figures."
+    },
+    {
+     "pts": 2,
+     "text": "Strongest objection stated and answered with reasoning or evidence."
+    },
+    {
+     "pts": 1,
+     "text": "Assumption named and testable (trade-down rate, or Lite filling spare capacity)."
+    },
+    {
+     "pts": 1,
+     "text": "Evidence that would change the decision is specific (threshold, pilot result or cancellation data)."
+    }
+   ],
+   "fullMark": "A full-mark answer notes how thin the margin is (22% against a break-even of about 21.3% once FlexBox defections are counted) and designs a test that resolves the exact assumption."
+  }
+ ]
+}
